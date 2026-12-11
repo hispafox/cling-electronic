@@ -5,7 +5,12 @@ using System.Text.Json;
 
 namespace Cuaderno.Pruebas;
 
+/// <summary>Serilog usa un registro para todo el proceso: con varias API a la vez, lo de una acaba en el fichero de otra.</summary>
+[CollectionDefinition(nameof(SinOtrasApi), DisableParallelization = true)]
+public class SinOtrasApi;
+
 /// <summary>Lo que ayuda a trabajar con la API: su documentación, el control de salud y el registro.</summary>
+[Collection(nameof(SinOtrasApi))]
 public class HerramientasDeLaApiPruebas : PruebaDeApi
 {
     [Fact]
