@@ -13,6 +13,7 @@ Qué tiene que hacer la aplicación y cómo se sabe que lo hace. El porqué, las
 | F-05 | Descargar la matriz en Excel | RN-07 | El recuento de la hoja coincide con el de la pantalla |
 | F-06 | Descargar la revisión en Word | RN-07 | Los hallazgos salen de mayor a menor gravedad, con su decisión |
 | F-07 | Ver todos los productos | | Las cifras de cada producto coinciden con las que se ven al entrar en él |
+| F-08 | Trabajar con la aplicación desde Claude | RN-01 a RN-05 | Claude ve lo mismo que la pantalla, y una regla le frena igual |
 
 ## Cómo entra la matriz
 

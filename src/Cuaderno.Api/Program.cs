@@ -16,6 +16,7 @@ constructor.Services.AddDbContext<BaseDeDatos>((servicios, opciones) =>
 constructor.Services.ConfigureHttpJsonOptions(opciones =>
     opciones.SerializerOptions.Converters.Add(new JsonStringEnumConverter(allowIntegerValues: false)));
 constructor.Services.AddOpenApi();
+constructor.Services.AddServidorMcp();
 constructor.Services.AddHealthChecks().AddDbContextCheck<BaseDeDatos>();
 // Qué se apunta y dónde está en «Serilog», en appsettings.json.
 constructor.Services.AddSerilog((servicios, registro) => registro
@@ -40,6 +41,7 @@ aplicacion.UseExceptionHandler();
 aplicacion.UseStatusCodePages();
 
 aplicacion.MapHealthChecks("/health");
+aplicacion.MapMcp("/mcp");
 if (aplicacion.Environment.IsDevelopment())
 {
     aplicacion.MapOpenApi();

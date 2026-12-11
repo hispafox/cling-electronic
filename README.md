@@ -60,7 +60,28 @@ La primera vez, el servidor crea la base de datos, `cuaderno.db`, con el product
 |---|---|
 | `https://localhost:5001/scalar` | Ver todas las peticiones de la API y probarlas desde el navegador. Solo en desarrollo |
 | `https://localhost:5001/health` | Saber si el servidor llega a la base de datos: contesta «Healthy» |
+| `https://localhost:5001/mcp` | La dirección a la que se conecta Claude. No se abre en el navegador |
 | `src/Cuaderno.Api/logs/` | El registro de cada día: cada petición, lo que ha tardado y por qué no se ha guardado algo. Se guardan siete días. Qué se apunta se cambia en «Serilog», en `appsettings.json` |
+
+## Hablar con la aplicación desde Claude
+
+Un servidor MCP es la puerta por la que Claude usa un programa: le dice qué puede pedir y con qué datos. El de esta aplicación va dentro del servidor, así que cumple las mismas reglas que la pantalla.
+
+1. Arranca el servidor.
+2. Abre esta carpeta con Claude Code. La conexión ya está escrita en `.mcp.json`.
+3. La primera vez pregunta si te fías del servidor `cuaderno`. Di que sí.
+4. Escribe `/mcp` y comprueba que sale conectado. Si arrancaste el servidor después de abrir Claude Code, vuelve a conectarlo desde ahí.
+
+| Pídele | Qué usa |
+|---|---|
+| «¿Qué productos en fase de diseño tienen más requisitos sin ensayo?» | `productos` |
+| «Enséñame lo que no cumple en el P-203 y qué evidencia hay» | `requisitos` y `ficha` |
+| «¿Qué hallazgos bloquean el P-101? Propón una decisión para cada uno, con sus argumentos» | `hallazgos` |
+| «Marca el R-05 del P-201 como con ensayo» | `cambiar_cobertura`. Si no tiene ningún ensayo, contesta que no se puede y por qué |
+| «Añade al R-05 del P-201 un ensayo que mida la holgura con galgas en tres muestras» | `nuevo_ensayo` |
+| «Apunta como hallazgo que el diseño no dice de qué color es la luz» | `apuntar_hallazgo` |
+
+Claude puede mirar, añadir ensayos, anotar resultados, cambiar la cobertura y apuntar hallazgos. Decidir un hallazgo no: eso se hace en la pantalla, con el nombre de quien decide. Lo que guarda es de verdad y se ve en la pantalla al recargar.
 
 ## Cómo se lanzan las pruebas
 

@@ -151,6 +151,8 @@ pruebas/Cuaderno.Pruebas/  pruebas del servidor con xUnit
 | CsvHelper para leer la matriz | Entiende las comillas y dice en qué línea está el error | Partir cada línea por el punto y coma |
 | Scalar para ver y probar la API | Lee la descripción que genera el propio .NET, así que está siempre al día | Escribir la documentación a mano |
 | Serilog para el registro | Escribe en la consola y en un fichero por día, y se configura sin tocar el código | El registro de .NET, que no guarda en fichero |
+| Servidor MCP dentro de la propia API | Usa el mismo código que las rutas, así que las reglas son las mismas | Un programa aparte, que tendría que repetirlas |
+| Claude no decide los hallazgos | Una decisión lleva el nombre de quien la toma (RN-05) | Dejar que los cierre con el nombre que le digan |
 | ClosedXML para el Excel y Open XML SDK para el Word | Funcionan en el servidor, sin tener Office instalado | Automatizar Word y Excel |
 | React Router para ir de una pantalla a otra | Cada ficha tiene su dirección y se puede enlazar | Guardar la pantalla abierta en una variable |
 | La pantalla no repite las reglas | El servidor contesta con el motivo y la pantalla lo enseña | Validar dos veces |

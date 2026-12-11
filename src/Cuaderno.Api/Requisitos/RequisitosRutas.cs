@@ -26,23 +26,7 @@ public static class RequisitosRutas
         var grupo = rutas.MapGroup("/api/proyectos/{codigo}/requisitos").WithTags("Requisitos");
 
         grupo.MapGet("", async (string codigo, Cobertura? cobertura, string? origen, BaseDeDatos datos) =>
-        {
-            var proyecto = await datos.Proyectos.AsNoTracking()
-                .Include(p => p.Requisitos).ThenInclude(r => r.Ensayos)
-                .SingleOrDefaultAsync(p => p.Codigo == codigo);
-            if (proyecto is null) return Results.NotFound();
-
-            var requisitos = proyecto.Requisitos
-                .Where(r => cobertura is null || r.Cobertura == cobertura)
-                .Where(r => string.IsNullOrEmpty(origen) || r.Origen == origen)
-                .OrderBy(r => r.Numero)
-                .Select(r => new RequisitoEnLista(
-                    r.Numero, r.Texto, r.Origen, string.Join(" · ", r.Ensayos.Select(e => e.Metodo).Distinct()), r.Cobertura, r.Resultado));
-
-            // El recuento y los orígenes son de todo el proyecto, también con un filtro puesto.
-            var origenes = proyecto.Requisitos.Select(r => r.Origen).Distinct().Order();
-            return Results.Ok(new ListaDeRequisitos(Recuento.De(proyecto.Requisitos), origenes, requisitos));
-        })
+            await Lista(datos, codigo, cobertura, origen) is { } lista ? Results.Ok(lista) : Results.NotFound())
             .WithSummary("Los requisitos, filtrados por cobertura y por origen")
             .Produces<ListaDeRequisitos>()
             .ProducesProblem(StatusCodes.Status404NotFound);
@@ -96,12 +80,31 @@ public static class RequisitosRutas
             .ProducesProblem(StatusCodes.Status404NotFound);
     }
 
-    private static Task<Requisito?> Buscar(BaseDeDatos datos, string codigo, string numero) =>
+    public static async Task<ListaDeRequisitos?> Lista(BaseDeDatos datos, string codigo, Cobertura? cobertura, string? origen)
+    {
+        var proyecto = await datos.Proyectos.AsNoTracking()
+            .Include(p => p.Requisitos).ThenInclude(r => r.Ensayos)
+            .SingleOrDefaultAsync(p => p.Codigo == codigo);
+        if (proyecto is null) return null;
+
+        var requisitos = proyecto.Requisitos
+            .Where(r => cobertura is null || r.Cobertura == cobertura)
+            .Where(r => string.IsNullOrEmpty(origen) || r.Origen == origen)
+            .OrderBy(r => r.Numero)
+            .Select(r => new RequisitoEnLista(
+                r.Numero, r.Texto, r.Origen, string.Join(" · ", r.Ensayos.Select(e => e.Metodo).Distinct()), r.Cobertura, r.Resultado));
+
+        // El recuento y los orígenes son de todo el proyecto, también con un filtro puesto.
+        var origenes = proyecto.Requisitos.Select(r => r.Origen).Distinct().Order();
+        return new ListaDeRequisitos(Recuento.De(proyecto.Requisitos), origenes, requisitos);
+    }
+
+    public static Task<Requisito?> Buscar(BaseDeDatos datos, string codigo, string numero) =>
         datos.Requisitos.Include(r => r.Ensayos)
             .SingleOrDefaultAsync(r => r.Numero == numero
                 && datos.Proyectos.Any(p => p.Id == r.ProyectoId && p.Codigo == codigo));
 
-    private static async Task<FichaDeRequisito> Ficha(BaseDeDatos datos, Requisito r)
+    public static async Task<FichaDeRequisito> Ficha(BaseDeDatos datos, Requisito r)
     {
         var hallazgos = await datos.Hallazgos.AsNoTracking()
             .Where(h => h.ProyectoId == r.ProyectoId && h.Requisito == r.Numero && h.Decision == null)

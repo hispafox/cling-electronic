@@ -12,5 +12,6 @@ En orden. Cada una se puede revisar por separado y termina con sus pruebas en ve
 | T-06 | Apuntar y decidir hallazgos | F-04 | T-01 |
 | T-07 | Descargar la revisión en Word | F-06 | T-06 |
 | T-08 | Ver todos los productos a la vez | F-07 | T-07 |
+| T-09 | Trabajar con la aplicación desde Claude | F-08 | T-08 |
 
 T-05 y T-06 no se tocan entre sí: pueden ir a la vez, cada una con su agente y en su rama.

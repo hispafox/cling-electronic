@@ -17,19 +17,21 @@ public record ProyectoEnLista(string Codigo, string Nombre, string Fase, Recuent
 
 public static class ProyectosRutas
 {
+    /// <summary>Las cuentas las hace la base de datos: con cuarenta productos no hace falta traer miles de filas.</summary>
+    public static Task<List<ProyectoEnLista>> Lista(BaseDeDatos datos) =>
+        datos.Proyectos.OrderBy(p => p.Codigo).Select(p => new ProyectoEnLista(
+            p.Codigo, p.Nombre, p.Fase,
+            new Recuento(
+                p.Requisitos.Count,
+                p.Requisitos.Count(r => r.Cobertura == Cobertura.ConEnsayo),
+                p.Requisitos.Count(r => r.Cobertura == Cobertura.Parcial),
+                p.Requisitos.Count(r => r.Cobertura == Cobertura.SinEnsayo)),
+            p.Requisitos.Count(r => r.Ensayos.Any(e => e.Resultado == Resultado.NoCumple)),
+            p.Hallazgos.Count(h => h.Gravedad == Gravedad.Bloquea && h.Decision == null))).ToListAsync();
+
     public static void MapearProyectos(this IEndpointRouteBuilder rutas)
     {
-        // Las cuentas las hace la base de datos: con cuarenta productos no hace falta traer miles de filas.
-        rutas.MapGet("/api/proyectos", (BaseDeDatos datos) =>
-            datos.Proyectos.OrderBy(p => p.Codigo).Select(p => new ProyectoEnLista(
-                p.Codigo, p.Nombre, p.Fase,
-                new Recuento(
-                    p.Requisitos.Count,
-                    p.Requisitos.Count(r => r.Cobertura == Cobertura.ConEnsayo),
-                    p.Requisitos.Count(r => r.Cobertura == Cobertura.Parcial),
-                    p.Requisitos.Count(r => r.Cobertura == Cobertura.SinEnsayo)),
-                p.Requisitos.Count(r => r.Ensayos.Any(e => e.Resultado == Resultado.NoCumple)),
-                p.Hallazgos.Count(h => h.Gravedad == Gravedad.Bloquea && h.Decision == null))).ToListAsync())
+        rutas.MapGet("/api/proyectos", (BaseDeDatos datos) => Lista(datos))
             .WithTags("Proyectos")
             .WithSummary("Los productos, con su recuento, lo que no cumple y lo que los bloquea");
 
