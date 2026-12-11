@@ -1,12 +1,12 @@
 # Los laboratorios, día a día
 
-Once laboratorios en tres días. En clase se hace lo principal de cada uno. Lo que pone «para después» está pensado para repetirlo con calma.
+Doce laboratorios en tres días. En clase se hace lo principal de cada uno. Lo que pone «para después» está pensado para repetirlo con calma.
 
 | Día | Horario | Laboratorios | Al acabar tienes |
 |---|---|---|---|
 | **Viernes 11** | 12:00 a 14:00 | 1, 2, 3, 4 y 5 | Los requisitos, la matriz, un equipo de revisores y las pantallas |
 | **Lunes 14** | 15:00 a 17:30 | 6, 7 y 8 | Los issues y la aplicación funcionando |
-| **Martes 15** | 15:00 a 17:30 | 9, 10 y 11 | El Excel y el Word desde la aplicación, y un cambio estudiado de principio a fin |
+| **Martes 15** | 15:00 a 17:30 | 9, 10, 11 y 12 | El Excel y el Word desde la aplicación, un cambio estudiado de principio a fin y la aplicación conectada a Claude |
 
 ```mermaid
 flowchart LR
@@ -21,11 +21,13 @@ flowchart LR
     subgraph M[Martes · el equipo completo]
         L9[9 Dos tareas<br/>a la vez] --> L10[10 Probar<br/>al revisor]
         L11[11 Un cambio<br/>completo]
+        L12[12 Hablar con<br/>la aplicación]
     end
     L4 --> L6
     L5 --> L6
     L8 --> L9
     L4 --> L11
+    L9 --> L12
 ```
 
 ---
@@ -77,11 +79,12 @@ flowchart LR
 | 16:05 | Pausa | | | |
 | 16:15 | 9 · Dos tareas a la vez, segunda parte | Ejercicio 4: el Word, con un botón | El reto | De pago |
 | 16:35 | [11 · Un cambio, de principio a fin](lab-11-un-cambio-completo.md) | Ejercicio 2 | Los ejercicios 1 y 3 y el reto | De pago |
-| 17:00 | Llevarlo a tu equipo | Qué habilidad, qué revisor y qué proyecto primero | | Cualquiera |
+| 17:00 | [12 · Hablar con la aplicación](lab-12-hablar-con-la-aplicacion.md) | Tareas 1.2, 2.1 y 3.1 | 1.1, 1.3, 2.2, 3.2, 3.3 y el reto | De pago |
+| 17:10 | Llevarlo a tu equipo | Qué habilidad, qué revisor y qué proyecto primero | | Cualquiera |
 
-**Conceptos del día:** coordinador, puerta, copia de trabajo, *pull request*, lo que hace la IA y lo que hace el programa, fallo sembrado, evaluar a un agente, control de cambios, protocolo de ensayo.
+**Conceptos del día:** coordinador, puerta, copia de trabajo, *pull request*, lo que hace la IA y lo que hace el programa, fallo sembrado, evaluar a un agente, control de cambios, protocolo de ensayo, servidor MCP.
 
-**Ten a mano:** la aplicación del lunes funcionando, con todas las pruebas en verde.
+**Ten a mano:** la aplicación del lunes funcionando, con todas las pruebas en verde. Y el proyecto descargado, en la rama `paso-9-mcp`, para el laboratorio 12.
 
 ---
 

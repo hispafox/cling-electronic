@@ -2,6 +2,8 @@
 
 Repositorio de práctica para trabajar con Claude Code en un proyecto de ingeniería. Es una línea ficticia de pequeño electrodoméstico con seis productos, y el primero, una tostadora de 900 W, trae su diseño completo.
 
+**Para empezar:** [el proyecto en una hoja](RESUMEN.md) y [qué instalar y cómo descargarlo](INSTALACION.md).
+
 ## Qué hay aquí
 
 | Carpeta | Contenido |
@@ -12,7 +14,7 @@ Repositorio de práctica para trabajar con Claude Code en un proyecto de ingenie
 | `datos/ejemplo/` | Seis proyectos inventados, con sus requisitos, ensayos, piezas y hallazgos |
 | `.claude/skills/` | Las habilidades de Anthropic para Word, Excel, PowerPoint y PDF. Su origen y su licencia, en `TERCEROS.md` |
 | `datos/cartera/` | Cuarenta productos inventados con todo su historial: más de ocho mil filas |
-| `labs/` | Once laboratorios, del primer documento a la aplicación terminada |
+| `labs/` | Doce laboratorios, del primer documento a trabajar con la aplicación desde Claude |
 | `scripts/` | El programa que crea los datos de ejemplo |
 
 ## Una rama por paso
