@@ -1,28 +1,21 @@
 # Cuaderno de proyecto: especificación
 
-Una aplicación para llevar el diseño de un producto: sus requisitos, los ensayos que los comprueban y los hallazgos de cada revisión. Sustituye a la matriz en CSV y sigue entregando el Excel y el Word que ya usa el equipo.
-
-## Quién la usa
-
-- **Diseño** mantiene los requisitos y contesta a los hallazgos.
-- **Calidad** asigna ensayos, anota evidencias y saca los documentos.
+Qué tiene que hacer la aplicación y cómo se sabe que lo hace. El porqué, las reglas (RN) y el modelo de datos están en `analisis-app.md`.
 
 ## Qué hace
 
-| N.º | Función | Se da por buena cuando |
-|---|---|---|
-| F-01 | Importar la matriz en CSV | Con `datos/matriz.csv` entran 15 requisitos: 8 con ensayo, 3 parciales y 4 sin ensayo |
-| F-02 | Ver los requisitos y filtrarlos por estado y por origen | «Sin ensayo» enseña R-05, R-06, R-11 y R-14 |
-| F-03 | Cambiar el ensayo, el estado y la evidencia de un requisito | No deja guardar «Con ensayo» si la casilla del ensayo está vacía |
-| F-04 | Apuntar hallazgos y decidirlos | Un hallazgo decidido guarda la decisión, quién la tomó y cuándo |
-| F-05 | Descargar la matriz en Excel | El recuento de la hoja coincide con el de la pantalla |
-| F-06 | Descargar la revisión en Word | Los hallazgos salen de mayor a menor gravedad |
+| N.º | Función | Reglas | Se da por buena cuando |
+|---|---|---|---|
+| F-01 | Importar la matriz en CSV | RN-01, RN-06 | Con `datos/matriz.csv` entran 15 requisitos: 8 con ensayo, 3 parciales y 4 sin ensayo. Con una línea mala no entra ninguno y dice cuál es |
+| F-02 | Ver los requisitos y filtrarlos por cobertura y por origen | RN-04 | «Sin ensayo» enseña R-05, R-06, R-11 y R-14 |
+| F-03 | Asignar un ensayo y anotar su resultado, y cambiar la cobertura | RN-02, RN-03, RN-04 | No deja guardar «Con ensayo» en un requisito sin ensayos, y explica por qué |
+| F-04 | Apuntar hallazgos y decidirlos | RN-01, RN-05 | Un hallazgo decidido guarda la decisión, quién la tomó y cuándo |
+| F-05 | Descargar la matriz en Excel | RN-07 | El recuento de la hoja coincide con el de la pantalla |
+| F-06 | Descargar la revisión en Word | RN-07 | Los hallazgos salen de mayor a menor gravedad, con su decisión |
 
-## Datos
+## Cómo entra la matriz
 
-- **Proyecto**: nombre y descripción.
-- **Requisito**: número, texto, origen, sección, componentes, ensayo, estado, qué falta, evidencia. El número es único dentro del proyecto.
-- **Hallazgo**: número, frase, tipo, gravedad, dónde, qué se ve, pregunta; y, al decidirlo, decisión, persona y fecha.
+Cada línea del CSV crea un requisito. Si «Ensayo previsto» trae texto, crea además un ensayo con ese método y el resultado «Pendiente». La columna «Estado» es la cobertura.
 
 ## Con qué se hace
 
@@ -34,8 +27,3 @@ Una aplicación para llevar el diseño de un producto: sus requisitos, los ensay
 ## Qué queda fuera
 
 Usuarios y permisos, varios idiomas, guardar planos o modelos 3D y firmar documentos.
-
-## Preguntas abiertas
-
-- ¿Un requisito puede tener más de un ensayo? De momento, uno.
-- ¿Quién puede decidir un hallazgo? De momento, cualquiera que escriba su nombre.
