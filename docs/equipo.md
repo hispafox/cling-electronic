@@ -11,22 +11,15 @@
 | `desarrollador` | Implementa una tarea con sus pruebas | Sí | La especificación está aprobada |
 | `verificador` | Comprueba lo que ha hecho otro | No | El desarrollador ha terminado |
 | `documentador` | Pone al día el manual | Sí, en `docs/` | La tarea está aprobada |
+| `jefe-de-proyecto` | Lleva el trabajo de ingeniería y para en cada decisión | No | La petición es sobre el producto |
+| `gestor-de-cambios` | Estudia a qué afecta un cambio | Sí, en `cambios/` | Alguien quiere cambiar algo |
+| `ingeniero-de-ensayos` | Escribe protocolos y lee resultados | Sí | Falta un ensayo o llegan medidas |
+| `compras` | Coste, plazos y proveedores | Sí, en `entregables/` | Cambia una pieza o se lanza una serie |
 | `revisor-electronico` | Esquema, cálculos y protecciones | No | Cambia la electrónica |
 | `revisor-mecanico` | Piezas móviles, materiales y calor | No | Cambia la mecánica |
 | `revisor-calidad` | Requisitos, ensayos y evidencias | No | Antes de cerrar una versión |
 
-| Habilidad | Qué entrega |
-|---|---|
-| `/matriz-trazabilidad` | La matriz en Excel |
-| `/informe-revision` | La revisión en Word |
-| `/revision-en-equipo` | La revisión de los tres especialistas, en un solo Word |
-| `/issues-desde-prd` | Los issues de GitHub, desde la especificación |
-| `/construir-tarea` | Una tarea hecha, comprobada y documentada |
-| `/control-documental` | El código, la versión y la fecha de cada documento |
-| `/plan-pruebas` | Las pruebas que hace una persona, en Excel |
-| `/estimar-tareas` | Las horas, con tres valores, en Excel |
-
-Cómo se reparten el trabajo está en `orquestacion/`.
+Cómo está montado y por qué: `ARQUITECTURA-AGENTES.md`. Las habilidades, con lo que lee y deja cada una: `skills-orquestacion.md`. Los procesos de ingeniería, de los requisitos a las entregas: `PROCESOS-DE-INGENIERIA.md`. Cuándo hace falta el equipo entero: `orquestacion/rutas.md`.
 
 ## Lo que decide una persona
 
