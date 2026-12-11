@@ -62,7 +62,7 @@ Hay dos familias: las que hacen el trabajo de ingeniería y las que construyen l
 | `/plan-pruebas` | Los criterios de `docs/issues/` | `entregables/plan-pruebas.xlsx` |
 | `/mensaje-de-commit` | Los cambios sin guardar | El mensaje, para que lo apruebes |
 
-Aparte están `docx`, `pdf`, `pptx` y `xlsx`, de Anthropic, que saben crear esos ficheros. Se instalan en cada equipo y no van en este repositorio.
+Aparte están `docx`, `pdf`, `pptx` y `xlsx`, de Anthropic, que saben crear esos ficheros. Van en este repositorio con su licencia: mira `TERCEROS.md`.
 
 ## 2. El orden
 
