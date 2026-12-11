@@ -1,0 +1,1401 @@
+﻿Producto;Requisito;Área;Qué tiene que cumplir;Límite;Unidad;Sentido;Origen;Sección;Componentes;Cobertura;Qué falta
+P-201;R-01;Mecánica;La masa total no pasa de 2,6 kg;2,6;kg;Como máximo;Cliente;4.5;C04, C26;Con ensayo;
+P-201;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.1;C09;Con ensayo;
+P-201;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.2;C24;Con ensayo;
+P-201;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.6;C27;Con ensayo;
+P-201;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.1;C21, C27;Sin ensayo;
+P-201;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.5;C02, C08, C24;Con ensayo;
+P-201;R-07;Mecánica;El mecanismo aguanta 10000 ciclos de uso;10000;ciclos;Como mínimo;Cliente;4.4;C08;Con ensayo;
+P-201;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.1;C09, C22;Sin ensayo;
+P-201;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.1;C13, C14;Sin ensayo;
+P-201;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.4;C17;Con ensayo;
+P-201;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.6;C08, C14;Con ensayo;
+P-201;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.2;C07, C18;Con ensayo;
+P-201;R-13;Electrónica;El consumo no pasa de 1600 W;1600;W;Como máximo;Cliente;6.3;C15, C28;Sin ensayo;
+P-201;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.4;C01, C27;Parcial;Falta medirlo después del ensayo de vida
+P-201;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.2;C10, C28;Sin ensayo;
+P-201;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.5;C01;Con ensayo;
+P-201;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.1;C03, C05, C10;Con ensayo;
+P-201;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.3;C20;Sin ensayo;
+P-201;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.6;C07, C26;Sin ensayo;
+P-201;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.3;C10, C26;Sin ensayo;
+P-201;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.1;C16, C19;Con ensayo;
+P-201;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.4;C04, C05;Con ensayo;
+P-201;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.4;C08, C17;Parcial;Solo se ha hecho en vacío
+P-201;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.6;C01, C11;Con ensayo;
+P-201;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.1;C22, C30;Con ensayo;
+P-201;R-26;Ambiente;El ruido a un metro no pasa de 55 dB;55;dB;Como máximo;Cliente;8.3;C13;Con ensayo;
+P-201;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.4;C08, C18, C23;Sin ensayo;
+P-201;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.3;C05, C06, C28;Parcial;Falta hacerlo a la temperatura más alta
+P-201;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.3;C28;Con ensayo;
+P-201;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.1;C18;Con ensayo;
+P-201;R-31;Fabricación;El coste de materiales no pasa de 27 €;27;€;Como máximo;Cliente;9.4;C22;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-201;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.3;C02, C20;Con ensayo;
+P-201;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.4;C12;Con ensayo;
+P-201;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.5;C02;Sin ensayo;
+P-201;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.1;C08, C10, C23;Con ensayo;
+P-202;R-01;Mecánica;La masa total no pasa de 1,3 kg;1,3;kg;Como máximo;Cliente;4.1;C03, C10;Sin ensayo;
+P-202;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.6;C02, C16, C29;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-202;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.3;C06, C10;Con ensayo;
+P-202;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.3;C29;Con ensayo;
+P-202;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.1;C07;Con ensayo;
+P-202;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.1;C21, C27;Con ensayo;
+P-202;R-07;Mecánica;El mecanismo aguanta 12000 ciclos de uso;12000;ciclos;Como mínimo;Cliente;4.2;C07, C13, C29;Parcial;Falta medirlo después del ensayo de vida
+P-202;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.2;C04, C24;Con ensayo;
+P-202;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.6;C17, C22;Con ensayo;
+P-202;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.3;C21, C30;Con ensayo;
+P-202;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.4;C03;Sin ensayo;
+P-202;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.1;C13, C23;Con ensayo;
+P-202;R-13;Electrónica;El consumo no pasa de 2200 W;2200;W;Como máximo;Cliente;6.4;C03, C28;Con ensayo;
+P-202;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.2;C05;Con ensayo;
+P-202;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.1;C10, C17, C24;Con ensayo;
+P-202;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.5;C17;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-202;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.1;C09, C10, C30;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-202;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.5;C24;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-202;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.6;C05, C07, C10;Con ensayo;
+P-202;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.1;C22;Con ensayo;
+P-202;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.4;C04, C07;Con ensayo;
+P-202;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.5;C03, C05;Con ensayo;
+P-202;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.2;C03, C24;Con ensayo;
+P-202;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.2;C24;Parcial;Falta el informe del laboratorio
+P-202;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.5;C08, C15, C23;Con ensayo;
+P-202;R-26;Ambiente;El ruido a un metro no pasa de 68 dB;68;dB;Como máximo;Cliente;8.2;C23;Con ensayo;
+P-202;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.6;C03;Con ensayo;
+P-202;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.6;C01, C14, C15;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-202;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.1;C09, C13;Con ensayo;
+P-202;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.1;C13, C15, C28;Con ensayo;
+P-202;R-31;Fabricación;El coste de materiales no pasa de 15 €;15;€;Como máximo;Cliente;9.4;C25, C27;Con ensayo;
+P-202;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.5;C24, C27;Parcial;Falta repetirlo con tres muestras más
+P-202;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.5;C06, C25;Con ensayo;
+P-202;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.3;C07, C10, C23;Con ensayo;
+P-202;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.1;C12, C27;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-203;R-01;Mecánica;La masa total no pasa de 2,1 kg;2,1;kg;Como máximo;Cliente;4.1;C17, C29;Con ensayo;
+P-203;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.3;C06, C20;Con ensayo;
+P-203;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.1;C14;Con ensayo;
+P-203;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.3;C11, C24, C27;Con ensayo;
+P-203;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.3;C04, C12, C26;Con ensayo;
+P-203;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.6;C07;Con ensayo;
+P-203;R-07;Mecánica;El mecanismo aguanta 9000 ciclos de uso;9000;ciclos;Como mínimo;Cliente;4.1;C01, C17, C24;Con ensayo;
+P-203;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.4;C19, C23;Con ensayo;
+P-203;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.4;C11, C19;Con ensayo;
+P-203;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.2;C08, C14, C29;Con ensayo;
+P-203;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.1;C05;Con ensayo;
+P-203;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.2;C25, C27;Con ensayo;
+P-203;R-13;Electrónica;El consumo no pasa de 900 W;900;W;Como máximo;Cliente;6.5;C10, C21, C24;Con ensayo;
+P-203;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.4;C20, C27;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-203;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.6;C07, C29;Con ensayo;
+P-203;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.2;C07;Con ensayo;
+P-203;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.6;C19, C26;Con ensayo;
+P-203;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.4;C12;Parcial;Falta el informe del laboratorio
+P-203;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.2;C05, C08, C30;Con ensayo;
+P-203;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.5;C09, C29;Sin ensayo;
+P-203;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.1;C30;Con ensayo;
+P-203;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.1;C18, C20;Parcial;Falta el informe del laboratorio
+P-203;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.5;C07;Con ensayo;
+P-203;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.5;C12, C24, C30;Con ensayo;
+P-203;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.1;C18;Con ensayo;
+P-203;R-26;Ambiente;El ruido a un metro no pasa de 58 dB;58;dB;Como máximo;Cliente;8.6;C02, C22, C26;Con ensayo;
+P-203;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.5;C09, C15, C24;Con ensayo;
+P-203;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.2;C05, C17, C19;Con ensayo;
+P-203;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.3;C11, C24;Con ensayo;
+P-203;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.4;C01, C23;Con ensayo;
+P-203;R-31;Fabricación;El coste de materiales no pasa de 22 €;22;€;Como máximo;Cliente;9.2;C06;Con ensayo;
+P-203;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.1;C18, C24, C28;Con ensayo;
+P-203;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.3;C11, C15;Parcial;Falta medirlo después del ensayo de vida
+P-203;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.3;C03, C19, C27;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-203;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.4;C18, C25, C30;Con ensayo;
+P-204;R-01;Mecánica;La masa total no pasa de 4,8 kg;4,8;kg;Como máximo;Cliente;4.6;C05, C29;Con ensayo;
+P-204;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.2;C27, C28;Con ensayo;
+P-204;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.6;C10, C24, C26;Con ensayo;
+P-204;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.6;C19, C25;Con ensayo;
+P-204;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.6;C20;Sin ensayo;
+P-204;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.1;C13, C15;Sin ensayo;
+P-204;R-07;Mecánica;El mecanismo aguanta 15000 ciclos de uso;15000;ciclos;Como mínimo;Cliente;4.2;C09, C18;Con ensayo;
+P-204;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.4;C23;Con ensayo;
+P-204;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.1;C20, C25, C26;Con ensayo;
+P-204;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.4;C03, C26, C29;Con ensayo;
+P-204;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.3;C17, C24;Parcial;Falta el informe del laboratorio
+P-204;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.3;C01, C26, C27;Con ensayo;
+P-204;R-13;Electrónica;El consumo no pasa de 1450 W;1450;W;Como máximo;Cliente;6.3;C08, C10;Con ensayo;
+P-204;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.1;C29;Con ensayo;
+P-204;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.1;C14;Con ensayo;
+P-204;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.6;C23;Con ensayo;
+P-204;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.5;C12, C23;Sin ensayo;
+P-204;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.2;C25;Con ensayo;
+P-204;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.1;C03, C20;Con ensayo;
+P-204;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.4;C11, C26, C30;Con ensayo;
+P-204;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.4;C13, C21, C25;Con ensayo;
+P-204;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.6;C04, C23;Con ensayo;
+P-204;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.4;C04, C20, C29;Con ensayo;
+P-204;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.1;C04, C15;Con ensayo;
+P-204;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.6;C06, C10, C26;Con ensayo;
+P-204;R-26;Ambiente;El ruido a un metro no pasa de 66 dB;66;dB;Como máximo;Cliente;8.4;C03;Con ensayo;
+P-204;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.1;C05, C14, C21;Con ensayo;
+P-204;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.5;C17;Con ensayo;
+P-204;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.5;C26, C29;Con ensayo;
+P-204;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.3;C08, C24;Con ensayo;
+P-204;R-31;Fabricación;El coste de materiales no pasa de 74 €;74;€;Como máximo;Cliente;9.4;C04, C16, C27;Con ensayo;
+P-204;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.6;C02, C05, C15;Con ensayo;
+P-204;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.5;C26;Con ensayo;
+P-204;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.6;C06;Con ensayo;
+P-204;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.5;C02, C07, C14;Con ensayo;
+P-205;R-01;Mecánica;La masa total no pasa de 1,1 kg;1,1;kg;Como máximo;Cliente;4.4;C12;Con ensayo;
+P-205;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.1;C01, C12, C20;Con ensayo;
+P-205;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.4;C10, C23;Con ensayo;
+P-205;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.2;C09;Con ensayo;
+P-205;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.6;C14, C26, C29;Con ensayo;
+P-205;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.6;C05, C17;Parcial;Falta repetirlo con tres muestras más
+P-205;R-07;Mecánica;El mecanismo aguanta 8000 ciclos de uso;8000;ciclos;Como mínimo;Cliente;4.2;C13;Con ensayo;
+P-205;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.4;C09, C16;Con ensayo;
+P-205;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.1;C01;Con ensayo;
+P-205;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.2;C01;Con ensayo;
+P-205;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.5;C07, C15, C16;Parcial;Falta medirlo después del ensayo de vida
+P-205;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.5;C02, C14, C20;Sin ensayo;
+P-205;R-13;Electrónica;El consumo no pasa de 150 W;150;W;Como máximo;Cliente;6.2;C10;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-205;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.1;C05, C11, C24;Sin ensayo;
+P-205;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.3;C02, C20;Con ensayo;
+P-205;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.5;C13;Sin ensayo;
+P-205;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.4;C12, C14;Con ensayo;
+P-205;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.5;C06, C10;Con ensayo;
+P-205;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.1;C10, C26;Con ensayo;
+P-205;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.4;C24;Con ensayo;
+P-205;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.5;C17;Parcial;Falta repetirlo con tres muestras más
+P-205;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.2;C08, C09;Sin ensayo;
+P-205;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.2;C14, C22;Con ensayo;
+P-205;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.4;C27;Con ensayo;
+P-205;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.1;C05;Con ensayo;
+P-205;R-26;Ambiente;El ruido a un metro no pasa de 82 dB;82;dB;Como máximo;Cliente;8.6;C14, C28;Con ensayo;
+P-205;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.2;C16, C19, C30;Con ensayo;
+P-205;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.3;C05, C08;Con ensayo;
+P-205;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.5;C02, C12;Con ensayo;
+P-205;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.6;C17;Parcial;Falta hacerlo a la temperatura más alta
+P-205;R-31;Fabricación;El coste de materiales no pasa de 14 €;14;€;Como máximo;Cliente;9.6;C09, C18;Sin ensayo;
+P-205;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.5;C15, C19;Sin ensayo;
+P-205;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.5;C04, C22;Parcial;Se ha hecho con una pieza provisional
+P-205;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.4;C30;Con ensayo;
+P-205;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.1;C08, C30;Sin ensayo;
+P-206;R-01;Mecánica;La masa total no pasa de 1,2 kg;1,2;kg;Como máximo;Cliente;4.4;C07, C30;Con ensayo;
+P-206;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.5;C02;Con ensayo;
+P-206;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.3;C08;Con ensayo;
+P-206;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.1;C07, C09;Con ensayo;
+P-206;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.1;C19;Con ensayo;
+P-206;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.1;C07, C11;Con ensayo;
+P-206;R-07;Mecánica;El mecanismo aguanta 9000 ciclos de uso;9000;ciclos;Como mínimo;Cliente;4.2;C03, C10, C18;Sin ensayo;
+P-206;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.5;C11, C28;Con ensayo;
+P-206;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.1;C14, C24;Con ensayo;
+P-206;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.5;C04;Con ensayo;
+P-206;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.5;C24, C27;Con ensayo;
+P-206;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.1;C02, C14;Con ensayo;
+P-206;R-13;Electrónica;El consumo no pasa de 800 W;800;W;Como máximo;Cliente;6.1;C10;Con ensayo;
+P-206;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.5;C09;Con ensayo;
+P-206;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.2;C09, C10, C22;Sin ensayo;
+P-206;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.2;C12, C19;Con ensayo;
+P-206;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.3;C08;Con ensayo;
+P-206;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.2;C26;Con ensayo;
+P-206;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.2;C26, C30;Con ensayo;
+P-206;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.6;C11, C28;Con ensayo;
+P-206;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.4;C22;Con ensayo;
+P-206;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.1;C07, C12;Con ensayo;
+P-206;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.4;C22, C25, C28;Sin ensayo;
+P-206;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.5;C06, C28;Sin ensayo;
+P-206;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.6;C01;Con ensayo;
+P-206;R-26;Ambiente;El ruido a un metro no pasa de 79 dB;79;dB;Como máximo;Cliente;8.4;C30;Con ensayo;
+P-206;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.4;C01, C07, C27;Con ensayo;
+P-206;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.2;C09, C11;Con ensayo;
+P-206;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.2;C11;Con ensayo;
+P-206;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.2;C03, C26, C27;Con ensayo;
+P-206;R-31;Fabricación;El coste de materiales no pasa de 17 €;17;€;Como máximo;Cliente;9.1;C07, C25;Con ensayo;
+P-206;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.3;C08, C22;Sin ensayo;
+P-206;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.6;C01, C07, C29;Con ensayo;
+P-206;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.4;C05, C09, C18;Sin ensayo;
+P-206;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.1;C05, C14;Sin ensayo;
+P-207;R-01;Mecánica;La masa total no pasa de 7,9 kg;7,9;kg;Como máximo;Cliente;4.2;C01, C30;Con ensayo;
+P-207;R-02;Mecánica;El conjunto aguanta una caída de 100 mm sobre superficie dura;100;mm;Como mínimo;Cliente;4.1;C02, C08, C20;Con ensayo;
+P-207;R-03;Mecánica;La carcasa soporta una fuerza de 900 N en el centro de la tapa;900;N;Como mínimo;Diseño;4.5;C10, C13;Con ensayo;
+P-207;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.1;C03;Con ensayo;
+P-207;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.3;C23;Con ensayo;
+P-207;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 8 N·m;8;N·m;Como mínimo;Fabricación;4.4;C05, C15, C28;Con ensayo;
+P-207;R-07;Mecánica;El mecanismo aguanta 12000 ciclos de uso;12000;ciclos;Como mínimo;Cliente;4.1;C10, C24;Con ensayo;
+P-207;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.3;C04, C17;Con ensayo;
+P-207;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.3;C09, C19;Con ensayo;
+P-207;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.4;C13;Con ensayo;
+P-207;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.6;C02, C05, C30;Parcial;Falta hacerlo a la temperatura más alta
+P-207;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.5;C07, C15;Con ensayo;
+P-207;R-13;Electrónica;El consumo no pasa de 1500 W;1500;W;Como máximo;Cliente;6.6;C05, C22, C28;Con ensayo;
+P-207;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.4;C24;Con ensayo;
+P-207;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.2;C03, C11, C22;Con ensayo;
+P-207;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.4;C20;Parcial;Falta medirlo después del ensayo de vida
+P-207;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.5;C13, C27;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-207;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.3;C02;Con ensayo;
+P-207;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.1;C07;Con ensayo;
+P-207;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.2;C25;Parcial;Se ha hecho con una pieza provisional
+P-207;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.1;C13, C18;Con ensayo;
+P-207;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.5;C29;Con ensayo;
+P-207;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.2;C03, C20;Con ensayo;
+P-207;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.3;C24;Con ensayo;
+P-207;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.6;C16, C18, C30;Con ensayo;
+P-207;R-26;Ambiente;El ruido a un metro no pasa de 76 dB;76;dB;Como máximo;Cliente;8.6;C10, C20, C25;Con ensayo;
+P-207;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.4;C10, C11, C23;Parcial;Se ha hecho con una pieza provisional
+P-207;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.3;C03, C10;Con ensayo;
+P-207;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.6;C05, C13, C27;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-207;R-30;Fabricación;El montaje de una unidad no pasa de 90 min;90;min;Como máximo;Fabricación;9.2;C10, C20, C27;Con ensayo;
+P-207;R-31;Fabricación;El coste de materiales no pasa de 168 €;168;€;Como máximo;Cliente;9.2;C18, C27;Con ensayo;
+P-207;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.1;C05;Con ensayo;
+P-207;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.5;C10, C14, C21;Con ensayo;
+P-207;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.5;C23, C29;Con ensayo;
+P-207;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.6;C05;Con ensayo;
+P-208;R-01;Mecánica;La masa total no pasa de 8,6 kg;8,6;kg;Como máximo;Cliente;4.1;C03, C04, C05;Con ensayo;
+P-208;R-02;Mecánica;El conjunto aguanta una caída de 100 mm sobre superficie dura;100;mm;Como mínimo;Cliente;4.3;C06;Con ensayo;
+P-208;R-03;Mecánica;La carcasa soporta una fuerza de 900 N en el centro de la tapa;900;N;Como mínimo;Diseño;4.6;C11, C21;Con ensayo;
+P-208;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.1;C16;Con ensayo;
+P-208;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.2;C12, C14, C16;Con ensayo;
+P-208;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 8 N·m;8;N·m;Como mínimo;Fabricación;4.1;C07, C18;Con ensayo;
+P-208;R-07;Mecánica;El mecanismo aguanta 10000 ciclos de uso;10000;ciclos;Como mínimo;Cliente;4.1;C08, C18;Con ensayo;
+P-208;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.1;C02, C13, C21;Con ensayo;
+P-208;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.3;C21;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-208;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.4;C20;Con ensayo;
+P-208;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.2;C08, C15;Con ensayo;
+P-208;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.4;C07, C28;Con ensayo;
+P-208;R-13;Electrónica;El consumo no pasa de 1000 W;1000;W;Como máximo;Cliente;6.2;C03;Con ensayo;
+P-208;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.2;C10;Con ensayo;
+P-208;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.5;C08;Con ensayo;
+P-208;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.6;C02, C21;Con ensayo;
+P-208;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.5;C17, C24;Con ensayo;
+P-208;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.3;C17, C19;Con ensayo;
+P-208;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.6;C06, C12;Con ensayo;
+P-208;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.4;C03;Con ensayo;
+P-208;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.2;C10, C22, C23;Sin ensayo;
+P-208;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.3;C16, C29;Con ensayo;
+P-208;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.1;C06, C20;Con ensayo;
+P-208;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.1;C01;Con ensayo;
+P-208;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.2;C10;Sin ensayo;
+P-208;R-26;Ambiente;El ruido a un metro no pasa de 74 dB;74;dB;Como máximo;Cliente;8.2;C11;Con ensayo;
+P-208;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.3;C11, C28;Con ensayo;
+P-208;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.2;C20, C23, C24;Con ensayo;
+P-208;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.5;C24;Con ensayo;
+P-208;R-30;Fabricación;El montaje de una unidad no pasa de 90 min;90;min;Como máximo;Fabricación;9.3;C08, C16, C24;Con ensayo;
+P-208;R-31;Fabricación;El coste de materiales no pasa de 121 €;121;€;Como máximo;Cliente;9.1;C02, C13, C22;Sin ensayo;
+P-208;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.2;C21;Con ensayo;
+P-208;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.4;C07, C12;Sin ensayo;
+P-208;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.5;C04, C30;Con ensayo;
+P-208;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.2;C22, C30;Sin ensayo;
+P-209;R-01;Mecánica;La masa total no pasa de 1,4 kg;1,4;kg;Como máximo;Cliente;4.4;C04, C21, C22;Con ensayo;
+P-209;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.6;C14, C29;Con ensayo;
+P-209;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.3;C08, C18, C25;Con ensayo;
+P-209;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.6;C07, C10, C16;Con ensayo;
+P-209;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.3;C17, C21, C28;Con ensayo;
+P-209;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.6;C03;Con ensayo;
+P-209;R-07;Mecánica;El mecanismo aguanta 15000 ciclos de uso;15000;ciclos;Como mínimo;Cliente;4.3;C23, C24;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-209;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.1;C01, C26;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-209;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.4;C03, C30;Con ensayo;
+P-209;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.2;C12, C24, C30;Con ensayo;
+P-209;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.4;C18, C28;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-209;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.2;C07, C13;Con ensayo;
+P-209;R-13;Electrónica;El consumo no pasa de 85 W;85;W;Como máximo;Cliente;6.6;C17;Con ensayo;
+P-209;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.3;C01, C18, C28;Parcial;Falta hacerlo a la temperatura más alta
+P-209;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.6;C10, C13;Con ensayo;
+P-209;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.1;C11, C25, C29;Con ensayo;
+P-209;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.2;C05;Con ensayo;
+P-209;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.4;C15;Con ensayo;
+P-209;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.6;C24, C26;Con ensayo;
+P-209;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.1;C18;Con ensayo;
+P-209;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.6;C26;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-209;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.1;C06, C14, C20;Con ensayo;
+P-209;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.5;C03, C22, C25;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-209;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.1;C01, C15, C25;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-209;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.5;C03, C13, C22;Con ensayo;
+P-209;R-26;Ambiente;El ruido a un metro no pasa de 70 dB;70;dB;Como máximo;Cliente;8.3;C08, C12, C28;Con ensayo;
+P-209;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.6;C28;Con ensayo;
+P-209;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.6;C08;Con ensayo;
+P-209;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.5;C04, C16;Con ensayo;
+P-209;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.1;C13, C30;Con ensayo;
+P-209;R-31;Fabricación;El coste de materiales no pasa de 13 €;13;€;Como máximo;Cliente;9.1;C12, C22, C29;Con ensayo;
+P-209;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.1;C07, C13;Con ensayo;
+P-209;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.1;C06, C27, C29;Con ensayo;
+P-209;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.5;C14, C24, C26;Con ensayo;
+P-209;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.5;C05, C13;Con ensayo;
+P-210;R-01;Mecánica;La masa total no pasa de 5,1 kg;5,1;kg;Como máximo;Cliente;4.3;C07, C21;Con ensayo;
+P-210;R-02;Mecánica;El conjunto aguanta una caída de 100 mm sobre superficie dura;100;mm;Como mínimo;Cliente;4.5;C05;Sin ensayo;
+P-210;R-03;Mecánica;La carcasa soporta una fuerza de 900 N en el centro de la tapa;900;N;Como mínimo;Diseño;4.3;C14;Con ensayo;
+P-210;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.4;C17, C21;Con ensayo;
+P-210;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.1;C07, C14, C20;Sin ensayo;
+P-210;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 8 N·m;8;N·m;Como mínimo;Fabricación;4.3;C02;Con ensayo;
+P-210;R-07;Mecánica;El mecanismo aguanta 10000 ciclos de uso;10000;ciclos;Como mínimo;Cliente;4.1;C05, C11, C19;Con ensayo;
+P-210;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.4;C01, C21;Con ensayo;
+P-210;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.4;C23;Con ensayo;
+P-210;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.2;C03, C19, C24;Con ensayo;
+P-210;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.4;C29;Con ensayo;
+P-210;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.6;C20, C21;Sin ensayo;
+P-210;R-13;Electrónica;El consumo no pasa de 240 W;240;W;Como máximo;Cliente;6.6;C10, C17, C23;Parcial;Falta repetirlo con tres muestras más
+P-210;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.6;C03, C13, C20;Con ensayo;
+P-210;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.1;C03, C14;Con ensayo;
+P-210;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.6;C14;Con ensayo;
+P-210;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.1;C13, C25, C26;Sin ensayo;
+P-210;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.3;C23;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-210;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.5;C12, C19;Con ensayo;
+P-210;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.4;C10;Sin ensayo;
+P-210;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.6;C09, C19, C22;Con ensayo;
+P-210;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.5;C21, C27;Con ensayo;
+P-210;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.1;C15, C28;Con ensayo;
+P-210;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.1;C03, C21;Con ensayo;
+P-210;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.2;C03;Con ensayo;
+P-210;R-26;Ambiente;El ruido a un metro no pasa de 62 dB;62;dB;Como máximo;Cliente;8.2;C04, C24, C25;Con ensayo;
+P-210;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.5;C01, C15, C19;Sin ensayo;
+P-210;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.5;C03, C21, C26;Con ensayo;
+P-210;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.3;C02, C04, C08;Con ensayo;
+P-210;R-30;Fabricación;El montaje de una unidad no pasa de 90 min;90;min;Como máximo;Fabricación;9.6;C19;Con ensayo;
+P-210;R-31;Fabricación;El coste de materiales no pasa de 64 €;64;€;Como máximo;Cliente;9.6;C09, C20, C27;Con ensayo;
+P-210;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.2;C16, C29;Con ensayo;
+P-210;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.6;C16;Sin ensayo;
+P-210;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.2;C16, C29, C30;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-210;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.6;C11, C20, C28;Parcial;Se ha hecho con una pieza provisional
+P-211;R-01;Mecánica;La masa total no pasa de 1,6 kg;1,6;kg;Como máximo;Cliente;4.1;C10;Con ensayo;
+P-211;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.3;C04, C14;Con ensayo;
+P-211;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.4;C05, C19;Con ensayo;
+P-211;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.6;C03, C04, C26;Sin ensayo;
+P-211;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.3;C13, C14, C16;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-211;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.2;C15, C29;Con ensayo;
+P-211;R-07;Mecánica;El mecanismo aguanta 8000 ciclos de uso;8000;ciclos;Como mínimo;Cliente;4.3;C02, C03, C28;Con ensayo;
+P-211;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.2;C15, C20;Con ensayo;
+P-211;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.5;C19, C22;Con ensayo;
+P-211;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.2;C03;Con ensayo;
+P-211;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.6;C11, C12, C24;Con ensayo;
+P-211;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.4;C04, C19, C28;Con ensayo;
+P-211;R-13;Electrónica;El consumo no pasa de 750 W;750;W;Como máximo;Cliente;6.4;C20, C22;Con ensayo;
+P-211;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.3;C16;Sin ensayo;
+P-211;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.5;C13, C20;Sin ensayo;
+P-211;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.1;C04;Con ensayo;
+P-211;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.1;C02, C03, C15;Parcial;Falta hacerlo a la temperatura más alta
+P-211;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.6;C01, C17, C20;Con ensayo;
+P-211;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.4;C28;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-211;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.3;C09, C21;Sin ensayo;
+P-211;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.1;C10, C12, C24;Con ensayo;
+P-211;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.4;C29;Con ensayo;
+P-211;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.5;C27;Con ensayo;
+P-211;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.2;C01, C05;Sin ensayo;
+P-211;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.2;C10, C22;Con ensayo;
+P-211;R-26;Ambiente;El ruido a un metro no pasa de 40 dB;40;dB;Como máximo;Cliente;8.4;C09;Con ensayo;
+P-211;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.2;C04, C30;Con ensayo;
+P-211;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.3;C10, C11, C29;Con ensayo;
+P-211;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.4;C18, C20;Con ensayo;
+P-211;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.6;C14, C21, C22;Con ensayo;
+P-211;R-31;Fabricación;El coste de materiales no pasa de 14 €;14;€;Como máximo;Cliente;9.3;C02, C06, C10;Sin ensayo;
+P-211;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.3;C08;Sin ensayo;
+P-211;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.5;C02;Con ensayo;
+P-211;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.4;C11;Con ensayo;
+P-211;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.2;C03, C05, C22;Sin ensayo;
+P-212;R-01;Mecánica;La masa total no pasa de 2,2 kg;2,2;kg;Como máximo;Cliente;4.3;C06, C18;Parcial;Falta repetirlo con tres muestras más
+P-212;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.5;C20, C21;Con ensayo;
+P-212;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.4;C22, C25;Con ensayo;
+P-212;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.4;C23;Sin ensayo;
+P-212;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.4;C02, C08, C20;Parcial;Falta medirlo después del ensayo de vida
+P-212;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.3;C08, C09, C14;Con ensayo;
+P-212;R-07;Mecánica;El mecanismo aguanta 8000 ciclos de uso;8000;ciclos;Como mínimo;Cliente;4.2;C21, C23, C25;Con ensayo;
+P-212;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.5;C01, C22;Con ensayo;
+P-212;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.2;C12, C18, C27;Con ensayo;
+P-212;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.3;C10, C21, C29;Con ensayo;
+P-212;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.1;C07, C18;Parcial;Falta medirlo después del ensayo de vida
+P-212;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.4;C10;Sin ensayo;
+P-212;R-13;Electrónica;El consumo no pasa de 1000 W;1000;W;Como máximo;Cliente;6.4;C23, C26, C28;Con ensayo;
+P-212;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.6;C14;Con ensayo;
+P-212;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.5;C14, C21;Sin ensayo;
+P-212;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.1;C13;Con ensayo;
+P-212;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.2;C04, C07;Con ensayo;
+P-212;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.2;C26;Con ensayo;
+P-212;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.3;C04, C07;Con ensayo;
+P-212;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.4;C22, C26;Sin ensayo;
+P-212;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.2;C05, C22, C30;Con ensayo;
+P-212;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.2;C29;Con ensayo;
+P-212;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.5;C15, C20;Con ensayo;
+P-212;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.6;C18, C26;Sin ensayo;
+P-212;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.3;C10, C23;Con ensayo;
+P-212;R-26;Ambiente;El ruido a un metro no pasa de 40 dB;40;dB;Como máximo;Cliente;8.4;C08, C23, C25;Con ensayo;
+P-212;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.1;C04, C10, C17;Sin ensayo;
+P-212;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.5;C09, C21;Con ensayo;
+P-212;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.2;C08, C16, C28;Con ensayo;
+P-212;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.6;C04, C27;Con ensayo;
+P-212;R-31;Fabricación;El coste de materiales no pasa de 18 €;18;€;Como máximo;Cliente;9.3;C16;Con ensayo;
+P-212;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.4;C07;Sin ensayo;
+P-212;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.3;C14, C15, C30;Con ensayo;
+P-212;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.3;C27;Con ensayo;
+P-212;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.1;C24, C30;Con ensayo;
+P-213;R-01;Mecánica;La masa total no pasa de 3 kg;3;kg;Como máximo;Cliente;4.5;C13, C22, C30;Con ensayo;
+P-213;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.1;C22, C25;Parcial;Se ha hecho con una pieza provisional
+P-213;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.6;C10, C17;Con ensayo;
+P-213;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.4;C07, C17, C22;Parcial;Falta el informe del laboratorio
+P-213;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.5;C16;Con ensayo;
+P-213;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.4;C22;Sin ensayo;
+P-213;R-07;Mecánica;El mecanismo aguanta 8000 ciclos de uso;8000;ciclos;Como mínimo;Cliente;4.5;C03, C15;Parcial;Falta medirlo después del ensayo de vida
+P-213;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.5;C03, C21, C30;Parcial;Falta repetirlo con tres muestras más
+P-213;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.4;C01;Sin ensayo;
+P-213;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.3;C15, C24;Con ensayo;
+P-213;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.4;C03, C12;Sin ensayo;
+P-213;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.3;C04, C18, C19;Sin ensayo;
+P-213;R-13;Electrónica;El consumo no pasa de 2000 W;2000;W;Como máximo;Cliente;6.5;C01, C10, C29;Con ensayo;
+P-213;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.6;C09;Parcial;Solo se ha hecho en vacío
+P-213;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.1;C07, C17, C22;Sin ensayo;
+P-213;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.4;C19;Parcial;Solo se ha hecho en vacío
+P-213;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.6;C11;Con ensayo;
+P-213;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.6;C25;Sin ensayo;
+P-213;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.1;C14;Con ensayo;
+P-213;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.4;C02, C25, C27;Con ensayo;
+P-213;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.5;C07, C10, C25;Parcial;Falta hacerlo a la temperatura más alta
+P-213;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.3;C10, C11, C26;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-213;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.6;C08;Con ensayo;
+P-213;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.2;C02;Parcial;Falta hacerlo a la temperatura más alta
+P-213;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.1;C22;Con ensayo;
+P-213;R-26;Ambiente;El ruido a un metro no pasa de 42 dB;42;dB;Como máximo;Cliente;8.3;C06;Con ensayo;
+P-213;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.1;C02, C18;Con ensayo;
+P-213;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.6;C02;Con ensayo;
+P-213;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.3;C18, C21;Sin ensayo;
+P-213;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.6;C05, C07, C24;Con ensayo;
+P-213;R-31;Fabricación;El coste de materiales no pasa de 25 €;25;€;Como máximo;Cliente;9.5;C11;Con ensayo;
+P-213;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.4;C09;Sin ensayo;
+P-213;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.4;C11, C14;Con ensayo;
+P-213;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.2;C09, C15;Con ensayo;
+P-213;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.1;C08, C13, C23;Sin ensayo;
+P-214;R-01;Mecánica;La masa total no pasa de 9,4 kg;9,4;kg;Como máximo;Cliente;4.4;C10, C11;Parcial;Falta medirlo después del ensayo de vida
+P-214;R-02;Mecánica;El conjunto aguanta una caída de 100 mm sobre superficie dura;100;mm;Como mínimo;Cliente;4.1;C09, C15;Con ensayo;
+P-214;R-03;Mecánica;La carcasa soporta una fuerza de 900 N en el centro de la tapa;900;N;Como mínimo;Diseño;4.5;C05, C25;Con ensayo;
+P-214;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.1;C04, C26;Con ensayo;
+P-214;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.5;C07, C28;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-214;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 8 N·m;8;N·m;Como mínimo;Fabricación;4.3;C08, C22;Con ensayo;
+P-214;R-07;Mecánica;El mecanismo aguanta 10000 ciclos de uso;10000;ciclos;Como mínimo;Cliente;4.3;C10;Parcial;Solo se ha hecho en vacío
+P-214;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.1;C01, C03, C04;Sin ensayo;
+P-214;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.3;C07;Con ensayo;
+P-214;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.5;C07, C16;Con ensayo;
+P-214;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.6;C09, C16;Con ensayo;
+P-214;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.1;C02, C07;Con ensayo;
+P-214;R-13;Electrónica;El consumo no pasa de 1800 W;1800;W;Como máximo;Cliente;6.5;C08, C12;Con ensayo;
+P-214;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.5;C19;Con ensayo;
+P-214;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.3;C06;Con ensayo;
+P-214;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.5;C09, C20;Con ensayo;
+P-214;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.4;C12;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-214;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.5;C15, C25, C29;Sin ensayo;
+P-214;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.2;C29;Sin ensayo;
+P-214;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.1;C03;Con ensayo;
+P-214;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.4;C05, C23;Parcial;Falta medirlo después del ensayo de vida
+P-214;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.6;C05, C06, C21;Con ensayo;
+P-214;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.2;C02;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-214;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.5;C01, C21;Con ensayo;
+P-214;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.2;C09;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-214;R-26;Ambiente;El ruido a un metro no pasa de 48 dB;48;dB;Como máximo;Cliente;8.1;C09, C19, C30;Con ensayo;
+P-214;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.4;C02, C27, C29;Sin ensayo;
+P-214;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.2;C24;Sin ensayo;
+P-214;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.2;C01, C13, C27;Con ensayo;
+P-214;R-30;Fabricación;El montaje de una unidad no pasa de 90 min;90;min;Como máximo;Fabricación;9.1;C13, C29;Sin ensayo;
+P-214;R-31;Fabricación;El coste de materiales no pasa de 69 €;69;€;Como máximo;Cliente;9.1;C06, C10;Sin ensayo;
+P-214;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.5;C02, C18;Con ensayo;
+P-214;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.4;C09, C15, C16;Con ensayo;
+P-214;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.6;C05, C22;Sin ensayo;
+P-214;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.2;C16, C25;Con ensayo;
+P-215;R-01;Mecánica;La masa total no pasa de 12,5 kg;12,5;kg;Como máximo;Cliente;4.3;C14;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-215;R-02;Mecánica;El conjunto aguanta una caída de 100 mm sobre superficie dura;100;mm;Como mínimo;Cliente;4.1;C12, C19;Con ensayo;
+P-215;R-03;Mecánica;La carcasa soporta una fuerza de 900 N en el centro de la tapa;900;N;Como mínimo;Diseño;4.4;C13, C26;Con ensayo;
+P-215;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.4;C06, C13, C14;Con ensayo;
+P-215;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.3;C23;Con ensayo;
+P-215;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 8 N·m;8;N·m;Como mínimo;Fabricación;4.4;C05;Con ensayo;
+P-215;R-07;Mecánica;El mecanismo aguanta 20000 ciclos de uso;20000;ciclos;Como mínimo;Cliente;4.3;C08, C09, C12;Con ensayo;
+P-215;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.4;C03, C10, C21;Parcial;Falta repetirlo con tres muestras más
+P-215;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.1;C01, C21;Con ensayo;
+P-215;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.1;C03, C04, C05;Con ensayo;
+P-215;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.5;C16, C20, C30;Con ensayo;
+P-215;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.1;C08;Con ensayo;
+P-215;R-13;Electrónica;El consumo no pasa de 1250 W;1250;W;Como máximo;Cliente;6.1;C20, C29, C30;Con ensayo;
+P-215;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.4;C08, C25;Con ensayo;
+P-215;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.1;C18, C24;Con ensayo;
+P-215;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.1;C30;Con ensayo;
+P-215;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.2;C06, C09, C25;Con ensayo;
+P-215;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.1;C01, C14;Con ensayo;
+P-215;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.1;C19;Con ensayo;
+P-215;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.6;C22, C29;Con ensayo;
+P-215;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.5;C13, C21;Con ensayo;
+P-215;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.6;C09, C30;Con ensayo;
+P-215;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.5;C17;Con ensayo;
+P-215;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.4;C20, C22;Con ensayo;
+P-215;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.5;C24, C25;Con ensayo;
+P-215;R-26;Ambiente;El ruido a un metro no pasa de 56 dB;56;dB;Como máximo;Cliente;8.5;C24;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-215;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.2;C07, C17;Con ensayo;
+P-215;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.6;C08, C13, C30;Sin ensayo;
+P-215;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.5;C20, C23;Con ensayo;
+P-215;R-30;Fabricación;El montaje de una unidad no pasa de 90 min;90;min;Como máximo;Fabricación;9.6;C20;Con ensayo;
+P-215;R-31;Fabricación;El coste de materiales no pasa de 71 €;71;€;Como máximo;Cliente;9.1;C09, C20;Con ensayo;
+P-215;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.4;C11, C23;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-215;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.6;C18, C30;Con ensayo;
+P-215;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.3;C06, C22;Con ensayo;
+P-215;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.3;C14, C17, C26;Con ensayo;
+P-216;R-01;Mecánica;La masa total no pasa de 4,1 kg;4,1;kg;Como máximo;Cliente;4.1;C04, C10;Con ensayo;
+P-216;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.5;C20;Parcial;Falta hacerlo a la temperatura más alta
+P-216;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.4;C28;Con ensayo;
+P-216;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.2;C14, C23;Parcial;Falta el informe del laboratorio
+P-216;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.5;C05, C09;Con ensayo;
+P-216;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.3;C17;Con ensayo;
+P-216;R-07;Mecánica;El mecanismo aguanta 8000 ciclos de uso;8000;ciclos;Como mínimo;Cliente;4.3;C08;Con ensayo;
+P-216;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.6;C13;Con ensayo;
+P-216;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.2;C17, C19;Con ensayo;
+P-216;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.2;C13, C18, C26;Con ensayo;
+P-216;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.1;C03, C12, C17;Con ensayo;
+P-216;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.2;C05, C06, C17;Con ensayo;
+P-216;R-13;Electrónica;El consumo no pasa de 280 W;280;W;Como máximo;Cliente;6.3;C22;Con ensayo;
+P-216;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.1;C01;Sin ensayo;
+P-216;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.1;C12;Con ensayo;
+P-216;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.3;C01, C20;Con ensayo;
+P-216;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.1;C18, C19, C30;Con ensayo;
+P-216;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.3;C12, C28;Parcial;Solo se ha hecho en vacío
+P-216;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.5;C07, C11, C25;Parcial;Falta hacerlo a la temperatura más alta
+P-216;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.3;C13;Con ensayo;
+P-216;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.6;C11, C22;Con ensayo;
+P-216;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.3;C29;Con ensayo;
+P-216;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.5;C09, C11, C28;Sin ensayo;
+P-216;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.2;C21;Con ensayo;
+P-216;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.4;C09;Con ensayo;
+P-216;R-26;Ambiente;El ruido a un metro no pasa de 35 dB;35;dB;Como máximo;Cliente;8.6;C07, C14;Sin ensayo;
+P-216;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.5;C18;Con ensayo;
+P-216;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.3;C14, C22, C28;Con ensayo;
+P-216;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.1;C07, C17, C26;Con ensayo;
+P-216;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.6;C11, C16, C29;Sin ensayo;
+P-216;R-31;Fabricación;El coste de materiales no pasa de 29 €;29;€;Como máximo;Cliente;9.6;C22, C25;Con ensayo;
+P-216;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.2;C11, C16, C25;Con ensayo;
+P-216;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.2;C07, C20;Parcial;Solo se ha hecho en vacío
+P-216;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.6;C28;Sin ensayo;
+P-216;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.3;C02;Sin ensayo;
+P-217;R-01;Mecánica;La masa total no pasa de 2,7 kg;2,7;kg;Como máximo;Cliente;4.3;C08;Con ensayo;
+P-217;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.1;C05, C14, C15;Con ensayo;
+P-217;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.5;C03;Con ensayo;
+P-217;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.3;C07, C08, C13;Con ensayo;
+P-217;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.3;C09, C27;Con ensayo;
+P-217;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.5;C03, C15;Con ensayo;
+P-217;R-07;Mecánica;El mecanismo aguanta 8000 ciclos de uso;8000;ciclos;Como mínimo;Cliente;4.1;C01;Con ensayo;
+P-217;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.2;C02;Con ensayo;
+P-217;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.4;C07;Con ensayo;
+P-217;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.6;C16;Sin ensayo;
+P-217;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.6;C08, C24, C29;Con ensayo;
+P-217;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.1;C16;Con ensayo;
+P-217;R-13;Electrónica;El consumo no pasa de 700 W;700;W;Como máximo;Cliente;6.5;C22;Sin ensayo;
+P-217;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.1;C10, C12, C30;Con ensayo;
+P-217;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.1;C01, C06, C24;Con ensayo;
+P-217;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.3;C02, C18;Parcial;Falta repetirlo con tres muestras más
+P-217;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.1;C04, C11;Con ensayo;
+P-217;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.1;C04, C16, C18;Con ensayo;
+P-217;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.6;C20, C29;Con ensayo;
+P-217;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.2;C04;Con ensayo;
+P-217;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.1;C18, C29;Con ensayo;
+P-217;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.1;C06;Con ensayo;
+P-217;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.2;C18, C26;Con ensayo;
+P-217;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.6;C04, C17, C19;Con ensayo;
+P-217;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.3;C05, C13;Con ensayo;
+P-217;R-26;Ambiente;El ruido a un metro no pasa de 38 dB;38;dB;Como máximo;Cliente;8.2;C15;Con ensayo;
+P-217;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.3;C10, C18;Sin ensayo;
+P-217;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.6;C27;Con ensayo;
+P-217;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.3;C05, C26;Sin ensayo;
+P-217;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.2;C11, C24, C28;Parcial;Falta hacerlo a la temperatura más alta
+P-217;R-31;Fabricación;El coste de materiales no pasa de 21 €;21;€;Como máximo;Cliente;9.4;C01, C24;Con ensayo;
+P-217;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.3;C07;Con ensayo;
+P-217;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.4;C09, C26, C30;Sin ensayo;
+P-217;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.2;C25;Con ensayo;
+P-217;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.2;C15;Con ensayo;
+P-218;R-01;Mecánica;La masa total no pasa de 1,5 kg;1,5;kg;Como máximo;Cliente;4.1;C03;Sin ensayo;
+P-218;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.2;C23, C26;Con ensayo;
+P-218;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.2;C29;Con ensayo;
+P-218;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.1;C19;Con ensayo;
+P-218;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.4;C20, C26, C28;Con ensayo;
+P-218;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.1;C01, C05, C16;Sin ensayo;
+P-218;R-07;Mecánica;El mecanismo aguanta 6000 ciclos de uso;6000;ciclos;Como mínimo;Cliente;4.5;C13, C28;Parcial;Falta hacerlo a la temperatura más alta
+P-218;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.5;C07, C23, C29;Parcial;Falta hacerlo a la temperatura más alta
+P-218;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.4;C03, C23;Con ensayo;
+P-218;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.6;C29;Con ensayo;
+P-218;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.4;C25;Con ensayo;
+P-218;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.3;C02;Con ensayo;
+P-218;R-13;Electrónica;El consumo no pasa de 25 W;25;W;Como máximo;Cliente;6.5;C01;Con ensayo;
+P-218;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.1;C01, C14, C21;Con ensayo;
+P-218;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.6;C01, C05;Con ensayo;
+P-218;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.4;C05, C25, C29;Con ensayo;
+P-218;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.6;C26, C27;Con ensayo;
+P-218;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.3;C03, C07;Parcial;Falta hacerlo a la temperatura más alta
+P-218;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.5;C15;Con ensayo;
+P-218;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.1;C10, C28;Con ensayo;
+P-218;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.1;C25;Con ensayo;
+P-218;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.5;C05, C11, C18;Parcial;Se ha hecho con una pieza provisional
+P-218;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.6;C09, C22, C23;Con ensayo;
+P-218;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.1;C18, C25;Sin ensayo;
+P-218;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.5;C21, C23, C26;Con ensayo;
+P-218;R-26;Ambiente;El ruido a un metro no pasa de 30 dB;30;dB;Como máximo;Cliente;8.5;C20, C21, C28;Con ensayo;
+P-218;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.1;C14;Con ensayo;
+P-218;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.2;C25;Con ensayo;
+P-218;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.6;C11, C13, C27;Con ensayo;
+P-218;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.2;C15;Sin ensayo;
+P-218;R-31;Fabricación;El coste de materiales no pasa de 15 €;15;€;Como máximo;Cliente;9.5;C06, C20;Con ensayo;
+P-218;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.5;C04, C28;Con ensayo;
+P-218;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.5;C05;Con ensayo;
+P-218;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.2;C29;Con ensayo;
+P-218;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.6;C26;Con ensayo;
+P-219;R-01;Mecánica;La masa total no pasa de 2,4 kg;2,4;kg;Como máximo;Cliente;4.3;C03, C11;Con ensayo;
+P-219;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.1;C17;Sin ensayo;
+P-219;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.2;C05, C09, C20;Con ensayo;
+P-219;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.2;C05, C28;Con ensayo;
+P-219;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.3;C11, C30;Con ensayo;
+P-219;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.4;C02, C19;Sin ensayo;
+P-219;R-07;Mecánica;El mecanismo aguanta 12000 ciclos de uso;12000;ciclos;Como mínimo;Cliente;4.1;C14;Con ensayo;
+P-219;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.5;C03, C22;Sin ensayo;
+P-219;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.6;C08;Con ensayo;
+P-219;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.1;C17, C24, C28;Con ensayo;
+P-219;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.3;C06;Parcial;Falta medirlo después del ensayo de vida
+P-219;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.3;C08, C09, C11;Con ensayo;
+P-219;R-13;Electrónica;El consumo no pasa de 120 W;120;W;Como máximo;Cliente;6.3;C19, C28;Con ensayo;
+P-219;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.3;C15, C18;Sin ensayo;
+P-219;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.6;C02, C19, C26;Con ensayo;
+P-219;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.1;C02, C27;Con ensayo;
+P-219;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.3;C05;Sin ensayo;
+P-219;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.1;C10, C19;Sin ensayo;
+P-219;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.4;C12;Con ensayo;
+P-219;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.4;C03, C24, C25;Con ensayo;
+P-219;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.2;C02, C24, C28;Con ensayo;
+P-219;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.6;C02, C22;Con ensayo;
+P-219;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.3;C07, C09, C29;Parcial;Falta el informe del laboratorio
+P-219;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.4;C10, C17;Parcial;Solo se ha hecho en vacío
+P-219;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.4;C10, C19, C23;Sin ensayo;
+P-219;R-26;Ambiente;El ruido a un metro no pasa de 72 dB;72;dB;Como máximo;Cliente;8.5;C05, C08, C18;Sin ensayo;
+P-219;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.3;C26;Con ensayo;
+P-219;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.1;C09, C14;Con ensayo;
+P-219;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.6;C25;Sin ensayo;
+P-219;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.1;C06, C15, C16;Parcial;Se ha hecho con una pieza provisional
+P-219;R-31;Fabricación;El coste de materiales no pasa de 33 €;33;€;Como máximo;Cliente;9.6;C11, C15, C28;Con ensayo;
+P-219;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.3;C03, C13, C29;Con ensayo;
+P-219;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.4;C01, C12;Sin ensayo;
+P-219;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.5;C18;Con ensayo;
+P-219;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.1;C22, C23;Con ensayo;
+P-220;R-01;Mecánica;La masa total no pasa de 3,3 kg;3,3;kg;Como máximo;Cliente;4.6;C02;Con ensayo;
+P-220;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.6;C16;Con ensayo;
+P-220;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.3;C04, C20, C21;Con ensayo;
+P-220;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.4;C30;Con ensayo;
+P-220;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.4;C13, C16;Con ensayo;
+P-220;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.6;C10, C24;Con ensayo;
+P-220;R-07;Mecánica;El mecanismo aguanta 6000 ciclos de uso;6000;ciclos;Como mínimo;Cliente;4.4;C03;Con ensayo;
+P-220;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.5;C23, C27;Con ensayo;
+P-220;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.3;C29;Con ensayo;
+P-220;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.2;C12, C14;Parcial;Se ha hecho con una pieza provisional
+P-220;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.4;C10, C23;Con ensayo;
+P-220;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.1;C04, C11, C12;Con ensayo;
+P-220;R-13;Electrónica;El consumo no pasa de 350 W;350;W;Como máximo;Cliente;6.4;C05;Parcial;Falta el informe del laboratorio
+P-220;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.1;C13, C22;Con ensayo;
+P-220;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.2;C01, C27;Con ensayo;
+P-220;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.6;C02, C06, C07;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-220;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.1;C02, C04, C25;Con ensayo;
+P-220;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.2;C10, C19, C28;Sin ensayo;
+P-220;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.5;C02, C04;Con ensayo;
+P-220;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.1;C23;Parcial;Falta hacerlo a la temperatura más alta
+P-220;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.1;C20, C23;Con ensayo;
+P-220;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.2;C23, C28;Con ensayo;
+P-220;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.6;C30;Con ensayo;
+P-220;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.1;C05, C14, C25;Con ensayo;
+P-220;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.3;C07;Con ensayo;
+P-220;R-26;Ambiente;El ruido a un metro no pasa de 52 dB;52;dB;Como máximo;Cliente;8.2;C09;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-220;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.6;C09, C13;Con ensayo;
+P-220;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.5;C01, C29;Con ensayo;
+P-220;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.4;C01, C02, C23;Con ensayo;
+P-220;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.6;C01, C15, C28;Con ensayo;
+P-220;R-31;Fabricación;El coste de materiales no pasa de 31 €;31;€;Como máximo;Cliente;9.4;C21, C30;Parcial;Falta medirlo después del ensayo de vida
+P-220;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.3;C01, C02, C07;Sin ensayo;
+P-220;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.2;C23;Parcial;Falta hacerlo a la temperatura más alta
+P-220;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.3;C18, C22, C23;Con ensayo;
+P-220;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.1;C25;Con ensayo;
+P-221;R-01;Mecánica;La masa total no pasa de 5,6 kg;5,6;kg;Como máximo;Cliente;4.6;C20;Sin ensayo;
+P-221;R-02;Mecánica;El conjunto aguanta una caída de 100 mm sobre superficie dura;100;mm;Como mínimo;Cliente;4.4;C10, C30;Sin ensayo;
+P-221;R-03;Mecánica;La carcasa soporta una fuerza de 900 N en el centro de la tapa;900;N;Como mínimo;Diseño;4.3;C04, C09, C19;Con ensayo;
+P-221;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.5;C07, C28;Con ensayo;
+P-221;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.5;C04, C26;Con ensayo;
+P-221;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 8 N·m;8;N·m;Como mínimo;Fabricación;4.3;C16, C24;Parcial;Falta medirlo después del ensayo de vida
+P-221;R-07;Mecánica;El mecanismo aguanta 7000 ciclos de uso;7000;ciclos;Como mínimo;Cliente;4.2;C16, C22, C24;Sin ensayo;
+P-221;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.1;C05, C22;Con ensayo;
+P-221;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.4;C18, C24;Con ensayo;
+P-221;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.6;C25;Con ensayo;
+P-221;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.5;C22;Con ensayo;
+P-221;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.5;C02, C18, C30;Sin ensayo;
+P-221;R-13;Electrónica;El consumo no pasa de 600 W;600;W;Como máximo;Cliente;6.4;C17, C22;Con ensayo;
+P-221;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.5;C09, C22, C24;Con ensayo;
+P-221;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.5;C09, C30;Parcial;Falta el informe del laboratorio
+P-221;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.2;C01, C22, C28;Con ensayo;
+P-221;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.5;C07;Sin ensayo;
+P-221;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.1;C01, C12;Con ensayo;
+P-221;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.2;C17, C22;Sin ensayo;
+P-221;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.2;C26;Sin ensayo;
+P-221;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.1;C23;Sin ensayo;
+P-221;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.2;C10, C12, C21;Con ensayo;
+P-221;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.6;C01, C07, C30;Sin ensayo;
+P-221;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.1;C01, C24, C30;Con ensayo;
+P-221;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.2;C05, C08;Con ensayo;
+P-221;R-26;Ambiente;El ruido a un metro no pasa de 54 dB;54;dB;Como máximo;Cliente;8.1;C13;Con ensayo;
+P-221;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.3;C10, C29;Con ensayo;
+P-221;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.2;C01, C23;Con ensayo;
+P-221;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.4;C21, C26;Con ensayo;
+P-221;R-30;Fabricación;El montaje de una unidad no pasa de 90 min;90;min;Como máximo;Fabricación;9.1;C25;Con ensayo;
+P-221;R-31;Fabricación;El coste de materiales no pasa de 52 €;52;€;Como máximo;Cliente;9.6;C05, C21, C26;Sin ensayo;
+P-221;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.4;C01;Sin ensayo;
+P-221;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.5;C12, C29;Con ensayo;
+P-221;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.3;C12;Parcial;Falta hacerlo a la temperatura más alta
+P-221;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.3;C12;Parcial;Falta hacerlo a la temperatura más alta
+P-222;R-01;Mecánica;La masa total no pasa de 9,8 kg;9,8;kg;Como máximo;Cliente;4.1;C10, C11;Sin ensayo;
+P-222;R-02;Mecánica;El conjunto aguanta una caída de 100 mm sobre superficie dura;100;mm;Como mínimo;Cliente;4.2;C25;Con ensayo;
+P-222;R-03;Mecánica;La carcasa soporta una fuerza de 900 N en el centro de la tapa;900;N;Como mínimo;Diseño;4.3;C03, C13, C29;Con ensayo;
+P-222;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.5;C06, C28;Sin ensayo;
+P-222;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.2;C12, C16, C26;Con ensayo;
+P-222;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 8 N·m;8;N·m;Como mínimo;Fabricación;4.1;C23;Con ensayo;
+P-222;R-07;Mecánica;El mecanismo aguanta 25000 ciclos de uso;25000;ciclos;Como mínimo;Cliente;4.5;C01;Con ensayo;
+P-222;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.1;C28;Con ensayo;
+P-222;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.6;C19, C23, C29;Con ensayo;
+P-222;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.3;C07, C16;Parcial;Falta hacerlo a la temperatura más alta
+P-222;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.2;C06, C11, C21;Sin ensayo;
+P-222;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.5;C08, C19;Sin ensayo;
+P-222;R-13;Electrónica;El consumo no pasa de 165 W;165;W;Como máximo;Cliente;6.6;C06, C20, C25;Sin ensayo;
+P-222;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.4;C19;Parcial;Falta el informe del laboratorio
+P-222;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.6;C03, C12, C21;Con ensayo;
+P-222;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.4;C14, C15, C17;Con ensayo;
+P-222;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.5;C21;Sin ensayo;
+P-222;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.3;C29;Con ensayo;
+P-222;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.2;C03, C06;Con ensayo;
+P-222;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.5;C18, C23;Con ensayo;
+P-222;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.5;C10, C25, C30;Con ensayo;
+P-222;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.6;C16, C23, C30;Con ensayo;
+P-222;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.6;C02, C13, C18;Sin ensayo;
+P-222;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.4;C04, C08, C28;Con ensayo;
+P-222;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.4;C09;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-222;R-26;Ambiente;El ruido a un metro no pasa de 64 dB;64;dB;Como máximo;Cliente;8.1;C10, C18;Parcial;Falta hacerlo a la temperatura más alta
+P-222;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.4;C05, C30;Con ensayo;
+P-222;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.4;C07;Con ensayo;
+P-222;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.6;C02, C10, C20;Con ensayo;
+P-222;R-30;Fabricación;El montaje de una unidad no pasa de 90 min;90;min;Como máximo;Fabricación;9.3;C07, C23;Con ensayo;
+P-222;R-31;Fabricación;El coste de materiales no pasa de 66 €;66;€;Como máximo;Cliente;9.5;C29;Parcial;Solo se ha hecho en vacío
+P-222;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.4;C13, C25, C30;Sin ensayo;
+P-222;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.6;C04, C28;Parcial;Falta repetirlo con tres muestras más
+P-222;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.3;C07, C17;Con ensayo;
+P-222;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.1;C15;Parcial;Falta medirlo después del ensayo de vida
+P-223;R-01;Mecánica;La masa total no pasa de 14,2 kg;14,2;kg;Como máximo;Cliente;4.5;C26, C29;Sin ensayo;
+P-223;R-02;Mecánica;El conjunto aguanta una caída de 100 mm sobre superficie dura;100;mm;Como mínimo;Cliente;4.1;C05, C23, C25;Con ensayo;
+P-223;R-03;Mecánica;La carcasa soporta una fuerza de 900 N en el centro de la tapa;900;N;Como mínimo;Diseño;4.1;C18, C28;Con ensayo;
+P-223;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.1;C11, C28;Sin ensayo;
+P-223;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.6;C19, C22, C28;Con ensayo;
+P-223;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 8 N·m;8;N·m;Como mínimo;Fabricación;4.1;C04;Con ensayo;
+P-223;R-07;Mecánica;El mecanismo aguanta 50000 ciclos de uso;50000;ciclos;Como mínimo;Cliente;4.5;C03, C13;Con ensayo;
+P-223;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.5;C08, C14;Con ensayo;
+P-223;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.6;C17, C29;Sin ensayo;
+P-223;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.4;C03, C19;Con ensayo;
+P-223;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.6;C05;Con ensayo;
+P-223;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.2;C01, C10, C14;Con ensayo;
+P-223;R-13;Electrónica;El consumo no pasa de 70 W;70;W;Como máximo;Cliente;6.2;C20;Sin ensayo;
+P-223;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.6;C05, C14;Con ensayo;
+P-223;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.6;C07, C17, C18;Con ensayo;
+P-223;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.3;C08;Con ensayo;
+P-223;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.5;C04, C08;Sin ensayo;
+P-223;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.6;C14;Con ensayo;
+P-223;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.6;C08;Sin ensayo;
+P-223;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.3;C13;Con ensayo;
+P-223;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.5;C21, C28;Con ensayo;
+P-223;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.6;C12, C13, C26;Con ensayo;
+P-223;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.2;C12, C17, C20;Con ensayo;
+P-223;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.3;C02, C06;Con ensayo;
+P-223;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.4;C03, C05, C28;Sin ensayo;
+P-223;R-26;Ambiente;El ruido a un metro no pasa de 38 dB;38;dB;Como máximo;Cliente;8.3;C11, C28;Con ensayo;
+P-223;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.6;C21;Con ensayo;
+P-223;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.6;C12;Con ensayo;
+P-223;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.3;C11, C30;Con ensayo;
+P-223;R-30;Fabricación;El montaje de una unidad no pasa de 90 min;90;min;Como máximo;Fabricación;9.6;C13;Parcial;Falta medirlo después del ensayo de vida
+P-223;R-31;Fabricación;El coste de materiales no pasa de 95 €;95;€;Como máximo;Cliente;9.5;C02, C08;Parcial;Falta el informe del laboratorio
+P-223;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.3;C06, C24;Sin ensayo;
+P-223;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.6;C01, C24;Con ensayo;
+P-223;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.1;C09, C14;Parcial;Falta el informe del laboratorio
+P-223;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.4;C01, C10;Con ensayo;
+P-224;R-01;Mecánica;La masa total no pasa de 2,7 kg;2,7;kg;Como máximo;Cliente;4.2;C13, C21, C25;Con ensayo;
+P-224;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.6;C30;Con ensayo;
+P-224;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.6;C05, C10, C14;Con ensayo;
+P-224;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.1;C01, C16, C18;Con ensayo;
+P-224;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.1;C13, C26, C29;Con ensayo;
+P-224;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.5;C11;Con ensayo;
+P-224;R-07;Mecánica;El mecanismo aguanta 12000 ciclos de uso;12000;ciclos;Como mínimo;Cliente;4.3;C16, C30;Con ensayo;
+P-224;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.4;C08, C14, C20;Con ensayo;
+P-224;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.5;C04, C26;Con ensayo;
+P-224;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.3;C16;Con ensayo;
+P-224;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.5;C17, C21;Con ensayo;
+P-224;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.3;C23, C26, C30;Con ensayo;
+P-224;R-13;Electrónica;El consumo no pasa de 400 W;400;W;Como máximo;Cliente;6.6;C23;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-224;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.2;C14, C16;Con ensayo;
+P-224;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.2;C15;Con ensayo;
+P-224;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.4;C11, C25;Con ensayo;
+P-224;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.2;C30;Con ensayo;
+P-224;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.2;C09, C24;Con ensayo;
+P-224;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.3;C10;Con ensayo;
+P-224;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.6;C27;Con ensayo;
+P-224;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.1;C05;Con ensayo;
+P-224;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.4;C16, C26;Con ensayo;
+P-224;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.6;C15, C29;Con ensayo;
+P-224;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.3;C02, C15, C27;Con ensayo;
+P-224;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.2;C01, C10, C21;Con ensayo;
+P-224;R-26;Ambiente;El ruido a un metro no pasa de 78 dB;78;dB;Como máximo;Cliente;8.5;C05, C10, C24;Con ensayo;
+P-224;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.6;C15;Sin ensayo;
+P-224;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.3;C08;Con ensayo;
+P-224;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.5;C20;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-224;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.2;C16, C28;Con ensayo;
+P-224;R-31;Fabricación;El coste de materiales no pasa de 92 €;92;€;Como máximo;Cliente;9.1;C22, C29;Con ensayo;
+P-224;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.2;C05, C26;Con ensayo;
+P-224;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.6;C06, C23;Con ensayo;
+P-224;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.4;C12, C20, C24;Con ensayo;
+P-224;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.1;C02, C23;Con ensayo;
+P-225;R-01;Mecánica;La masa total no pasa de 5,2 kg;5,2;kg;Como máximo;Cliente;4.5;C29;Parcial;Falta hacerlo a la temperatura más alta
+P-225;R-02;Mecánica;El conjunto aguanta una caída de 100 mm sobre superficie dura;100;mm;Como mínimo;Cliente;4.5;C23;Con ensayo;
+P-225;R-03;Mecánica;La carcasa soporta una fuerza de 900 N en el centro de la tapa;900;N;Como mínimo;Diseño;4.4;C22;Parcial;Falta el informe del laboratorio
+P-225;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.4;C01, C17;Con ensayo;
+P-225;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.6;C19;Con ensayo;
+P-225;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 8 N·m;8;N·m;Como mínimo;Fabricación;4.4;C23;Con ensayo;
+P-225;R-07;Mecánica;El mecanismo aguanta 12000 ciclos de uso;12000;ciclos;Como mínimo;Cliente;4.3;C01, C11;Sin ensayo;
+P-225;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.1;C02, C05, C26;Parcial;Solo se ha hecho en vacío
+P-225;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.5;C08, C13;Con ensayo;
+P-225;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.6;C01, C18, C23;Con ensayo;
+P-225;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.6;C02;Con ensayo;
+P-225;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.4;C24, C26, C29;Con ensayo;
+P-225;R-13;Electrónica;El consumo no pasa de 800 W;800;W;Como máximo;Cliente;6.3;C12;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-225;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.3;C06, C11;Con ensayo;
+P-225;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.6;C03;Con ensayo;
+P-225;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.1;C08, C10, C21;Con ensayo;
+P-225;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.5;C02, C07, C15;Con ensayo;
+P-225;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.1;C08, C22;Con ensayo;
+P-225;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.2;C05, C15;Con ensayo;
+P-225;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.5;C26;Con ensayo;
+P-225;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.4;C12;Con ensayo;
+P-225;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.1;C19;Con ensayo;
+P-225;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.2;C10, C11;Con ensayo;
+P-225;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.4;C04, C22, C23;Con ensayo;
+P-225;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.1;C11;Con ensayo;
+P-225;R-26;Ambiente;El ruido a un metro no pasa de 75 dB;75;dB;Como máximo;Cliente;8.1;C01;Con ensayo;
+P-225;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.3;C03, C15;Con ensayo;
+P-225;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.2;C01, C15, C22;Con ensayo;
+P-225;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.2;C13, C26, C30;Con ensayo;
+P-225;R-30;Fabricación;El montaje de una unidad no pasa de 90 min;90;min;Como máximo;Fabricación;9.2;C11, C13, C22;Con ensayo;
+P-225;R-31;Fabricación;El coste de materiales no pasa de 61 €;61;€;Como máximo;Cliente;9.4;C07, C08;Con ensayo;
+P-225;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.1;C01, C02, C29;Con ensayo;
+P-225;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.6;C03, C23;Con ensayo;
+P-225;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.2;C03, C13, C24;Con ensayo;
+P-225;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.2;C10, C22, C25;Con ensayo;
+P-226;R-01;Mecánica;La masa total no pasa de 3,6 kg;3,6;kg;Como máximo;Cliente;4.6;C18, C19;Parcial;Se ha hecho con una pieza provisional
+P-226;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.1;C20;Con ensayo;
+P-226;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.5;C09;Sin ensayo;
+P-226;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.1;C01, C30;Con ensayo;
+P-226;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.1;C08, C14, C26;Sin ensayo;
+P-226;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.1;C27;Con ensayo;
+P-226;R-07;Mecánica;El mecanismo aguanta 15000 ciclos de uso;15000;ciclos;Como mínimo;Cliente;4.4;C08, C13;Con ensayo;
+P-226;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.3;C17, C24;Parcial;Se ha hecho con una pieza provisional
+P-226;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.6;C03, C04, C25;Con ensayo;
+P-226;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.2;C04;Con ensayo;
+P-226;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.2;C01, C28;Con ensayo;
+P-226;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.5;C13, C16;Con ensayo;
+P-226;R-13;Electrónica;El consumo no pasa de 45 W;45;W;Como máximo;Cliente;6.1;C09, C18, C27;Con ensayo;
+P-226;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.4;C11, C19, C21;Parcial;Falta repetirlo con tres muestras más
+P-226;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.2;C08;Con ensayo;
+P-226;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.5;C05, C27;Sin ensayo;
+P-226;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.4;C02, C10, C23;Con ensayo;
+P-226;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.1;C02, C07, C09;Con ensayo;
+P-226;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.5;C27;Con ensayo;
+P-226;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.3;C13;Sin ensayo;
+P-226;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.3;C16;Con ensayo;
+P-226;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.5;C09;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-226;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.2;C13;Con ensayo;
+P-226;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.1;C29;Con ensayo;
+P-226;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.4;C18;Con ensayo;
+P-226;R-26;Ambiente;El ruido a un metro no pasa de 65 dB;65;dB;Como máximo;Cliente;8.6;C08, C14, C29;Sin ensayo;
+P-226;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.6;C06, C21;Con ensayo;
+P-226;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.5;C02, C27;Con ensayo;
+P-226;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.2;C01, C20;Sin ensayo;
+P-226;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.1;C13, C25;Con ensayo;
+P-226;R-31;Fabricación;El coste de materiales no pasa de 118 €;118;€;Como máximo;Cliente;9.5;C30;Sin ensayo;
+P-226;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.1;C09, C11;Parcial;Se ha hecho con una pieza provisional
+P-226;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.1;C06, C28, C29;Con ensayo;
+P-226;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.4;C13;Con ensayo;
+P-226;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.1;C04, C29;Con ensayo;
+P-227;R-01;Mecánica;La masa total no pasa de 2,8 kg;2,8;kg;Como máximo;Cliente;4.1;C08, C16;Con ensayo;
+P-227;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.5;C11;Con ensayo;
+P-227;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.2;C02;Con ensayo;
+P-227;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.4;C01, C02, C10;Parcial;Solo se ha hecho en vacío
+P-227;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.1;C03, C11;Con ensayo;
+P-227;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.4;C04, C09, C27;Sin ensayo;
+P-227;R-07;Mecánica;El mecanismo aguanta 8000 ciclos de uso;8000;ciclos;Como mínimo;Cliente;4.3;C22;Con ensayo;
+P-227;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.3;C06, C10, C25;Con ensayo;
+P-227;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.6;C01, C05, C25;Con ensayo;
+P-227;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.3;C11;Con ensayo;
+P-227;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.1;C26;Con ensayo;
+P-227;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.2;C01, C22;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-227;R-13;Electrónica;El consumo no pasa de 1300 W;1300;W;Como máximo;Cliente;6.3;C06, C09, C14;Con ensayo;
+P-227;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.6;C28;Con ensayo;
+P-227;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.4;C19;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-227;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.3;C13, C29;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-227;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.5;C13, C23, C29;Sin ensayo;
+P-227;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.3;C18, C23;Con ensayo;
+P-227;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.2;C13, C16, C30;Con ensayo;
+P-227;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.6;C15;Sin ensayo;
+P-227;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.3;C18;Con ensayo;
+P-227;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.4;C06;Con ensayo;
+P-227;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.1;C08, C13, C19;Parcial;Se ha hecho con una pieza provisional
+P-227;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.6;C16, C28;Sin ensayo;
+P-227;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.3;C20;Con ensayo;
+P-227;R-26;Ambiente;El ruido a un metro no pasa de 60 dB;60;dB;Como máximo;Cliente;8.4;C12, C14, C19;Con ensayo;
+P-227;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.6;C20, C25, C30;Parcial;Falta el informe del laboratorio
+P-227;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.3;C15;Con ensayo;
+P-227;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.3;C11, C16, C25;Sin ensayo;
+P-227;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.2;C06, C28;Parcial;Falta hacerlo a la temperatura más alta
+P-227;R-31;Fabricación;El coste de materiales no pasa de 37 €;37;€;Como máximo;Cliente;9.3;C15;Con ensayo;
+P-227;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.5;C01, C13, C14;Sin ensayo;
+P-227;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.6;C10, C14;Con ensayo;
+P-227;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.3;C05, C06;Con ensayo;
+P-227;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.2;C04, C14;Con ensayo;
+P-228;R-01;Mecánica;La masa total no pasa de 1,5 kg;1,5;kg;Como máximo;Cliente;4.3;C12, C28;Con ensayo;
+P-228;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.5;C20, C25;Con ensayo;
+P-228;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.1;C10, C17;Con ensayo;
+P-228;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.3;C02, C08, C29;Con ensayo;
+P-228;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.3;C03;Con ensayo;
+P-228;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.1;C05, C15, C20;Parcial;Se ha hecho con una pieza provisional
+P-228;R-07;Mecánica;El mecanismo aguanta 10000 ciclos de uso;10000;ciclos;Como mínimo;Cliente;4.5;C09;Sin ensayo;
+P-228;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.3;C01, C15, C29;Parcial;Falta el informe del laboratorio
+P-228;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.3;C10;Con ensayo;
+P-228;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.2;C23, C25;Con ensayo;
+P-228;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.6;C08, C22, C25;Sin ensayo;
+P-228;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.6;C03, C15;Con ensayo;
+P-228;R-13;Electrónica;El consumo no pasa de 2400 W;2400;W;Como máximo;Cliente;6.1;C15, C25;Con ensayo;
+P-228;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.5;C05, C08;Con ensayo;
+P-228;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.6;C19;Con ensayo;
+P-228;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.4;C13, C24, C29;Con ensayo;
+P-228;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.3;C14, C18, C23;Con ensayo;
+P-228;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.3;C16, C27;Con ensayo;
+P-228;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.6;C09, C24;Con ensayo;
+P-228;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.1;C13;Con ensayo;
+P-228;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.2;C10;Con ensayo;
+P-228;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.5;C22;Con ensayo;
+P-228;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.3;C14;Con ensayo;
+P-228;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.4;C06, C12;Con ensayo;
+P-228;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.1;C09;Con ensayo;
+P-228;R-26;Ambiente;El ruido a un metro no pasa de 58 dB;58;dB;Como máximo;Cliente;8.3;C29;Con ensayo;
+P-228;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.4;C01, C23;Parcial;Falta el informe del laboratorio
+P-228;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.5;C04, C18;Con ensayo;
+P-228;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.2;C19, C21;Con ensayo;
+P-228;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.1;C09;Con ensayo;
+P-228;R-31;Fabricación;El coste de materiales no pasa de 20 €;20;€;Como máximo;Cliente;9.6;C22;Con ensayo;
+P-228;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.3;C02, C13, C17;Con ensayo;
+P-228;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.4;C08, C11, C14;Sin ensayo;
+P-228;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.5;C10, C17, C26;Con ensayo;
+P-228;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.3;C21;Con ensayo;
+P-229;R-01;Mecánica;La masa total no pasa de 4,4 kg;4,4;kg;Como máximo;Cliente;4.3;C08, C13, C17;Con ensayo;
+P-229;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.6;C09;Con ensayo;
+P-229;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.6;C02, C30;Con ensayo;
+P-229;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.1;C05, C09, C14;Con ensayo;
+P-229;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.4;C06;Con ensayo;
+P-229;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.6;C01, C07, C09;Con ensayo;
+P-229;R-07;Mecánica;El mecanismo aguanta 12000 ciclos de uso;12000;ciclos;Como mínimo;Cliente;4.2;C02, C29;Con ensayo;
+P-229;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.1;C29;Parcial;Falta medirlo después del ensayo de vida
+P-229;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.3;C03, C22, C26;Con ensayo;
+P-229;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.5;C09, C30;Con ensayo;
+P-229;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.5;C06, C20;Sin ensayo;
+P-229;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.3;C09, C18, C22;Parcial;Falta el informe del laboratorio
+P-229;R-13;Electrónica;El consumo no pasa de 2400 W;2400;W;Como máximo;Cliente;6.6;C02, C12;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-229;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.2;C02, C16;Sin ensayo;
+P-229;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.3;C14, C26, C29;Parcial;Se ha hecho con una pieza provisional
+P-229;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.1;C05;Con ensayo;
+P-229;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.1;C16, C25, C29;Con ensayo;
+P-229;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.5;C27;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-229;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.1;C09, C30;Con ensayo;
+P-229;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.2;C21;Con ensayo;
+P-229;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.6;C17;Con ensayo;
+P-229;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.5;C01, C14, C29;Con ensayo;
+P-229;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.1;C10;Con ensayo;
+P-229;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.6;C07, C10;Con ensayo;
+P-229;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.6;C08, C15, C22;Con ensayo;
+P-229;R-26;Ambiente;El ruido a un metro no pasa de 66 dB;66;dB;Como máximo;Cliente;8.2;C01, C07;Sin ensayo;
+P-229;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.5;C10;Parcial;Falta medirlo después del ensayo de vida
+P-229;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.5;C19;Con ensayo;
+P-229;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.6;C25;Con ensayo;
+P-229;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.3;C12, C14, C19;Con ensayo;
+P-229;R-31;Fabricación;El coste de materiales no pasa de 63 €;63;€;Como máximo;Cliente;9.4;C26;Con ensayo;
+P-229;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.2;C19;Con ensayo;
+P-229;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.6;C06, C13;Con ensayo;
+P-229;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.4;C13, C23, C28;Con ensayo;
+P-229;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.3;C19, C20;Con ensayo;
+P-230;R-01;Mecánica;La masa total no pasa de 1,1 kg;1,1;kg;Como máximo;Cliente;4.6;C06, C29;Parcial;Se ha hecho con una pieza provisional
+P-230;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.4;C01, C04, C25;Con ensayo;
+P-230;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.1;C09;Sin ensayo;
+P-230;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.6;C06, C07, C08;Con ensayo;
+P-230;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.1;C12;Con ensayo;
+P-230;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.3;C17, C25;Con ensayo;
+P-230;R-07;Mecánica;El mecanismo aguanta 7000 ciclos de uso;7000;ciclos;Como mínimo;Cliente;4.3;C22;Sin ensayo;
+P-230;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.4;C19, C22;Con ensayo;
+P-230;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.4;C18;Parcial;Falta medirlo después del ensayo de vida
+P-230;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.4;C02;Sin ensayo;
+P-230;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.5;C06;Parcial;Falta medirlo después del ensayo de vida
+P-230;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.6;C09;Con ensayo;
+P-230;R-13;Electrónica;El consumo no pasa de 1500 W;1500;W;Como máximo;Cliente;6.1;C13, C15, C25;Parcial;Falta el informe del laboratorio
+P-230;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.3;C05;Sin ensayo;
+P-230;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.6;C22, C26, C30;Sin ensayo;
+P-230;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.6;C11, C13, C16;Con ensayo;
+P-230;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.5;C19, C23, C24;Con ensayo;
+P-230;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.6;C01, C03, C06;Sin ensayo;
+P-230;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.2;C06, C07, C18;Con ensayo;
+P-230;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.6;C10, C25;Sin ensayo;
+P-230;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.4;C07;Parcial;Falta hacerlo a la temperatura más alta
+P-230;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.3;C28;Con ensayo;
+P-230;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.4;C01;Con ensayo;
+P-230;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.5;C10, C29;Parcial;Falta hacerlo a la temperatura más alta
+P-230;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.4;C08, C12;Parcial;Falta repetirlo con tres muestras más
+P-230;R-26;Ambiente;El ruido a un metro no pasa de 60 dB;60;dB;Como máximo;Cliente;8.3;C16, C24;Con ensayo;
+P-230;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.6;C07, C20;Sin ensayo;
+P-230;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.1;C04;Parcial;Falta el informe del laboratorio
+P-230;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.3;C04;Con ensayo;
+P-230;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.6;C30;Sin ensayo;
+P-230;R-31;Fabricación;El coste de materiales no pasa de 18 €;18;€;Como máximo;Cliente;9.6;C26;Con ensayo;
+P-230;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.1;C29;Con ensayo;
+P-230;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.6;C30;Con ensayo;
+P-230;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.2;C10, C15;Con ensayo;
+P-230;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.5;C07, C23;Con ensayo;
+P-231;R-01;Mecánica;La masa total no pasa de 4 kg;4;kg;Como máximo;Cliente;4.1;C05;Con ensayo;
+P-231;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.2;C15, C20, C27;Con ensayo;
+P-231;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.2;C05, C06, C18;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-231;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.5;C10;Con ensayo;
+P-231;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.1;C11, C22;Con ensayo;
+P-231;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.4;C23;Con ensayo;
+P-231;R-07;Mecánica;El mecanismo aguanta 30000 ciclos de uso;30000;ciclos;Como mínimo;Cliente;4.5;C11;Con ensayo;
+P-231;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.3;C09;Con ensayo;
+P-231;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.2;C29;Con ensayo;
+P-231;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.4;C05;Con ensayo;
+P-231;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.1;C14;Con ensayo;
+P-231;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.4;C02, C16;Con ensayo;
+P-231;R-13;Electrónica;El consumo no pasa de 45 W;45;W;Como máximo;Cliente;6.6;C11, C13, C15;Con ensayo;
+P-231;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.5;C11;Con ensayo;
+P-231;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.2;C13, C30;Con ensayo;
+P-231;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.2;C16, C19;Con ensayo;
+P-231;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.2;C28;Sin ensayo;
+P-231;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.3;C03, C10, C30;Con ensayo;
+P-231;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.5;C22;Con ensayo;
+P-231;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.6;C10, C27;Con ensayo;
+P-231;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.5;C23, C24;Con ensayo;
+P-231;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.3;C01, C07, C11;Con ensayo;
+P-231;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.5;C12, C15, C20;Con ensayo;
+P-231;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.6;C04;Con ensayo;
+P-231;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.6;C09;Con ensayo;
+P-231;R-26;Ambiente;El ruido a un metro no pasa de 52 dB;52;dB;Como máximo;Cliente;8.2;C06;Con ensayo;
+P-231;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.2;C17;Con ensayo;
+P-231;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.1;C20;Con ensayo;
+P-231;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.6;C12, C26;Con ensayo;
+P-231;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.1;C03, C09;Con ensayo;
+P-231;R-31;Fabricación;El coste de materiales no pasa de 28 €;28;€;Como máximo;Cliente;9.5;C07, C27;Parcial;Se ha hecho con una pieza provisional
+P-231;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.3;C07, C10, C12;Con ensayo;
+P-231;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.6;C03;Con ensayo;
+P-231;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.1;C14;Con ensayo;
+P-231;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.2;C03, C05;Con ensayo;
+P-232;R-01;Mecánica;La masa total no pasa de 6,2 kg;6,2;kg;Como máximo;Cliente;4.2;C09;Sin ensayo;
+P-232;R-02;Mecánica;El conjunto aguanta una caída de 100 mm sobre superficie dura;100;mm;Como mínimo;Cliente;4.2;C17, C24, C29;Parcial;Falta el informe del laboratorio
+P-232;R-03;Mecánica;La carcasa soporta una fuerza de 900 N en el centro de la tapa;900;N;Como mínimo;Diseño;4.2;C04, C11, C24;Con ensayo;
+P-232;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.6;C28;Con ensayo;
+P-232;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.2;C19, C25;Con ensayo;
+P-232;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 8 N·m;8;N·m;Como mínimo;Fabricación;4.4;C08, C16, C29;Con ensayo;
+P-232;R-07;Mecánica;El mecanismo aguanta 50000 ciclos de uso;50000;ciclos;Como mínimo;Cliente;4.6;C26;Sin ensayo;
+P-232;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.5;C17;Con ensayo;
+P-232;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.5;C04, C09, C27;Parcial;Falta medirlo después del ensayo de vida
+P-232;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.1;C07, C08, C14;Con ensayo;
+P-232;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.2;C13;Con ensayo;
+P-232;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.6;C05, C08;Parcial;Solo se ha hecho en vacío
+P-232;R-13;Electrónica;El consumo no pasa de 65 W;65;W;Como máximo;Cliente;6.6;C03, C09, C14;Parcial;Solo se ha hecho en vacío
+P-232;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.4;C25, C29;Sin ensayo;
+P-232;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.4;C17, C23;Con ensayo;
+P-232;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.2;C07;Con ensayo;
+P-232;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.1;C19, C26;Parcial;Solo se ha hecho en vacío
+P-232;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.1;C05;Sin ensayo;
+P-232;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.4;C10;Sin ensayo;
+P-232;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.6;C17;Parcial;Falta hacerlo a la temperatura más alta
+P-232;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.4;C06, C10;Sin ensayo;
+P-232;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.4;C09, C10;Con ensayo;
+P-232;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.5;C09, C24;Con ensayo;
+P-232;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.4;C08, C21, C28;Con ensayo;
+P-232;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.3;C18;Con ensayo;
+P-232;R-26;Ambiente;El ruido a un metro no pasa de 48 dB;48;dB;Como máximo;Cliente;8.4;C03, C12, C23;Sin ensayo;
+P-232;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.2;C01, C11, C22;Parcial;Falta medirlo después del ensayo de vida
+P-232;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.4;C02, C06, C11;Parcial;Falta el informe del laboratorio
+P-232;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.3;C01, C19;Con ensayo;
+P-232;R-30;Fabricación;El montaje de una unidad no pasa de 90 min;90;min;Como máximo;Fabricación;9.1;C02;Con ensayo;
+P-232;R-31;Fabricación;El coste de materiales no pasa de 59 €;59;€;Como máximo;Cliente;9.1;C15, C17, C18;Parcial;Falta hacerlo a la temperatura más alta
+P-232;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.2;C20, C26;Con ensayo;
+P-232;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.1;C03, C24, C30;Sin ensayo;
+P-232;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.6;C08, C10;Sin ensayo;
+P-232;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.1;C08, C24;Con ensayo;
+P-233;R-01;Mecánica;La masa total no pasa de 1,9 kg;1,9;kg;Como máximo;Cliente;4.3;C05;Con ensayo;
+P-233;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.2;C02, C24, C26;Con ensayo;
+P-233;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.1;C14;Parcial;Solo se ha hecho en vacío
+P-233;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.5;C03, C05, C14;Parcial;Falta medirlo después del ensayo de vida
+P-233;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.5;C18, C21;Con ensayo;
+P-233;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.6;C06, C10, C22;Con ensayo;
+P-233;R-07;Mecánica;El mecanismo aguanta 12000 ciclos de uso;12000;ciclos;Como mínimo;Cliente;4.5;C06;Con ensayo;
+P-233;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.2;C04, C05, C11;Con ensayo;
+P-233;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.4;C03, C04, C08;Parcial;Falta el informe del laboratorio
+P-233;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.2;C13, C19;Con ensayo;
+P-233;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.6;C02, C11, C26;Con ensayo;
+P-233;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.4;C19, C30;Con ensayo;
+P-233;R-13;Electrónica;El consumo no pasa de 2000 W;2000;W;Como máximo;Cliente;6.1;C03, C26, C30;Con ensayo;
+P-233;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.3;C01, C07, C27;Con ensayo;
+P-233;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.6;C11, C14, C29;Con ensayo;
+P-233;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.1;C20, C25, C26;Con ensayo;
+P-233;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.3;C11, C17;Parcial;Falta hacerlo a la temperatura más alta
+P-233;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.2;C06, C18, C21;Con ensayo;
+P-233;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.6;C05, C11, C22;Con ensayo;
+P-233;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.1;C03, C15;Con ensayo;
+P-233;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.4;C30;Sin ensayo;
+P-233;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.2;C01, C21;Con ensayo;
+P-233;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.3;C01;Con ensayo;
+P-233;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.3;C15, C18;Sin ensayo;
+P-233;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.4;C23;Con ensayo;
+P-233;R-26;Ambiente;El ruido a un metro no pasa de 54 dB;54;dB;Como máximo;Cliente;8.1;C11;Con ensayo;
+P-233;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.5;C04, C11;Con ensayo;
+P-233;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.5;C04, C10;Con ensayo;
+P-233;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.6;C14;Con ensayo;
+P-233;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.4;C04;Con ensayo;
+P-233;R-31;Fabricación;El coste de materiales no pasa de 19 €;19;€;Como máximo;Cliente;9.6;C07, C10, C28;Con ensayo;
+P-233;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.2;C21, C23, C28;Sin ensayo;
+P-233;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.6;C28;Sin ensayo;
+P-233;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.1;C14, C30;Parcial;Falta medirlo después del ensayo de vida
+P-233;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.1;C10, C23;Con ensayo;
+P-234;R-01;Mecánica;La masa total no pasa de 9,1 kg;9,1;kg;Como máximo;Cliente;4.3;C06;Con ensayo;
+P-234;R-02;Mecánica;El conjunto aguanta una caída de 100 mm sobre superficie dura;100;mm;Como mínimo;Cliente;4.3;C14;Con ensayo;
+P-234;R-03;Mecánica;La carcasa soporta una fuerza de 900 N en el centro de la tapa;900;N;Como mínimo;Diseño;4.3;C19, C24;Con ensayo;
+P-234;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.1;C04, C12, C18;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-234;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.2;C14, C24, C27;Con ensayo;
+P-234;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 8 N·m;8;N·m;Como mínimo;Fabricación;4.3;C06, C29, C30;Con ensayo;
+P-234;R-07;Mecánica;El mecanismo aguanta 15000 ciclos de uso;15000;ciclos;Como mínimo;Cliente;4.6;C08, C18;Con ensayo;
+P-234;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.6;C25;Con ensayo;
+P-234;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.6;C14;Con ensayo;
+P-234;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.1;C03, C23;Parcial;Solo se ha hecho en vacío
+P-234;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.6;C24;Con ensayo;
+P-234;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.2;C12, C20;Con ensayo;
+P-234;R-13;Electrónica;El consumo no pasa de 2000 W;2000;W;Como máximo;Cliente;6.5;C01;Con ensayo;
+P-234;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.4;C10, C15, C26;Parcial;Falta hacerlo a la temperatura más alta
+P-234;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.4;C30;Parcial;Se ha hecho con una pieza provisional
+P-234;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.3;C25;Con ensayo;
+P-234;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.6;C06, C28, C29;Sin ensayo;
+P-234;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.4;C22;Con ensayo;
+P-234;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.4;C16;Con ensayo;
+P-234;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.3;C16, C25;Sin ensayo;
+P-234;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.6;C06, C17;Con ensayo;
+P-234;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.2;C10, C13, C25;Con ensayo;
+P-234;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.5;C08, C17, C23;Con ensayo;
+P-234;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.4;C04, C17, C29;Con ensayo;
+P-234;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.5;C30;Con ensayo;
+P-234;R-26;Ambiente;El ruido a un metro no pasa de 30 dB;30;dB;Como máximo;Cliente;8.6;C04, C27;Con ensayo;
+P-234;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.5;C06;Con ensayo;
+P-234;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.3;C21;Con ensayo;
+P-234;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.1;C12, C13;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-234;R-30;Fabricación;El montaje de una unidad no pasa de 90 min;90;min;Como máximo;Fabricación;9.2;C04, C13;Con ensayo;
+P-234;R-31;Fabricación;El coste de materiales no pasa de 41 €;41;€;Como máximo;Cliente;9.1;C04;Sin ensayo;
+P-234;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.4;C15;Con ensayo;
+P-234;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.3;C07, C19, C29;Con ensayo;
+P-234;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.1;C12, C15;Con ensayo;
+P-234;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.4;C05, C11, C19;Con ensayo;
+P-235;R-01;Mecánica;La masa total no pasa de 1,8 kg;1,8;kg;Como máximo;Cliente;4.6;C01, C25, C27;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-235;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.4;C10, C20, C27;Con ensayo;
+P-235;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.4;C05, C26;Parcial;Solo se ha hecho en vacío
+P-235;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.5;C06, C13, C28;Con ensayo;
+P-235;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.1;C11, C12;Con ensayo;
+P-235;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.1;C12, C17;Sin ensayo;
+P-235;R-07;Mecánica;El mecanismo aguanta 20000 ciclos de uso;20000;ciclos;Como mínimo;Cliente;4.2;C03, C20;Con ensayo;
+P-235;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.4;C29;Sin ensayo;
+P-235;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.5;C06, C10, C23;Con ensayo;
+P-235;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.3;C08, C21;Sin ensayo;
+P-235;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.1;C15;Con ensayo;
+P-235;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.4;C17, C28;Con ensayo;
+P-235;R-13;Electrónica;El consumo no pasa de 30 W;30;W;Como máximo;Cliente;6.1;C01, C15, C24;Con ensayo;
+P-235;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.1;C08, C12;Con ensayo;
+P-235;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.4;C22;Con ensayo;
+P-235;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.3;C06, C22;Con ensayo;
+P-235;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.3;C11, C26;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-235;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.4;C08, C24, C30;Parcial;Se ha hecho con una pieza provisional
+P-235;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.3;C06, C14;Con ensayo;
+P-235;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.2;C19;Con ensayo;
+P-235;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.2;C21, C23, C26;Con ensayo;
+P-235;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.1;C12, C21;Con ensayo;
+P-235;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.2;C29;Con ensayo;
+P-235;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.3;C27;Con ensayo;
+P-235;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.4;C01, C19;Con ensayo;
+P-235;R-26;Ambiente;El ruido a un metro no pasa de 38 dB;38;dB;Como máximo;Cliente;8.2;C24, C25;Sin ensayo;
+P-235;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.3;C06, C12;Con ensayo;
+P-235;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.5;C07, C14;Con ensayo;
+P-235;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.4;C04, C17, C21;Con ensayo;
+P-235;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.2;C02, C30;Con ensayo;
+P-235;R-31;Fabricación;El coste de materiales no pasa de 22 €;22;€;Como máximo;Cliente;9.2;C05, C09;Con ensayo;
+P-235;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.5;C12, C14, C24;Parcial;Solo se ha hecho en vacío
+P-235;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.1;C18, C25;Con ensayo;
+P-235;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.6;C17, C18, C22;Con ensayo;
+P-235;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.6;C10;Con ensayo;
+P-236;R-01;Mecánica;La masa total no pasa de 11,7 kg;11,7;kg;Como máximo;Cliente;4.3;C10, C17, C18;Con ensayo;
+P-236;R-02;Mecánica;El conjunto aguanta una caída de 100 mm sobre superficie dura;100;mm;Como mínimo;Cliente;4.3;C30;Con ensayo;
+P-236;R-03;Mecánica;La carcasa soporta una fuerza de 900 N en el centro de la tapa;900;N;Como mínimo;Diseño;4.6;C23;Con ensayo;
+P-236;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.2;C01, C10;Con ensayo;
+P-236;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.4;C11;Con ensayo;
+P-236;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 8 N·m;8;N·m;Como mínimo;Fabricación;4.6;C02, C04, C23;Con ensayo;
+P-236;R-07;Mecánica;El mecanismo aguanta 25000 ciclos de uso;25000;ciclos;Como mínimo;Cliente;4.3;C02, C12, C23;Con ensayo;
+P-236;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.3;C09, C30;Con ensayo;
+P-236;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.5;C21, C24;Con ensayo;
+P-236;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.2;C07, C15, C28;Con ensayo;
+P-236;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.2;C09;Con ensayo;
+P-236;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.1;C15, C20;Con ensayo;
+P-236;R-13;Electrónica;El consumo no pasa de 220 W;220;W;Como máximo;Cliente;6.2;C12, C18;Parcial;Solo se ha hecho en vacío
+P-236;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.1;C02, C13;Sin ensayo;
+P-236;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.2;C13, C17;Parcial;Falta el informe del laboratorio
+P-236;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.5;C24;Con ensayo;
+P-236;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.2;C06, C07;Con ensayo;
+P-236;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.5;C08;Parcial;Se ha hecho con una pieza provisional
+P-236;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.2;C05, C10, C28;Con ensayo;
+P-236;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.1;C04, C25, C26;Sin ensayo;
+P-236;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.2;C30;Con ensayo;
+P-236;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.6;C04, C29;Con ensayo;
+P-236;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.5;C01, C23;Sin ensayo;
+P-236;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.3;C04, C09;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-236;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.1;C09, C24;Con ensayo;
+P-236;R-26;Ambiente;El ruido a un metro no pasa de 46 dB;46;dB;Como máximo;Cliente;8.2;C15, C25;Con ensayo;
+P-236;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.4;C04, C15, C16;Con ensayo;
+P-236;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.5;C07, C27;Con ensayo;
+P-236;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.1;C06, C17;Con ensayo;
+P-236;R-30;Fabricación;El montaje de una unidad no pasa de 90 min;90;min;Como máximo;Fabricación;9.2;C10, C11, C23;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-236;R-31;Fabricación;El coste de materiales no pasa de 89 €;89;€;Como máximo;Cliente;9.1;C21, C26;Con ensayo;
+P-236;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.4;C03;Parcial;Falta medirlo después del ensayo de vida
+P-236;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.1;C20, C26;Con ensayo;
+P-236;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.3;C12;Con ensayo;
+P-236;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.6;C14, C19, C20;Con ensayo;
+P-237;R-01;Mecánica;La masa total no pasa de 0,6 kg;0,6;kg;Como máximo;Cliente;4.2;C02, C26;Con ensayo;
+P-237;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.2;C24;Parcial;Falta repetirlo con tres muestras más
+P-237;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.4;C03, C09, C24;Con ensayo;
+P-237;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.4;C13, C27;Con ensayo;
+P-237;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.5;C01, C06, C10;Con ensayo;
+P-237;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.2;C07, C23;Con ensayo;
+P-237;R-07;Mecánica;El mecanismo aguanta 9000 ciclos de uso;9000;ciclos;Como mínimo;Cliente;4.2;C18, C19;Con ensayo;
+P-237;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.2;C09, C16, C18;Sin ensayo;
+P-237;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.3;C04;Con ensayo;
+P-237;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.6;C07, C09, C17;Sin ensayo;
+P-237;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.2;C11;Con ensayo;
+P-237;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.3;C04;Con ensayo;
+P-237;R-13;Electrónica;El consumo no pasa de 2100 W;2100;W;Como máximo;Cliente;6.1;C30;Con ensayo;
+P-237;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.4;C28;Con ensayo;
+P-237;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.4;C20, C25;Sin ensayo;
+P-237;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.1;C27;Con ensayo;
+P-237;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.6;C03, C26, C29;Con ensayo;
+P-237;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.6;C11;Con ensayo;
+P-237;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.5;C08, C17, C20;Con ensayo;
+P-237;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.1;C07, C15;Con ensayo;
+P-237;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.3;C10, C27;Con ensayo;
+P-237;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.4;C15, C20;Con ensayo;
+P-237;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.5;C01;Con ensayo;
+P-237;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.6;C15, C16;Parcial;Se ha hecho con una pieza provisional
+P-237;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.3;C20, C22, C28;Con ensayo;
+P-237;R-26;Ambiente;El ruido a un metro no pasa de 81 dB;81;dB;Como máximo;Cliente;8.4;C01, C05, C25;Con ensayo;
+P-237;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.2;C27;Con ensayo;
+P-237;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.6;C06, C28;Con ensayo;
+P-237;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.5;C26;Sin ensayo;
+P-237;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.3;C26, C29;Con ensayo;
+P-237;R-31;Fabricación;El coste de materiales no pasa de 12 €;12;€;Como máximo;Cliente;9.4;C02, C13, C20;Con ensayo;
+P-237;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.6;C16, C20;Con ensayo;
+P-237;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.5;C01, C07, C27;Con ensayo;
+P-237;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.2;C13, C17, C18;Con ensayo;
+P-237;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.6;C18;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-238;R-01;Mecánica;La masa total no pasa de 0,3 kg;0,3;kg;Como máximo;Cliente;4.4;C24, C27;Sin ensayo;
+P-238;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.5;C20;Con ensayo;
+P-238;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.3;C27, C30;Sin ensayo;
+P-238;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.4;C07, C18, C25;Parcial;Falta el informe del laboratorio
+P-238;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.5;C28;Con ensayo;
+P-238;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.2;C02, C09, C12;Con ensayo;
+P-238;R-07;Mecánica;El mecanismo aguanta 15000 ciclos de uso;15000;ciclos;Como mínimo;Cliente;4.2;C12;Con ensayo;
+P-238;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.3;C04, C13, C27;Con ensayo;
+P-238;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.6;C01, C16;Con ensayo;
+P-238;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.2;C03, C16, C22;Con ensayo;
+P-238;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.4;C05;Con ensayo;
+P-238;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.6;C02, C10, C14;Con ensayo;
+P-238;R-13;Electrónica;El consumo no pasa de 6 W;6;W;Como máximo;Cliente;6.4;C10, C12, C17;Parcial;Solo se ha hecho en vacío
+P-238;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.4;C07;Con ensayo;
+P-238;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.3;C15, C24;Parcial;Falta medirlo después del ensayo de vida
+P-238;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.1;C04;Con ensayo;
+P-238;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.6;C09, C17, C27;Con ensayo;
+P-238;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.4;C08;Parcial;Falta hacerlo a la temperatura más alta
+P-238;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.6;C02, C17;Con ensayo;
+P-238;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.1;C13, C26;Con ensayo;
+P-238;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.1;C02, C21;Con ensayo;
+P-238;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.3;C11, C25;Sin ensayo;
+P-238;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.2;C04, C08, C14;Con ensayo;
+P-238;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.5;C25;Parcial;Falta repetirlo con tres muestras más
+P-238;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.3;C06;Con ensayo;
+P-238;R-26;Ambiente;El ruido a un metro no pasa de 60 dB;60;dB;Como máximo;Cliente;8.2;C27;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-238;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.1;C20, C21, C25;Sin ensayo;
+P-238;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.2;C03, C19, C25;Con ensayo;
+P-238;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.6;C04, C13;Con ensayo;
+P-238;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.5;C14, C30;Parcial;Falta repetirlo con tres muestras más
+P-238;R-31;Fabricación;El coste de materiales no pasa de 24 €;24;€;Como máximo;Cliente;9.6;C20, C22;Con ensayo;
+P-238;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.4;C13, C14, C26;Con ensayo;
+P-238;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.6;C02, C04;Con ensayo;
+P-238;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.5;C15;Con ensayo;
+P-238;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.1;C03;Con ensayo;
+P-239;R-01;Mecánica;La masa total no pasa de 0,2 kg;0,2;kg;Como máximo;Cliente;4.4;C05, C23;Con ensayo;
+P-239;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.4;C24;Sin ensayo;
+P-239;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.1;C02, C03;Con ensayo;
+P-239;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.3;C01, C05;Con ensayo;
+P-239;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.6;C16, C25, C27;Con ensayo;
+P-239;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.3;C14, C16;Con ensayo;
+P-239;R-07;Mecánica;El mecanismo aguanta 20000 ciclos de uso;20000;ciclos;Como mínimo;Cliente;4.6;C03, C05;Con ensayo;
+P-239;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.4;C30;Con ensayo;
+P-239;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.5;C01, C12;Con ensayo;
+P-239;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.4;C05;Parcial;Falta medirlo después del ensayo de vida
+P-239;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.2;C11;Parcial;Falta repetirlo con tres muestras más
+P-239;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.3;C11;Con ensayo;
+P-239;R-13;Electrónica;El consumo no pasa de 2 W;2;W;Como máximo;Cliente;6.5;C23;Sin ensayo;
+P-239;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.6;C01;Con ensayo;
+P-239;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.3;C15, C24;Con ensayo;
+P-239;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.3;C13, C18;Con ensayo;
+P-239;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.5;C08;Con ensayo;
+P-239;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.1;C05, C19, C27;Con ensayo;
+P-239;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.2;C01, C07, C22;Parcial;Falta probarlo con la tensión un 10 % por encima
+P-239;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.5;C14, C22;Con ensayo;
+P-239;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.2;C24;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-239;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.6;C13;Sin ensayo;
+P-239;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.5;C04, C29;Con ensayo;
+P-239;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.5;C09;Con ensayo;
+P-239;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.2;C10, C20, C29;Con ensayo;
+P-239;R-26;Ambiente;El ruido a un metro no pasa de 62 dB;62;dB;Como máximo;Cliente;8.2;C04;Con ensayo;
+P-239;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.2;C11;Con ensayo;
+P-239;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.4;C15, C24;Con ensayo;
+P-239;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.6;C02, C08, C13;Con ensayo;
+P-239;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.5;C30;Con ensayo;
+P-239;R-31;Fabricación;El coste de materiales no pasa de 16 €;16;€;Como máximo;Cliente;9.6;C01, C26;Sin ensayo;
+P-239;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.2;C18;Con ensayo;
+P-239;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.6;C11, C23, C30;Con ensayo;
+P-239;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.1;C01;Sin ensayo;
+P-239;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.2;C21, C23;Sin ensayo;
+P-240;R-01;Mecánica;La masa total no pasa de 0,7 kg;0,7;kg;Como máximo;Cliente;4.2;C01, C16, C28;Con ensayo;
+P-240;R-02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;4.3;C02, C08;Con ensayo;
+P-240;R-03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;4.2;C04, C23;Con ensayo;
+P-240;R-04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;4.3;C04, C05;Con ensayo;
+P-240;R-05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;4.6;C11, C25;Con ensayo;
+P-240;R-06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;4.1;C10;Con ensayo;
+P-240;R-07;Mecánica;El mecanismo aguanta 30000 ciclos de uso;30000;ciclos;Como mínimo;Cliente;4.2;C10, C16;Con ensayo;
+P-240;R-08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;4.4;C27;Con ensayo;
+P-240;R-09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;5.1;C18;Sin ensayo;
+P-240;R-10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;5.1;C07;Sin ensayo;
+P-240;R-11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;5.3;C14, C22;Con ensayo;
+P-240;R-12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;5.1;C13, C30;Parcial;Falta el informe del laboratorio
+P-240;R-13;Electrónica;El consumo no pasa de 1 W;1;W;Como máximo;Cliente;6.1;C14;Parcial;Se ha hecho con una pieza provisional
+P-240;R-14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;6.3;C05, C17, C27;Con ensayo;
+P-240;R-15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;6.2;C14;Con ensayo;
+P-240;R-16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;6.4;C18;Parcial;Falta hacerlo a la temperatura más alta
+P-240;R-17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;6.6;C12;Con ensayo;
+P-240;R-18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;6.2;C07, C28;Parcial;Falta repetirlo con tres muestras más
+P-240;R-19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;6.4;C23;Con ensayo;
+P-240;R-20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;6.3;C14;Parcial;Falta probarlo con la tensión un 10 % por debajo
+P-240;R-21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;7.4;C05, C23;Sin ensayo;
+P-240;R-22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;7.6;C06, C13, C28;Con ensayo;
+P-240;R-23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;7.1;C07, C08, C17;Con ensayo;
+P-240;R-24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;7.5;C06, C10, C11;Con ensayo;
+P-240;R-25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;7.2;C18, C21;Sin ensayo;
+P-240;R-26;Ambiente;El ruido a un metro no pasa de 20 dB;20;dB;Como máximo;Cliente;8.1;C19, C27;Con ensayo;
+P-240;R-27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;8.1;C16;Con ensayo;
+P-240;R-28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;8.4;C13;Sin ensayo;
+P-240;R-29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;8.2;C07, C12;Con ensayo;
+P-240;R-30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;9.5;C07;Con ensayo;
+P-240;R-31;Fabricación;El coste de materiales no pasa de 8 €;8;€;Como máximo;Cliente;9.6;C05, C16;Con ensayo;
+P-240;R-32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;9.6;C16;Con ensayo;
+P-240;R-33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;10.5;C02, C29;Con ensayo;
+P-240;R-34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;10.4;C13, C17;Con ensayo;
+P-240;R-35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;10.4;C01, C08;Parcial;Falta hacerlo a la temperatura más alta
