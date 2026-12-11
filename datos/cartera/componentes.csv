@@ -1,0 +1,1201 @@
+﻿Producto;Referencia;Pieza;Cantidad;Precio unitario (€);Proveedor;Plazo (días);En almacén;Crítica
+P-201;P-201-C01;Carcasa superior;1;1,45;Aceros Montequinto;45;10;No
+P-201;P-201-C02;Carcasa inferior;1;1,96;Chapas del Guadalmedina;12;150;No
+P-201;P-201-C03;Tornillo M3 × 8;12;0,02;Plásticos Noreste;12;25;No
+P-201;P-201-C04;Tornillo M4 × 12;8;0,04;Aceros Montequinto;45;500;No
+P-201;P-201-C05;Arandela dentada M4;8;0,01;Aceros Montequinto;45;500;No
+P-201;P-201-C06;Muelle de retorno;2;0,3;Inyección Costa Brava Sur;12;500;No
+P-201;P-201-C07;Soporte de chapa plegada;2;1,11;Gomas Técnicas Arrabal;30;150;No
+P-201;P-201-C08;Eje de acero de 6 mm;1;1,04;Plásticos Noreste;12;0;No
+P-201;P-201-C09;Casquillo de bronce;2;0,46;Plegados Río Tinto Viejo;25;10;Sí
+P-201;P-201-C10;Junta tórica;2;0,11;Chapas del Guadalmedina;12;60;Sí
+P-201;P-201-C11;Pie de goma;4;0,06;Fundición Río Seco;60;500;No
+P-201;P-201-C12;Placa de control;1;3,88;Circuitos Valdemora;60;1200;No
+P-201;P-201-C13;Microcontrolador de 8 bits;1;0,4;Electrónica Tresmares;30;1200;No
+P-201;P-201-C14;Regulador de 5 V;1;0,41;Cableados Entrerríos;15;0;Sí
+P-201;P-201-C15;Regulador de 12 V;1;0,44;Semiconductores Faro Azul;60;0;No
+P-201;P-201-C16;Relé de 12 V;1;0,82;Relés y Mandos Orvalle;60;25;No
+P-201;P-201-C17;Fusible térmico;1;0,73;Motores Sotogrís;7;500;No
+P-201;P-201-C18;Varistor;1;0,27;Motores Sotogrís;7;0;No
+P-201;P-201-C19;Condensador electrolítico;4;0,08;Relés y Mandos Orvalle;60;0;Sí
+P-201;P-201-C20;Resistencia de 1 %;22;0,01;Baterías Altamar;12;60;Sí
+P-201;P-201-C21;Diodo rectificador;4;0,04;Placas Nordeste;20;0;No
+P-201;P-201-C22;Conector de cuatro vías;3;0,24;Motores Pequeños Duero Alto;5;1200;No
+P-201;P-201-C23;Cable de red con clavija;1;2,39;Motores Sotogrís;7;10;Sí
+P-201;P-201-C24;Mazo de cables interno;1;1,5;Relés y Mandos Orvalle;60;0;No
+P-201;P-201-C25;Sensor de temperatura;2;0,57;Transformadores Peñalara Baja;12;150;Sí
+P-201;P-201-C26;Pulsador;3;0,21;Transformadores Peñalara Baja;12;0;No
+P-201;P-201-C27;LED indicador;2;0,04;Placas Nordeste;20;0;Sí
+P-201;P-201-C28;Zumbador;1;0,32;Baterías Altamar;12;500;No
+P-201;P-201-C29;Etiqueta de características;1;0,04;Cartonajes del Henar;30;500;No
+P-201;P-201-C30;Caja de cartón;1;0,68;Imprenta Técnica Alameda;60;0;Sí
+P-202;P-202-C01;Carcasa superior;1;0,82;Muelles Cantizal;7;0;No
+P-202;P-202-C02;Carcasa inferior;1;1,38;Plegados Río Tinto Viejo;25;0;No
+P-202;P-202-C03;Tornillo M3 × 8;12;0,01;Plásticos Noreste;12;150;No
+P-202;P-202-C04;Tornillo M4 × 12;8;0,03;Plegados Río Tinto Viejo;25;60;No
+P-202;P-202-C05;Arandela dentada M4;8;0,01;Gomas Técnicas Arrabal;30;60;No
+P-202;P-202-C06;Muelle de retorno;2;0,2;Estampados Valdelagua;20;60;Sí
+P-202;P-202-C07;Soporte de chapa plegada;2;0,9;Troqueles Sierra Parda;30;25;No
+P-202;P-202-C08;Eje de acero de 6 mm;1;0,66;Aceros Montequinto;45;150;No
+P-202;P-202-C09;Casquillo de bronce;2;0,23;Estampados Valdelagua;20;0;No
+P-202;P-202-C10;Junta tórica;2;0,05;Inyección Costa Brava Sur;12;0;No
+P-202;P-202-C11;Pie de goma;4;0,04;Aceros Montequinto;45;500;Sí
+P-202;P-202-C12;Placa de control;1;2,38;Componentes Levadía;25;25;Sí
+P-202;P-202-C13;Microcontrolador de 8 bits;1;0,35;Conectores Brisamar;3;10;No
+P-202;P-202-C14;Regulador de 5 V;1;0,21;Electrónica Tresmares;30;150;No
+P-202;P-202-C15;Regulador de 12 V;1;0,23;Semiconductores Faro Azul;60;0;Sí
+P-202;P-202-C16;Relé de 12 V;1;0,76;Cables Fontalba;5;10;No
+P-202;P-202-C17;Fusible térmico;1;0,36;Transformadores Peñalara Baja;12;0;Sí
+P-202;P-202-C18;Varistor;1;0,14;Motores Sotogrís;7;0;No
+P-202;P-202-C19;Condensador electrolítico;4;0,06;Placas Nordeste;20;10;No
+P-202;P-202-C20;Resistencia de 1 %;22;0,01;Sensores Altozano;45;1200;No
+P-202;P-202-C21;Diodo rectificador;4;0,02;Electrónica Tresmares;30;150;No
+P-202;P-202-C22;Conector de cuatro vías;3;0,18;Baterías Altamar;12;1200;No
+P-202;P-202-C23;Cable de red con clavija;1;1,26;Electrónica Tresmares;30;60;No
+P-202;P-202-C24;Mazo de cables interno;1;0,96;Circuitos Valdemora;60;150;Sí
+P-202;P-202-C25;Sensor de temperatura;2;0,49;Sensores Altozano;45;60;No
+P-202;P-202-C26;Pulsador;3;0,13;Transformadores Peñalara Baja;12;500;Sí
+P-202;P-202-C27;LED indicador;2;0,02;Cables Fontalba;5;0;No
+P-202;P-202-C28;Zumbador;1;0,19;Sensores Altozano;45;0;No
+P-202;P-202-C29;Etiqueta de características;1;0,03;Imprenta Técnica Alameda;60;500;No
+P-202;P-202-C30;Caja de cartón;1;0,3;Embalajes Las Tres Cruces;25;25;Sí
+P-203;P-203-C01;Carcasa superior;1;1;Plásticos Noreste;12;0;Sí
+P-203;P-203-C02;Carcasa inferior;1;1,52;Juntas y Retenes Olivar;20;0;No
+P-203;P-203-C03;Tornillo M3 × 8;12;0,01;Estampados Valdelagua;20;0;No
+P-203;P-203-C04;Tornillo M4 × 12;8;0,03;Mecanizados Albariza;12;10;No
+P-203;P-203-C05;Arandela dentada M4;8;0,01;Fundición Río Seco;60;0;No
+P-203;P-203-C06;Muelle de retorno;2;0,21;Tornillería Peñas Altas;5;500;No
+P-203;P-203-C07;Soporte de chapa plegada;2;1,08;Mecanizados Albariza;12;25;No
+P-203;P-203-C08;Eje de acero de 6 mm;1;0,49;Plegados Río Tinto Viejo;25;0;No
+P-203;P-203-C09;Casquillo de bronce;2;0,34;Chapas del Guadalmedina;12;500;No
+P-203;P-203-C10;Junta tórica;2;0,08;Inyección Costa Brava Sur;12;60;No
+P-203;P-203-C11;Pie de goma;4;0,04;Estampados Valdelagua;20;0;No
+P-203;P-203-C12;Placa de control;1;2,59;Conectores Brisamar;3;0;No
+P-203;P-203-C13;Microcontrolador de 8 bits;1;0,36;Placas Nordeste;20;0;No
+P-203;P-203-C14;Regulador de 5 V;1;0,19;Electrónica Tresmares;30;500;No
+P-203;P-203-C15;Regulador de 12 V;1;0,27;Transformadores Peñalara Baja;12;10;Sí
+P-203;P-203-C16;Relé de 12 V;1;0,63;Semiconductores Faro Azul;60;60;No
+P-203;P-203-C17;Fusible térmico;1;0,46;Motores Pequeños Duero Alto;5;150;No
+P-203;P-203-C18;Varistor;1;0,19;Semiconductores Faro Azul;60;500;No
+P-203;P-203-C19;Condensador electrolítico;4;0,05;Cables Fontalba;5;0;No
+P-203;P-203-C20;Resistencia de 1 %;22;0,01;Motores Pequeños Duero Alto;5;500;No
+P-203;P-203-C21;Diodo rectificador;4;0,02;Motores Pequeños Duero Alto;5;1200;No
+P-203;P-203-C22;Conector de cuatro vías;3;0,21;Relés y Mandos Orvalle;60;10;No
+P-203;P-203-C23;Cable de red con clavija;1;1,48;Placas Nordeste;20;10;No
+P-203;P-203-C24;Mazo de cables interno;1;1,34;Circuitos Valdemora;60;25;No
+P-203;P-203-C25;Sensor de temperatura;2;0,6;Motores Pequeños Duero Alto;5;500;Sí
+P-203;P-203-C26;Pulsador;3;0,14;Motores Sotogrís;7;500;No
+P-203;P-203-C27;LED indicador;2;0,03;Cables Fontalba;5;0;No
+P-203;P-203-C28;Zumbador;1;0,24;Cableados Entrerríos;15;25;No
+P-203;P-203-C29;Etiqueta de características;1;0,03;Embalajes Las Tres Cruces;25;1200;Sí
+P-203;P-203-C30;Caja de cartón;1;0,49;Embalajes Las Tres Cruces;25;25;No
+P-204;P-204-C01;Carcasa superior;1;5,5;Resortes Albariño;5;10;No
+P-204;P-204-C02;Carcasa inferior;1;4,52;Aceros Montequinto;45;0;No
+P-204;P-204-C03;Tornillo M3 × 8;12;0,08;Fundición Río Seco;60;1200;No
+P-204;P-204-C04;Tornillo M4 × 12;8;0,1;Inyección Costa Brava Sur;12;0;Sí
+P-204;P-204-C05;Arandela dentada M4;8;0,05;Estampados Valdelagua;20;0;No
+P-204;P-204-C06;Muelle de retorno;2;0,97;Juntas y Retenes Olivar;20;10;No
+P-204;P-204-C07;Soporte de chapa plegada;2;4,53;Estampados Valdelagua;20;0;No
+P-204;P-204-C08;Eje de acero de 6 mm;1;2,26;Fundición Río Seco;60;25;No
+P-204;P-204-C09;Casquillo de bronce;2;1,54;Fundición Río Seco;60;0;No
+P-204;P-204-C10;Junta tórica;2;0,28;Troqueles Sierra Parda;30;60;No
+P-204;P-204-C11;Pie de goma;4;0,21;Tornillería Peñas Altas;5;60;No
+P-204;P-204-C12;Placa de control;1;9,69;Circuitos Valdemora;60;25;No
+P-204;P-204-C13;Microcontrolador de 8 bits;1;1,64;Pulsadores Trigal;5;500;No
+P-204;P-204-C14;Regulador de 5 V;1;0,98;Semiconductores Faro Azul;60;0;No
+P-204;P-204-C15;Regulador de 12 V;1;1,28;Electrónica Tresmares;30;60;No
+P-204;P-204-C16;Relé de 12 V;1;2,39;Cableados Entrerríos;15;0;No
+P-204;P-204-C17;Fusible térmico;1;1,6;Electrónica Tresmares;30;0;No
+P-204;P-204-C18;Varistor;1;0,68;Cables Fontalba;5;150;No
+P-204;P-204-C19;Condensador electrolítico;4;0,31;Baterías Altamar;12;0;No
+P-204;P-204-C20;Resistencia de 1 %;22;0,03;Baterías Altamar;12;150;No
+P-204;P-204-C21;Diodo rectificador;4;0,11;Placas Nordeste;20;0;No
+P-204;P-204-C22;Conector de cuatro vías;3;0,82;Pulsadores Trigal;5;0;Sí
+P-204;P-204-C23;Cable de red con clavija;1;4,83;Cableados Entrerríos;15;0;No
+P-204;P-204-C24;Mazo de cables interno;1;4,29;Relés y Mandos Orvalle;60;0;No
+P-204;P-204-C25;Sensor de temperatura;2;2,38;Conectores Brisamar;3;0;No
+P-204;P-204-C26;Pulsador;3;0,51;Motores Sotogrís;7;500;Sí
+P-204;P-204-C27;LED indicador;2;0,13;Motores Sotogrís;7;0;No
+P-204;P-204-C28;Zumbador;1;0,76;Componentes Levadía;25;0;No
+P-204;P-204-C29;Etiqueta de características;1;0,1;Imprenta Técnica Alameda;60;10;No
+P-204;P-204-C30;Caja de cartón;1;1,39;Cartonajes del Henar;30;10;No
+P-205;P-205-C01;Carcasa superior;1;0,99;Inyección Costa Brava Sur;12;60;No
+P-205;P-205-C02;Carcasa inferior;1;0,96;Resortes Albariño;5;10;No
+P-205;P-205-C03;Tornillo M3 × 8;12;0,01;Troqueles Sierra Parda;30;0;No
+P-205;P-205-C04;Tornillo M4 × 12;8;0,02;Aceros Montequinto;45;150;Sí
+P-205;P-205-C05;Arandela dentada M4;8;0,01;Gomas Técnicas Arrabal;30;10;No
+P-205;P-205-C06;Muelle de retorno;2;0,13;Estampados Valdelagua;20;0;Sí
+P-205;P-205-C07;Soporte de chapa plegada;2;0,94;Troqueles Sierra Parda;30;1200;Sí
+P-205;P-205-C08;Eje de acero de 6 mm;1;0,62;Mecanizados Albariza;12;1200;No
+P-205;P-205-C09;Casquillo de bronce;2;0,34;Plásticos Noreste;12;0;No
+P-205;P-205-C10;Junta tórica;2;0,06;Mecanizados Albariza;12;0;No
+P-205;P-205-C11;Pie de goma;4;0,04;Muelles Cantizal;7;0;No
+P-205;P-205-C12;Placa de control;1;1,73;Transformadores Peñalara Baja;12;25;Sí
+P-205;P-205-C13;Microcontrolador de 8 bits;1;0,26;Motores Sotogrís;7;500;Sí
+P-205;P-205-C14;Regulador de 5 V;1;0,15;Sondas Térmicas Retama;45;10;No
+P-205;P-205-C15;Regulador de 12 V;1;0,17;Sensores Altozano;45;1200;No
+P-205;P-205-C16;Relé de 12 V;1;0,65;Semiconductores Faro Azul;60;60;No
+P-205;P-205-C17;Fusible térmico;1;0,43;Semiconductores Faro Azul;60;25;Sí
+P-205;P-205-C18;Varistor;1;0,1;Transformadores Peñalara Baja;12;150;No
+P-205;P-205-C19;Condensador electrolítico;4;0,06;Motores Pequeños Duero Alto;5;1200;No
+P-205;P-205-C20;Resistencia de 1 %;22;0,01;Componentes Levadía;25;60;No
+P-205;P-205-C21;Diodo rectificador;4;0,02;Cables Fontalba;5;0;No
+P-205;P-205-C22;Conector de cuatro vías;3;0,17;Transformadores Peñalara Baja;12;150;No
+P-205;P-205-C23;Cable de red con clavija;1;1,41;Baterías Altamar;12;1200;No
+P-205;P-205-C24;Mazo de cables interno;1;1,02;Cableados Entrerríos;15;25;Sí
+P-205;P-205-C25;Sensor de temperatura;2;0,34;Circuitos Valdemora;60;10;Sí
+P-205;P-205-C26;Pulsador;3;0,11;Cables Fontalba;5;0;No
+P-205;P-205-C27;LED indicador;2;0,03;Circuitos Valdemora;60;0;No
+P-205;P-205-C28;Zumbador;1;0,21;Cableados Entrerríos;15;10;No
+P-205;P-205-C29;Etiqueta de características;1;0,03;Etiquetas Montelar;15;60;No
+P-205;P-205-C30;Caja de cartón;1;0,35;Embalajes Las Tres Cruces;25;0;No
+P-206;P-206-C01;Carcasa superior;1;1,25;Mecanizados Albariza;12;0;No
+P-206;P-206-C02;Carcasa inferior;1;1,14;Chapas del Guadalmedina;12;0;No
+P-206;P-206-C03;Tornillo M3 × 8;12;0,02;Plegados Río Tinto Viejo;25;150;Sí
+P-206;P-206-C04;Tornillo M4 × 12;8;0,02;Fundición Río Seco;60;60;No
+P-206;P-206-C05;Arandela dentada M4;8;0,01;Juntas y Retenes Olivar;20;500;Sí
+P-206;P-206-C06;Muelle de retorno;2;0,18;Tornillería Peñas Altas;5;500;No
+P-206;P-206-C07;Soporte de chapa plegada;2;1,01;Juntas y Retenes Olivar;20;500;No
+P-206;P-206-C08;Eje de acero de 6 mm;1;0,71;Estampados Valdelagua;20;0;Sí
+P-206;P-206-C09;Casquillo de bronce;2;0,29;Muelles Cantizal;7;150;No
+P-206;P-206-C10;Junta tórica;2;0,08;Aceros Montequinto;45;150;Sí
+P-206;P-206-C11;Pie de goma;4;0,04;Mecanizados Albariza;12;60;Sí
+P-206;P-206-C12;Placa de control;1;2,57;Placas Nordeste;20;60;No
+P-206;P-206-C13;Microcontrolador de 8 bits;1;0,29;Sensores Altozano;45;60;No
+P-206;P-206-C14;Regulador de 5 V;1;0,3;Circuitos Valdemora;60;0;No
+P-206;P-206-C15;Regulador de 12 V;1;0,3;Cables Fontalba;5;10;Sí
+P-206;P-206-C16;Relé de 12 V;1;0,74;Circuitos Valdemora;60;500;No
+P-206;P-206-C17;Fusible térmico;1;0,42;Componentes Levadía;25;25;No
+P-206;P-206-C18;Varistor;1;0,14;Motores Sotogrís;7;0;No
+P-206;P-206-C19;Condensador electrolítico;4;0,05;Motores Sotogrís;7;150;No
+P-206;P-206-C20;Resistencia de 1 %;22;0,01;Transformadores Peñalara Baja;12;25;No
+P-206;P-206-C21;Diodo rectificador;4;0,03;Electrónica Tresmares;30;500;Sí
+P-206;P-206-C22;Conector de cuatro vías;3;0,19;Motores Sotogrís;7;60;No
+P-206;P-206-C23;Cable de red con clavija;1;1,32;Electrónica Tresmares;30;150;No
+P-206;P-206-C24;Mazo de cables interno;1;1,03;Baterías Altamar;12;150;No
+P-206;P-206-C25;Sensor de temperatura;2;0,54;Motores Sotogrís;7;0;Sí
+P-206;P-206-C26;Pulsador;3;0,11;Baterías Altamar;12;1200;No
+P-206;P-206-C27;LED indicador;2;0,02;Circuitos Valdemora;60;60;No
+P-206;P-206-C28;Zumbador;1;0,17;Componentes Levadía;25;500;No
+P-206;P-206-C29;Etiqueta de características;1;0,04;Imprenta Técnica Alameda;60;0;No
+P-206;P-206-C30;Caja de cartón;1;0,35;Embalajes Las Tres Cruces;25;0;No
+P-207;P-207-C01;Carcasa superior;1;13,36;Tornillería Peñas Altas;5;150;No
+P-207;P-207-C02;Carcasa inferior;1;18,26;Muelles Cantizal;7;500;No
+P-207;P-207-C03;Tornillo M3 × 8;12;0,21;Gomas Técnicas Arrabal;30;0;No
+P-207;P-207-C04;Tornillo M4 × 12;8;0,39;Troqueles Sierra Parda;30;60;No
+P-207;P-207-C05;Arandela dentada M4;8;0,11;Inyección Costa Brava Sur;12;500;No
+P-207;P-207-C06;Muelle de retorno;2;2,8;Troqueles Sierra Parda;30;1200;No
+P-207;P-207-C07;Soporte de chapa plegada;2;13,92;Estampados Valdelagua;20;0;No
+P-207;P-207-C08;Eje de acero de 6 mm;1;6,18;Fundición Río Seco;60;0;Sí
+P-207;P-207-C09;Casquillo de bronce;2;4,7;Chapas del Guadalmedina;12;0;Sí
+P-207;P-207-C10;Junta tórica;2;0,76;Tornillería Peñas Altas;5;500;No
+P-207;P-207-C11;Pie de goma;4;0,6;Estampados Valdelagua;20;1200;No
+P-207;P-207-C12;Placa de control;1;27,17;Conectores Brisamar;3;25;No
+P-207;P-207-C13;Microcontrolador de 8 bits;1;3,62;Pulsadores Trigal;5;10;Sí
+P-207;P-207-C14;Regulador de 5 V;1;2,87;Cables Fontalba;5;10;Sí
+P-207;P-207-C15;Regulador de 12 V;1;3,7;Circuitos Valdemora;60;150;No
+P-207;P-207-C16;Relé de 12 V;1;10,71;Semiconductores Faro Azul;60;500;No
+P-207;P-207-C17;Fusible térmico;1;5,69;Relés y Mandos Orvalle;60;25;No
+P-207;P-207-C18;Varistor;1;2,08;Circuitos Valdemora;60;25;No
+P-207;P-207-C19;Condensador electrolítico;4;0,7;Componentes Levadía;25;0;Sí
+P-207;P-207-C20;Resistencia de 1 %;22;0,06;Relés y Mandos Orvalle;60;150;No
+P-207;P-207-C21;Diodo rectificador;4;0,32;Placas Nordeste;20;150;Sí
+P-207;P-207-C22;Conector de cuatro vías;3;2,39;Sensores Altozano;45;500;No
+P-207;P-207-C23;Cable de red con clavija;1;20,11;Electrónica Tresmares;30;1200;No
+P-207;P-207-C24;Mazo de cables interno;1;13,89;Motores Sotogrís;7;0;Sí
+P-207;P-207-C25;Sensor de temperatura;2;6,25;Relés y Mandos Orvalle;60;10;No
+P-207;P-207-C26;Pulsador;3;1,13;Circuitos Valdemora;60;25;No
+P-207;P-207-C27;LED indicador;2;0,39;Circuitos Valdemora;60;500;Sí
+P-207;P-207-C28;Zumbador;1;2,67;Circuitos Valdemora;60;25;No
+P-207;P-207-C29;Etiqueta de características;1;0,34;Embalajes Las Tres Cruces;25;0;No
+P-207;P-207-C30;Caja de cartón;1;6,01;Etiquetas Montelar;15;10;Sí
+P-208;P-208-C01;Carcasa superior;1;11,56;Plásticos Noreste;12;60;No
+P-208;P-208-C02;Carcasa inferior;1;10,5;Chapas del Guadalmedina;12;10;Sí
+P-208;P-208-C03;Tornillo M3 × 8;12;0,12;Inyección Costa Brava Sur;12;1200;Sí
+P-208;P-208-C04;Tornillo M4 × 12;8;0,27;Tornillería Peñas Altas;5;10;No
+P-208;P-208-C05;Arandela dentada M4;8;0,07;Estampados Valdelagua;20;0;No
+P-208;P-208-C06;Muelle de retorno;2;1,33;Estampados Valdelagua;20;10;No
+P-208;P-208-C07;Soporte de chapa plegada;2;6,16;Plegados Río Tinto Viejo;25;0;No
+P-208;P-208-C08;Eje de acero de 6 mm;1;5,17;Fundición Río Seco;60;500;No
+P-208;P-208-C09;Casquillo de bronce;2;2,64;Mecanizados Albariza;12;25;No
+P-208;P-208-C10;Junta tórica;2;0,59;Tornillería Peñas Altas;5;25;No
+P-208;P-208-C11;Pie de goma;4;0,31;Muelles Cantizal;7;0;Sí
+P-208;P-208-C12;Placa de control;1;21,68;Baterías Altamar;12;1200;No
+P-208;P-208-C13;Microcontrolador de 8 bits;1;2,79;Baterías Altamar;12;0;No
+P-208;P-208-C14;Regulador de 5 V;1;2,01;Placas Nordeste;20;60;Sí
+P-208;P-208-C15;Regulador de 12 V;1;2,41;Semiconductores Faro Azul;60;0;No
+P-208;P-208-C16;Relé de 12 V;1;4,9;Baterías Altamar;12;1200;No
+P-208;P-208-C17;Fusible térmico;1;3,84;Circuitos Valdemora;60;10;No
+P-208;P-208-C18;Varistor;1;1,21;Pulsadores Trigal;5;0;Sí
+P-208;P-208-C19;Condensador electrolítico;4;0,55;Baterías Altamar;12;25;No
+P-208;P-208-C20;Resistencia de 1 %;22;0,04;Cables Fontalba;5;25;No
+P-208;P-208-C21;Diodo rectificador;4;0,22;Pulsadores Trigal;5;10;Sí
+P-208;P-208-C22;Conector de cuatro vías;3;1,24;Baterías Altamar;12;25;No
+P-208;P-208-C23;Cable de red con clavija;1;10,65;Placas Nordeste;20;500;No
+P-208;P-208-C24;Mazo de cables interno;1;8,68;Sensores Altozano;45;60;Sí
+P-208;P-208-C25;Sensor de temperatura;2;4,14;Cableados Entrerríos;15;10;No
+P-208;P-208-C26;Pulsador;3;1,17;Cableados Entrerríos;15;0;Sí
+P-208;P-208-C27;LED indicador;2;0,19;Componentes Levadía;25;0;Sí
+P-208;P-208-C28;Zumbador;1;1,8;Baterías Altamar;12;25;Sí
+P-208;P-208-C29;Etiqueta de características;1;0,26;Cartonajes del Henar;30;0;No
+P-208;P-208-C30;Caja de cartón;1;2,69;Embalajes Las Tres Cruces;25;60;Sí
+P-209;P-209-C01;Carcasa superior;1;0,96;Tornillería Peñas Altas;5;150;No
+P-209;P-209-C02;Carcasa inferior;1;0,92;Muelles Cantizal;7;1200;Sí
+P-209;P-209-C03;Tornillo M3 × 8;12;0,01;Inyección Costa Brava Sur;12;150;No
+P-209;P-209-C04;Tornillo M4 × 12;8;0,02;Chapas del Guadalmedina;12;10;No
+P-209;P-209-C05;Arandela dentada M4;8;0,01;Estampados Valdelagua;20;25;No
+P-209;P-209-C06;Muelle de retorno;2;0,16;Muelles Cantizal;7;0;No
+P-209;P-209-C07;Soporte de chapa plegada;2;0,84;Gomas Técnicas Arrabal;30;25;No
+P-209;P-209-C08;Eje de acero de 6 mm;1;0,49;Resortes Albariño;5;60;No
+P-209;P-209-C09;Casquillo de bronce;2;0,29;Chapas del Guadalmedina;12;150;No
+P-209;P-209-C10;Junta tórica;2;0,05;Juntas y Retenes Olivar;20;1200;Sí
+P-209;P-209-C11;Pie de goma;4;0,03;Aceros Montequinto;45;150;No
+P-209;P-209-C12;Placa de control;1;2,03;Sensores Altozano;45;500;No
+P-209;P-209-C13;Microcontrolador de 8 bits;1;0,27;Relés y Mandos Orvalle;60;25;No
+P-209;P-209-C14;Regulador de 5 V;1;0,15;Cableados Entrerríos;15;60;Sí
+P-209;P-209-C15;Regulador de 12 V;1;0,2;Sensores Altozano;45;150;No
+P-209;P-209-C16;Relé de 12 V;1;0,48;Circuitos Valdemora;60;150;No
+P-209;P-209-C17;Fusible térmico;1;0,44;Transformadores Peñalara Baja;12;1200;No
+P-209;P-209-C18;Varistor;1;0,15;Semiconductores Faro Azul;60;0;No
+P-209;P-209-C19;Condensador electrolítico;4;0,04;Cables Fontalba;5;10;No
+P-209;P-209-C20;Resistencia de 1 %;22;0,01;Conectores Brisamar;3;1200;No
+P-209;P-209-C21;Diodo rectificador;4;0,02;Electrónica Tresmares;30;0;Sí
+P-209;P-209-C22;Conector de cuatro vías;3;0,17;Cables Fontalba;5;0;No
+P-209;P-209-C23;Cable de red con clavija;1;1,17;Relés y Mandos Orvalle;60;1200;Sí
+P-209;P-209-C24;Mazo de cables interno;1;0,68;Motores Sotogrís;7;1200;No
+P-209;P-209-C25;Sensor de temperatura;2;0,42;Pulsadores Trigal;5;10;No
+P-209;P-209-C26;Pulsador;3;0,1;Placas Nordeste;20;1200;No
+P-209;P-209-C27;LED indicador;2;0,02;Componentes Levadía;25;60;No
+P-209;P-209-C28;Zumbador;1;0,2;Sensores Altozano;45;10;No
+P-209;P-209-C29;Etiqueta de características;1;0,03;Imprenta Técnica Alameda;60;500;No
+P-209;P-209-C30;Caja de cartón;1;0,29;Imprenta Técnica Alameda;60;1200;Sí
+P-210;P-210-C01;Carcasa superior;1;4,12;Chapas del Guadalmedina;12;1200;No
+P-210;P-210-C02;Carcasa inferior;1;4,27;Estampados Valdelagua;20;25;Sí
+P-210;P-210-C03;Tornillo M3 × 8;12;0,06;Gomas Técnicas Arrabal;30;1200;No
+P-210;P-210-C04;Tornillo M4 × 12;8;0,11;Mecanizados Albariza;12;0;No
+P-210;P-210-C05;Arandela dentada M4;8;0,04;Aceros Montequinto;45;0;No
+P-210;P-210-C06;Muelle de retorno;2;0,57;Plásticos Noreste;12;1200;No
+P-210;P-210-C07;Soporte de chapa plegada;2;2,99;Mecanizados Albariza;12;0;Sí
+P-210;P-210-C08;Eje de acero de 6 mm;1;1,86;Plegados Río Tinto Viejo;25;1200;No
+P-210;P-210-C09;Casquillo de bronce;2;1,18;Fundición Río Seco;60;25;No
+P-210;P-210-C10;Junta tórica;2;0,27;Aceros Montequinto;45;10;Sí
+P-210;P-210-C11;Pie de goma;4;0,19;Muelles Cantizal;7;0;No
+P-210;P-210-C12;Placa de control;1;9,53;Sondas Térmicas Retama;45;10;No
+P-210;P-210-C13;Microcontrolador de 8 bits;1;1,32;Conectores Brisamar;3;25;No
+P-210;P-210-C14;Regulador de 5 V;1;0,86;Pulsadores Trigal;5;25;No
+P-210;P-210-C15;Regulador de 12 V;1;0,84;Motores Sotogrís;7;0;No
+P-210;P-210-C16;Relé de 12 V;1;2,22;Transformadores Peñalara Baja;12;1200;No
+P-210;P-210-C17;Fusible térmico;1;2,06;Placas Nordeste;20;10;Sí
+P-210;P-210-C18;Varistor;1;0,5;Cableados Entrerríos;15;0;No
+P-210;P-210-C19;Condensador electrolítico;4;0,22;Circuitos Valdemora;60;10;No
+P-210;P-210-C20;Resistencia de 1 %;22;0,02;Electrónica Tresmares;30;25;No
+P-210;P-210-C21;Diodo rectificador;4;0,08;Circuitos Valdemora;60;0;No
+P-210;P-210-C22;Conector de cuatro vías;3;0,74;Motores Sotogrís;7;0;No
+P-210;P-210-C23;Cable de red con clavija;1;5,83;Cableados Entrerríos;15;0;Sí
+P-210;P-210-C24;Mazo de cables interno;1;2,91;Semiconductores Faro Azul;60;60;No
+P-210;P-210-C25;Sensor de temperatura;2;1,76;Sondas Térmicas Retama;45;500;No
+P-210;P-210-C26;Pulsador;3;0,55;Baterías Altamar;12;25;No
+P-210;P-210-C27;LED indicador;2;0,09;Transformadores Peñalara Baja;12;500;No
+P-210;P-210-C28;Zumbador;1;0,71;Cables Fontalba;5;10;No
+P-210;P-210-C29;Etiqueta de características;1;0,14;Embalajes Las Tres Cruces;25;1200;No
+P-210;P-210-C30;Caja de cartón;1;1,36;Cartonajes del Henar;30;0;No
+P-211;P-211-C01;Carcasa superior;1;0,72;Mecanizados Albariza;12;60;No
+P-211;P-211-C02;Carcasa inferior;1;1,29;Plegados Río Tinto Viejo;25;0;No
+P-211;P-211-C03;Tornillo M3 × 8;12;0,01;Gomas Técnicas Arrabal;30;1200;No
+P-211;P-211-C04;Tornillo M4 × 12;8;0,02;Juntas y Retenes Olivar;20;150;No
+P-211;P-211-C05;Arandela dentada M4;8;0,01;Resortes Albariño;5;0;No
+P-211;P-211-C06;Muelle de retorno;2;0,2;Plásticos Noreste;12;0;No
+P-211;P-211-C07;Soporte de chapa plegada;2;0,96;Troqueles Sierra Parda;30;0;No
+P-211;P-211-C08;Eje de acero de 6 mm;1;0,43;Plegados Río Tinto Viejo;25;0;No
+P-211;P-211-C09;Casquillo de bronce;2;0,21;Inyección Costa Brava Sur;12;1200;No
+P-211;P-211-C10;Junta tórica;2;0,05;Plegados Río Tinto Viejo;25;0;No
+P-211;P-211-C11;Pie de goma;4;0,03;Inyección Costa Brava Sur;12;60;Sí
+P-211;P-211-C12;Placa de control;1;1,52;Placas Nordeste;20;500;No
+P-211;P-211-C13;Microcontrolador de 8 bits;1;0,34;Transformadores Peñalara Baja;12;0;Sí
+P-211;P-211-C14;Regulador de 5 V;1;0,2;Baterías Altamar;12;150;No
+P-211;P-211-C15;Regulador de 12 V;1;0,23;Sondas Térmicas Retama;45;150;No
+P-211;P-211-C16;Relé de 12 V;1;0,62;Placas Nordeste;20;0;No
+P-211;P-211-C17;Fusible térmico;1;0,35;Baterías Altamar;12;10;Sí
+P-211;P-211-C18;Varistor;1;0,13;Cables Fontalba;5;60;No
+P-211;P-211-C19;Condensador electrolítico;4;0,05;Sensores Altozano;45;1200;No
+P-211;P-211-C20;Resistencia de 1 %;22;0,01;Cableados Entrerríos;15;60;Sí
+P-211;P-211-C21;Diodo rectificador;4;0,02;Componentes Levadía;25;0;No
+P-211;P-211-C22;Conector de cuatro vías;3;0,13;Transformadores Peñalara Baja;12;60;No
+P-211;P-211-C23;Cable de red con clavija;1;1,18;Sondas Térmicas Retama;45;60;Sí
+P-211;P-211-C24;Mazo de cables interno;1;1,05;Motores Sotogrís;7;1200;No
+P-211;P-211-C25;Sensor de temperatura;2;0,41;Pulsadores Trigal;5;0;Sí
+P-211;P-211-C26;Pulsador;3;0,1;Conectores Brisamar;3;0;Sí
+P-211;P-211-C27;LED indicador;2;0,02;Baterías Altamar;12;25;Sí
+P-211;P-211-C28;Zumbador;1;0,14;Motores Pequeños Duero Alto;5;1200;Sí
+P-211;P-211-C29;Etiqueta de características;1;0,02;Embalajes Las Tres Cruces;25;0;No
+P-211;P-211-C30;Caja de cartón;1;0,35;Cartonajes del Henar;30;150;Sí
+P-212;P-212-C01;Carcasa superior;1;1,57;Juntas y Retenes Olivar;20;0;No
+P-212;P-212-C02;Carcasa inferior;1;1,38;Muelles Cantizal;7;150;No
+P-212;P-212-C03;Tornillo M3 × 8;12;0,02;Troqueles Sierra Parda;30;0;No
+P-212;P-212-C04;Tornillo M4 × 12;8;0,04;Estampados Valdelagua;20;0;No
+P-212;P-212-C05;Arandela dentada M4;8;0,01;Juntas y Retenes Olivar;20;10;No
+P-212;P-212-C06;Muelle de retorno;2;0,18;Estampados Valdelagua;20;0;No
+P-212;P-212-C07;Soporte de chapa plegada;2;0,98;Aceros Montequinto;45;60;Sí
+P-212;P-212-C08;Eje de acero de 6 mm;1;0,73;Fundición Río Seco;60;25;No
+P-212;P-212-C09;Casquillo de bronce;2;0,36;Aceros Montequinto;45;150;No
+P-212;P-212-C10;Junta tórica;2;0,1;Estampados Valdelagua;20;500;Sí
+P-212;P-212-C11;Pie de goma;4;0,05;Mecanizados Albariza;12;500;No
+P-212;P-212-C12;Placa de control;1;2,06;Motores Pequeños Duero Alto;5;25;No
+P-212;P-212-C13;Microcontrolador de 8 bits;1;0,44;Componentes Levadía;25;150;No
+P-212;P-212-C14;Regulador de 5 V;1;0,29;Semiconductores Faro Azul;60;60;No
+P-212;P-212-C15;Regulador de 12 V;1;0,32;Pulsadores Trigal;5;500;No
+P-212;P-212-C16;Relé de 12 V;1;0,78;Relés y Mandos Orvalle;60;25;No
+P-212;P-212-C17;Fusible térmico;1;0,46;Placas Nordeste;20;0;No
+P-212;P-212-C18;Varistor;1;0,21;Semiconductores Faro Azul;60;0;No
+P-212;P-212-C19;Condensador electrolítico;4;0,09;Semiconductores Faro Azul;60;1200;No
+P-212;P-212-C20;Resistencia de 1 %;22;0,01;Electrónica Tresmares;30;0;No
+P-212;P-212-C21;Diodo rectificador;4;0,02;Circuitos Valdemora;60;1200;Sí
+P-212;P-212-C22;Conector de cuatro vías;3;0,22;Cables Fontalba;5;500;No
+P-212;P-212-C23;Cable de red con clavija;1;1,55;Conectores Brisamar;3;500;No
+P-212;P-212-C24;Mazo de cables interno;1;1,37;Baterías Altamar;12;1200;No
+P-212;P-212-C25;Sensor de temperatura;2;0,7;Pulsadores Trigal;5;0;No
+P-212;P-212-C26;Pulsador;3;0,13;Cables Fontalba;5;500;No
+P-212;P-212-C27;LED indicador;2;0,04;Componentes Levadía;25;25;No
+P-212;P-212-C28;Zumbador;1;0,27;Electrónica Tresmares;30;0;Sí
+P-212;P-212-C29;Etiqueta de características;1;0,03;Etiquetas Montelar;15;150;No
+P-212;P-212-C30;Caja de cartón;1;0,42;Cartonajes del Henar;30;0;No
+P-213;P-213-C01;Carcasa superior;1;2,46;Troqueles Sierra Parda;30;60;Sí
+P-213;P-213-C02;Carcasa inferior;1;1,73;Gomas Técnicas Arrabal;30;10;No
+P-213;P-213-C03;Tornillo M3 × 8;12;0,02;Plegados Río Tinto Viejo;25;500;Sí
+P-213;P-213-C04;Tornillo M4 × 12;8;0,04;Plásticos Noreste;12;0;Sí
+P-213;P-213-C05;Arandela dentada M4;8;0,02;Chapas del Guadalmedina;12;150;Sí
+P-213;P-213-C06;Muelle de retorno;2;0,26;Plásticos Noreste;12;0;No
+P-213;P-213-C07;Soporte de chapa plegada;2;1,43;Muelles Cantizal;7;25;No
+P-213;P-213-C08;Eje de acero de 6 mm;1;1,05;Aceros Montequinto;45;25;No
+P-213;P-213-C09;Casquillo de bronce;2;0,61;Plásticos Noreste;12;0;Sí
+P-213;P-213-C10;Junta tórica;2;0,13;Fundición Río Seco;60;10;No
+P-213;P-213-C11;Pie de goma;4;0,07;Plásticos Noreste;12;0;No
+P-213;P-213-C12;Placa de control;1;3,89;Cables Fontalba;5;0;No
+P-213;P-213-C13;Microcontrolador de 8 bits;1;0,61;Electrónica Tresmares;30;150;No
+P-213;P-213-C14;Regulador de 5 V;1;0,45;Sensores Altozano;45;25;No
+P-213;P-213-C15;Regulador de 12 V;1;0,36;Sondas Térmicas Retama;45;10;No
+P-213;P-213-C16;Relé de 12 V;1;0,99;Sensores Altozano;45;0;No
+P-213;P-213-C17;Fusible térmico;1;1,02;Sensores Altozano;45;1200;No
+P-213;P-213-C18;Varistor;1;0,3;Electrónica Tresmares;30;500;No
+P-213;P-213-C19;Condensador electrolítico;4;0,11;Componentes Levadía;25;60;No
+P-213;P-213-C20;Resistencia de 1 %;22;0,01;Pulsadores Trigal;5;60;No
+P-213;P-213-C21;Diodo rectificador;4;0,04;Placas Nordeste;20;0;Sí
+P-213;P-213-C22;Conector de cuatro vías;3;0,26;Sensores Altozano;45;1200;No
+P-213;P-213-C23;Cable de red con clavija;1;2,07;Circuitos Valdemora;60;0;No
+P-213;P-213-C24;Mazo de cables interno;1;1,37;Transformadores Peñalara Baja;12;150;No
+P-213;P-213-C25;Sensor de temperatura;2;0,87;Conectores Brisamar;3;0;Sí
+P-213;P-213-C26;Pulsador;3;0,17;Componentes Levadía;25;500;No
+P-213;P-213-C27;LED indicador;2;0,05;Transformadores Peñalara Baja;12;0;No
+P-213;P-213-C28;Zumbador;1;0,29;Baterías Altamar;12;25;Sí
+P-213;P-213-C29;Etiqueta de características;1;0,06;Cartonajes del Henar;30;0;No
+P-213;P-213-C30;Caja de cartón;1;0,64;Embalajes Las Tres Cruces;25;60;No
+P-214;P-214-C01;Carcasa superior;1;5,4;Chapas del Guadalmedina;12;500;No
+P-214;P-214-C02;Carcasa inferior;1;5,1;Plegados Río Tinto Viejo;25;500;Sí
+P-214;P-214-C03;Tornillo M3 × 8;12;0,09;Plásticos Noreste;12;0;No
+P-214;P-214-C04;Tornillo M4 × 12;8;0,13;Juntas y Retenes Olivar;20;0;No
+P-214;P-214-C05;Arandela dentada M4;8;0,06;Aceros Montequinto;45;0;Sí
+P-214;P-214-C06;Muelle de retorno;2;1,14;Chapas del Guadalmedina;12;1200;No
+P-214;P-214-C07;Soporte de chapa plegada;2;5,44;Troqueles Sierra Parda;30;500;No
+P-214;P-214-C08;Eje de acero de 6 mm;1;2,95;Plásticos Noreste;12;10;No
+P-214;P-214-C09;Casquillo de bronce;2;1,4;Aceros Montequinto;45;10;Sí
+P-214;P-214-C10;Junta tórica;2;0,3;Fundición Río Seco;60;10;No
+P-214;P-214-C11;Pie de goma;4;0,23;Tornillería Peñas Altas;5;1200;No
+P-214;P-214-C12;Placa de control;1;11,42;Transformadores Peñalara Baja;12;0;No
+P-214;P-214-C13;Microcontrolador de 8 bits;1;1,88;Pulsadores Trigal;5;1200;No
+P-214;P-214-C14;Regulador de 5 V;1;1,29;Electrónica Tresmares;30;25;No
+P-214;P-214-C15;Regulador de 12 V;1;1,47;Baterías Altamar;12;150;Sí
+P-214;P-214-C16;Relé de 12 V;1;3,13;Transformadores Peñalara Baja;12;1200;No
+P-214;P-214-C17;Fusible térmico;1;2,83;Motores Sotogrís;7;25;Sí
+P-214;P-214-C18;Varistor;1;0,79;Semiconductores Faro Azul;60;500;No
+P-214;P-214-C19;Condensador electrolítico;4;0,36;Circuitos Valdemora;60;60;Sí
+P-214;P-214-C20;Resistencia de 1 %;22;0,03;Conectores Brisamar;3;60;No
+P-214;P-214-C21;Diodo rectificador;4;0,12;Motores Pequeños Duero Alto;5;1200;No
+P-214;P-214-C22;Conector de cuatro vías;3;1,1;Cables Fontalba;5;0;No
+P-214;P-214-C23;Cable de red con clavija;1;6,99;Relés y Mandos Orvalle;60;25;No
+P-214;P-214-C24;Mazo de cables interno;1;4,86;Transformadores Peñalara Baja;12;10;No
+P-214;P-214-C25;Sensor de temperatura;2;2;Placas Nordeste;20;25;Sí
+P-214;P-214-C26;Pulsador;3;0,53;Conectores Brisamar;3;500;Sí
+P-214;P-214-C27;LED indicador;2;0,15;Transformadores Peñalara Baja;12;0;No
+P-214;P-214-C28;Zumbador;1;1,18;Sondas Térmicas Retama;45;1200;Sí
+P-214;P-214-C29;Etiqueta de características;1;0,12;Cartonajes del Henar;30;150;No
+P-214;P-214-C30;Caja de cartón;1;2,06;Etiquetas Montelar;15;60;No
+P-215;P-215-C01;Carcasa superior;1;3,07;Mecanizados Albariza;12;150;No
+P-215;P-215-C02;Carcasa inferior;1;4,97;Mecanizados Albariza;12;0;No
+P-215;P-215-C03;Tornillo M3 × 8;12;0,05;Estampados Valdelagua;20;0;No
+P-215;P-215-C04;Tornillo M4 × 12;8;0,07;Tornillería Peñas Altas;5;500;Sí
+P-215;P-215-C05;Arandela dentada M4;8;0,03;Inyección Costa Brava Sur;12;500;No
+P-215;P-215-C06;Muelle de retorno;2;0,64;Mecanizados Albariza;12;0;Sí
+P-215;P-215-C07;Soporte de chapa plegada;2;2,53;Muelles Cantizal;7;0;No
+P-215;P-215-C08;Eje de acero de 6 mm;1;2,18;Mecanizados Albariza;12;0;No
+P-215;P-215-C09;Casquillo de bronce;2;0,84;Fundición Río Seco;60;500;No
+P-215;P-215-C10;Junta tórica;2;0,23;Estampados Valdelagua;20;60;No
+P-215;P-215-C11;Pie de goma;4;0,15;Troqueles Sierra Parda;30;1200;No
+P-215;P-215-C12;Placa de control;1;8,78;Baterías Altamar;12;1200;No
+P-215;P-215-C13;Microcontrolador de 8 bits;1;0,98;Circuitos Valdemora;60;10;No
+P-215;P-215-C14;Regulador de 5 V;1;0,61;Cables Fontalba;5;500;No
+P-215;P-215-C15;Regulador de 12 V;1;0,81;Motores Sotogrís;7;10;Sí
+P-215;P-215-C16;Relé de 12 V;1;2,61;Componentes Levadía;25;500;Sí
+P-215;P-215-C17;Fusible térmico;1;1,67;Electrónica Tresmares;30;0;No
+P-215;P-215-C18;Varistor;1;0,54;Semiconductores Faro Azul;60;0;Sí
+P-215;P-215-C19;Condensador electrolítico;4;0,18;Sondas Térmicas Retama;45;0;No
+P-215;P-215-C20;Resistencia de 1 %;22;0,02;Semiconductores Faro Azul;60;150;Sí
+P-215;P-215-C21;Diodo rectificador;4;0,06;Motores Sotogrís;7;0;No
+P-215;P-215-C22;Conector de cuatro vías;3;0,61;Transformadores Peñalara Baja;12;60;No
+P-215;P-215-C23;Cable de red con clavija;1;4,14;Electrónica Tresmares;30;0;Sí
+P-215;P-215-C24;Mazo de cables interno;1;3,9;Componentes Levadía;25;60;No
+P-215;P-215-C25;Sensor de temperatura;2;1,9;Motores Sotogrís;7;150;No
+P-215;P-215-C26;Pulsador;3;0,45;Electrónica Tresmares;30;60;No
+P-215;P-215-C27;LED indicador;2;0,09;Semiconductores Faro Azul;60;150;No
+P-215;P-215-C28;Zumbador;1;0,85;Componentes Levadía;25;150;No
+P-215;P-215-C29;Etiqueta de características;1;0,12;Embalajes Las Tres Cruces;25;0;No
+P-215;P-215-C30;Caja de cartón;1;1,36;Embalajes Las Tres Cruces;25;500;No
+P-216;P-216-C01;Carcasa superior;1;2,35;Fundición Río Seco;60;1200;No
+P-216;P-216-C02;Carcasa inferior;1;2,51;Chapas del Guadalmedina;12;0;No
+P-216;P-216-C03;Tornillo M3 × 8;12;0,03;Chapas del Guadalmedina;12;25;Sí
+P-216;P-216-C04;Tornillo M4 × 12;8;0,05;Tornillería Peñas Altas;5;0;No
+P-216;P-216-C05;Arandela dentada M4;8;0,02;Estampados Valdelagua;20;10;Sí
+P-216;P-216-C06;Muelle de retorno;2;0,43;Muelles Cantizal;7;0;No
+P-216;P-216-C07;Soporte de chapa plegada;2;1,9;Inyección Costa Brava Sur;12;0;No
+P-216;P-216-C08;Eje de acero de 6 mm;1;1,37;Muelles Cantizal;7;1200;No
+P-216;P-216-C09;Casquillo de bronce;2;0,63;Plásticos Noreste;12;0;No
+P-216;P-216-C10;Junta tórica;2;0,14;Mecanizados Albariza;12;0;No
+P-216;P-216-C11;Pie de goma;4;0,07;Chapas del Guadalmedina;12;500;No
+P-216;P-216-C12;Placa de control;1;4,41;Motores Sotogrís;7;25;No
+P-216;P-216-C13;Microcontrolador de 8 bits;1;0,56;Cableados Entrerríos;15;25;No
+P-216;P-216-C14;Regulador de 5 V;1;0,33;Cableados Entrerríos;15;500;Sí
+P-216;P-216-C15;Regulador de 12 V;1;0,39;Electrónica Tresmares;30;500;No
+P-216;P-216-C16;Relé de 12 V;1;1,16;Componentes Levadía;25;500;No
+P-216;P-216-C17;Fusible térmico;1;1,07;Cables Fontalba;5;500;No
+P-216;P-216-C18;Varistor;1;0,31;Cables Fontalba;5;60;No
+P-216;P-216-C19;Condensador electrolítico;4;0,1;Transformadores Peñalara Baja;12;150;No
+P-216;P-216-C20;Resistencia de 1 %;22;0,01;Circuitos Valdemora;60;10;No
+P-216;P-216-C21;Diodo rectificador;4;0,03;Placas Nordeste;20;0;No
+P-216;P-216-C22;Conector de cuatro vías;3;0,32;Pulsadores Trigal;5;0;Sí
+P-216;P-216-C23;Cable de red con clavija;1;3,34;Semiconductores Faro Azul;60;500;Sí
+P-216;P-216-C24;Mazo de cables interno;1;2,28;Semiconductores Faro Azul;60;25;Sí
+P-216;P-216-C25;Sensor de temperatura;2;1,03;Pulsadores Trigal;5;1200;No
+P-216;P-216-C26;Pulsador;3;0,19;Relés y Mandos Orvalle;60;150;No
+P-216;P-216-C27;LED indicador;2;0,04;Motores Sotogrís;7;25;Sí
+P-216;P-216-C28;Zumbador;1;0,41;Motores Sotogrís;7;1200;No
+P-216;P-216-C29;Etiqueta de características;1;0,05;Embalajes Las Tres Cruces;25;25;No
+P-216;P-216-C30;Caja de cartón;1;0,86;Cartonajes del Henar;30;60;Sí
+P-217;P-217-C01;Carcasa superior;1;1,51;Inyección Costa Brava Sur;12;10;No
+P-217;P-217-C02;Carcasa inferior;1;1,94;Inyección Costa Brava Sur;12;0;No
+P-217;P-217-C03;Tornillo M3 × 8;12;0,03;Fundición Río Seco;60;0;No
+P-217;P-217-C04;Tornillo M4 × 12;8;0,03;Muelles Cantizal;7;60;Sí
+P-217;P-217-C05;Arandela dentada M4;8;0,01;Inyección Costa Brava Sur;12;0;No
+P-217;P-217-C06;Muelle de retorno;2;0,26;Fundición Río Seco;60;60;No
+P-217;P-217-C07;Soporte de chapa plegada;2;1,15;Fundición Río Seco;60;150;No
+P-217;P-217-C08;Eje de acero de 6 mm;1;0,79;Fundición Río Seco;60;60;No
+P-217;P-217-C09;Casquillo de bronce;2;0,4;Chapas del Guadalmedina;12;25;No
+P-217;P-217-C10;Junta tórica;2;0,08;Plásticos Noreste;12;10;No
+P-217;P-217-C11;Pie de goma;4;0,05;Inyección Costa Brava Sur;12;1200;Sí
+P-217;P-217-C12;Placa de control;1;2,63;Pulsadores Trigal;5;1200;No
+P-217;P-217-C13;Microcontrolador de 8 bits;1;0,37;Cableados Entrerríos;15;500;Sí
+P-217;P-217-C14;Regulador de 5 V;1;0,37;Pulsadores Trigal;5;0;No
+P-217;P-217-C15;Regulador de 12 V;1;0,31;Cableados Entrerríos;15;0;No
+P-217;P-217-C16;Relé de 12 V;1;0,83;Cables Fontalba;5;0;No
+P-217;P-217-C17;Fusible térmico;1;0,59;Transformadores Peñalara Baja;12;0;No
+P-217;P-217-C18;Varistor;1;0,24;Cableados Entrerríos;15;0;No
+P-217;P-217-C19;Condensador electrolítico;4;0,06;Cables Fontalba;5;0;No
+P-217;P-217-C20;Resistencia de 1 %;22;0,01;Conectores Brisamar;3;500;No
+P-217;P-217-C21;Diodo rectificador;4;0,03;Electrónica Tresmares;30;25;No
+P-217;P-217-C22;Conector de cuatro vías;3;0,21;Pulsadores Trigal;5;60;No
+P-217;P-217-C23;Cable de red con clavija;1;1,81;Componentes Levadía;25;0;No
+P-217;P-217-C24;Mazo de cables interno;1;1,21;Motores Sotogrís;7;25;No
+P-217;P-217-C25;Sensor de temperatura;2;0,52;Componentes Levadía;25;0;No
+P-217;P-217-C26;Pulsador;3;0,14;Cableados Entrerríos;15;0;Sí
+P-217;P-217-C27;LED indicador;2;0,03;Motores Pequeños Duero Alto;5;1200;No
+P-217;P-217-C28;Zumbador;1;0,27;Cables Fontalba;5;0;Sí
+P-217;P-217-C29;Etiqueta de características;1;0,04;Imprenta Técnica Alameda;60;0;No
+P-217;P-217-C30;Caja de cartón;1;0,61;Etiquetas Montelar;15;0;Sí
+P-218;P-218-C01;Carcasa superior;1;1,26;Aceros Montequinto;45;150;Sí
+P-218;P-218-C02;Carcasa inferior;1;1,1;Gomas Técnicas Arrabal;30;60;No
+P-218;P-218-C03;Tornillo M3 × 8;12;0,01;Plásticos Noreste;12;60;No
+P-218;P-218-C04;Tornillo M4 × 12;8;0,02;Troqueles Sierra Parda;30;60;Sí
+P-218;P-218-C05;Arandela dentada M4;8;0,01;Mecanizados Albariza;12;25;No
+P-218;P-218-C06;Muelle de retorno;2;0,18;Inyección Costa Brava Sur;12;25;Sí
+P-218;P-218-C07;Soporte de chapa plegada;2;0,82;Plegados Río Tinto Viejo;25;0;Sí
+P-218;P-218-C08;Eje de acero de 6 mm;1;0,59;Aceros Montequinto;45;0;No
+P-218;P-218-C09;Casquillo de bronce;2;0,32;Plásticos Noreste;12;10;No
+P-218;P-218-C10;Junta tórica;2;0,05;Inyección Costa Brava Sur;12;0;No
+P-218;P-218-C11;Pie de goma;4;0,03;Aceros Montequinto;45;150;No
+P-218;P-218-C12;Placa de control;1;2,25;Cables Fontalba;5;10;No
+P-218;P-218-C13;Microcontrolador de 8 bits;1;0,33;Baterías Altamar;12;0;No
+P-218;P-218-C14;Regulador de 5 V;1;0,19;Sensores Altozano;45;10;No
+P-218;P-218-C15;Regulador de 12 V;1;0,26;Semiconductores Faro Azul;60;0;No
+P-218;P-218-C16;Relé de 12 V;1;0,65;Semiconductores Faro Azul;60;0;No
+P-218;P-218-C17;Fusible térmico;1;0,48;Motores Pequeños Duero Alto;5;10;No
+P-218;P-218-C18;Varistor;1;0,14;Circuitos Valdemora;60;0;No
+P-218;P-218-C19;Condensador electrolítico;4;0,06;Baterías Altamar;12;150;No
+P-218;P-218-C20;Resistencia de 1 %;22;0,01;Relés y Mandos Orvalle;60;0;Sí
+P-218;P-218-C21;Diodo rectificador;4;0,02;Cableados Entrerríos;15;60;No
+P-218;P-218-C22;Conector de cuatro vías;3;0,19;Cableados Entrerríos;15;150;No
+P-218;P-218-C23;Cable de red con clavija;1;1,58;Pulsadores Trigal;5;25;Sí
+P-218;P-218-C24;Mazo de cables interno;1;1,14;Semiconductores Faro Azul;60;1200;No
+P-218;P-218-C25;Sensor de temperatura;2;0,37;Transformadores Peñalara Baja;12;0;Sí
+P-218;P-218-C26;Pulsador;3;0,09;Sondas Térmicas Retama;45;0;Sí
+P-218;P-218-C27;LED indicador;2;0,03;Electrónica Tresmares;30;25;Sí
+P-218;P-218-C28;Zumbador;1;0,24;Cables Fontalba;5;25;Sí
+P-218;P-218-C29;Etiqueta de características;1;0,04;Imprenta Técnica Alameda;60;0;No
+P-218;P-218-C30;Caja de cartón;1;0,42;Embalajes Las Tres Cruces;25;0;No
+P-219;P-219-C01;Carcasa superior;1;2,56;Juntas y Retenes Olivar;20;150;No
+P-219;P-219-C02;Carcasa inferior;1;2,03;Plegados Río Tinto Viejo;25;0;No
+P-219;P-219-C03;Tornillo M3 × 8;12;0,03;Gomas Técnicas Arrabal;30;150;No
+P-219;P-219-C04;Tornillo M4 × 12;8;0,05;Chapas del Guadalmedina;12;150;No
+P-219;P-219-C05;Arandela dentada M4;8;0,02;Chapas del Guadalmedina;12;10;Sí
+P-219;P-219-C06;Muelle de retorno;2;0,33;Troqueles Sierra Parda;30;0;No
+P-219;P-219-C07;Soporte de chapa plegada;2;2,23;Estampados Valdelagua;20;60;No
+P-219;P-219-C08;Eje de acero de 6 mm;1;1,13;Resortes Albariño;5;0;No
+P-219;P-219-C09;Casquillo de bronce;2;0,57;Resortes Albariño;5;150;No
+P-219;P-219-C10;Junta tórica;2;0,09;Chapas del Guadalmedina;12;500;Sí
+P-219;P-219-C11;Pie de goma;4;0,08;Resortes Albariño;5;0;Sí
+P-219;P-219-C12;Placa de control;1;3,56;Placas Nordeste;20;0;No
+P-219;P-219-C13;Microcontrolador de 8 bits;1;0,76;Relés y Mandos Orvalle;60;0;Sí
+P-219;P-219-C14;Regulador de 5 V;1;0,51;Sondas Térmicas Retama;45;500;Sí
+P-219;P-219-C15;Regulador de 12 V;1;0,36;Baterías Altamar;12;0;No
+P-219;P-219-C16;Relé de 12 V;1;1,49;Circuitos Valdemora;60;60;Sí
+P-219;P-219-C17;Fusible térmico;1;1,12;Semiconductores Faro Azul;60;60;No
+P-219;P-219-C18;Varistor;1;0,22;Componentes Levadía;25;0;Sí
+P-219;P-219-C19;Condensador electrolítico;4;0,11;Cableados Entrerríos;15;500;No
+P-219;P-219-C20;Resistencia de 1 %;22;0,01;Transformadores Peñalara Baja;12;150;Sí
+P-219;P-219-C21;Diodo rectificador;4;0,05;Componentes Levadía;25;25;No
+P-219;P-219-C22;Conector de cuatro vías;3;0,3;Sensores Altozano;45;0;Sí
+P-219;P-219-C23;Cable de red con clavija;1;2,59;Sondas Térmicas Retama;45;0;No
+P-219;P-219-C24;Mazo de cables interno;1;1,65;Electrónica Tresmares;30;10;No
+P-219;P-219-C25;Sensor de temperatura;2;0,73;Cableados Entrerríos;15;25;No
+P-219;P-219-C26;Pulsador;3;0,19;Electrónica Tresmares;30;1200;No
+P-219;P-219-C27;LED indicador;2;0,05;Conectores Brisamar;3;60;No
+P-219;P-219-C28;Zumbador;1;0,41;Motores Sotogrís;7;500;No
+P-219;P-219-C29;Etiqueta de características;1;0,05;Etiquetas Montelar;15;25;No
+P-219;P-219-C30;Caja de cartón;1;0,91;Etiquetas Montelar;15;0;No
+P-220;P-220-C01;Carcasa superior;1;2,36;Resortes Albariño;5;0;No
+P-220;P-220-C02;Carcasa inferior;1;2,39;Estampados Valdelagua;20;60;Sí
+P-220;P-220-C03;Tornillo M3 × 8;12;0,03;Inyección Costa Brava Sur;12;25;Sí
+P-220;P-220-C04;Tornillo M4 × 12;8;0,05;Plegados Río Tinto Viejo;25;150;No
+P-220;P-220-C05;Arandela dentada M4;8;0,02;Estampados Valdelagua;20;25;No
+P-220;P-220-C06;Muelle de retorno;2;0,35;Fundición Río Seco;60;150;No
+P-220;P-220-C07;Soporte de chapa plegada;2;1,74;Gomas Técnicas Arrabal;30;10;Sí
+P-220;P-220-C08;Eje de acero de 6 mm;1;1,07;Plásticos Noreste;12;25;No
+P-220;P-220-C09;Casquillo de bronce;2;0,71;Muelles Cantizal;7;25;No
+P-220;P-220-C10;Junta tórica;2;0,15;Gomas Técnicas Arrabal;30;0;No
+P-220;P-220-C11;Pie de goma;4;0,07;Tornillería Peñas Altas;5;0;Sí
+P-220;P-220-C12;Placa de control;1;3,1;Sondas Térmicas Retama;45;60;No
+P-220;P-220-C13;Microcontrolador de 8 bits;1;0,67;Motores Pequeños Duero Alto;5;1200;No
+P-220;P-220-C14;Regulador de 5 V;1;0,4;Sondas Térmicas Retama;45;60;No
+P-220;P-220-C15;Regulador de 12 V;1;0,45;Motores Sotogrís;7;60;No
+P-220;P-220-C16;Relé de 12 V;1;1,73;Pulsadores Trigal;5;60;Sí
+P-220;P-220-C17;Fusible térmico;1;1,17;Cableados Entrerríos;15;60;No
+P-220;P-220-C18;Varistor;1;0,26;Cableados Entrerríos;15;10;No
+P-220;P-220-C19;Condensador electrolítico;4;0,1;Sensores Altozano;45;10;No
+P-220;P-220-C20;Resistencia de 1 %;22;0,01;Componentes Levadía;25;0;No
+P-220;P-220-C21;Diodo rectificador;4;0,04;Semiconductores Faro Azul;60;0;No
+P-220;P-220-C22;Conector de cuatro vías;3;0,28;Transformadores Peñalara Baja;12;0;Sí
+P-220;P-220-C23;Cable de red con clavija;1;2,19;Semiconductores Faro Azul;60;60;No
+P-220;P-220-C24;Mazo de cables interno;1;1,65;Electrónica Tresmares;30;1200;No
+P-220;P-220-C25;Sensor de temperatura;2;0,96;Componentes Levadía;25;10;No
+P-220;P-220-C26;Pulsador;3;0,21;Transformadores Peñalara Baja;12;0;No
+P-220;P-220-C27;LED indicador;2;0,05;Cables Fontalba;5;10;Sí
+P-220;P-220-C28;Zumbador;1;0,44;Motores Sotogrís;7;25;No
+P-220;P-220-C29;Etiqueta de características;1;0,07;Embalajes Las Tres Cruces;25;150;No
+P-220;P-220-C30;Caja de cartón;1;0,89;Etiquetas Montelar;15;60;No
+P-221;P-221-C01;Carcasa superior;1;3,16;Fundición Río Seco;60;10;No
+P-221;P-221-C02;Carcasa inferior;1;3,03;Muelles Cantizal;7;10;No
+P-221;P-221-C03;Tornillo M3 × 8;12;0,05;Juntas y Retenes Olivar;20;500;No
+P-221;P-221-C04;Tornillo M4 × 12;8;0,07;Aceros Montequinto;45;10;No
+P-221;P-221-C05;Arandela dentada M4;8;0,03;Troqueles Sierra Parda;30;0;No
+P-221;P-221-C06;Muelle de retorno;2;0,45;Chapas del Guadalmedina;12;1200;No
+P-221;P-221-C07;Soporte de chapa plegada;2;2,51;Inyección Costa Brava Sur;12;0;No
+P-221;P-221-C08;Eje de acero de 6 mm;1;1,61;Tornillería Peñas Altas;5;0;No
+P-221;P-221-C09;Casquillo de bronce;2;1,15;Gomas Técnicas Arrabal;30;150;No
+P-221;P-221-C10;Junta tórica;2;0,16;Fundición Río Seco;60;1200;No
+P-221;P-221-C11;Pie de goma;4;0,11;Resortes Albariño;5;1200;No
+P-221;P-221-C12;Placa de control;1;5,05;Transformadores Peñalara Baja;12;60;No
+P-221;P-221-C13;Microcontrolador de 8 bits;1;0,73;Conectores Brisamar;3;0;No
+P-221;P-221-C14;Regulador de 5 V;1;0,61;Motores Sotogrís;7;10;No
+P-221;P-221-C15;Regulador de 12 V;1;0,59;Circuitos Valdemora;60;0;No
+P-221;P-221-C16;Relé de 12 V;1;2,59;Sensores Altozano;45;25;Sí
+P-221;P-221-C17;Fusible térmico;1;1,28;Semiconductores Faro Azul;60;150;No
+P-221;P-221-C18;Varistor;1;0,42;Transformadores Peñalara Baja;12;0;No
+P-221;P-221-C19;Condensador electrolítico;4;0,16;Sensores Altozano;45;60;No
+P-221;P-221-C20;Resistencia de 1 %;22;0,02;Conectores Brisamar;3;500;No
+P-221;P-221-C21;Diodo rectificador;4;0,08;Transformadores Peñalara Baja;12;150;No
+P-221;P-221-C22;Conector de cuatro vías;3;0,6;Sensores Altozano;45;25;No
+P-221;P-221-C23;Cable de red con clavija;1;3,42;Sondas Térmicas Retama;45;150;No
+P-221;P-221-C24;Mazo de cables interno;1;2,88;Sensores Altozano;45;1200;Sí
+P-221;P-221-C25;Sensor de temperatura;2;1,24;Cableados Entrerríos;15;0;No
+P-221;P-221-C26;Pulsador;3;0,39;Motores Pequeños Duero Alto;5;25;No
+P-221;P-221-C27;LED indicador;2;0,09;Placas Nordeste;20;0;Sí
+P-221;P-221-C28;Zumbador;1;0,59;Conectores Brisamar;3;60;No
+P-221;P-221-C29;Etiqueta de características;1;0,09;Cartonajes del Henar;30;1200;No
+P-221;P-221-C30;Caja de cartón;1;1,1;Etiquetas Montelar;15;25;Sí
+P-222;P-222-C01;Carcasa superior;1;2,9;Gomas Técnicas Arrabal;30;1200;Sí
+P-222;P-222-C02;Carcasa inferior;1;4,02;Inyección Costa Brava Sur;12;500;No
+P-222;P-222-C03;Tornillo M3 × 8;12;0,04;Plásticos Noreste;12;0;Sí
+P-222;P-222-C04;Tornillo M4 × 12;8;0,1;Mecanizados Albariza;12;150;No
+P-222;P-222-C05;Arandela dentada M4;8;0,03;Juntas y Retenes Olivar;20;0;No
+P-222;P-222-C06;Muelle de retorno;2;0,58;Fundición Río Seco;60;60;No
+P-222;P-222-C07;Soporte de chapa plegada;2;3,54;Aceros Montequinto;45;1200;Sí
+P-222;P-222-C08;Eje de acero de 6 mm;1;1,72;Muelles Cantizal;7;0;No
+P-222;P-222-C09;Casquillo de bronce;2;0,93;Fundición Río Seco;60;60;No
+P-222;P-222-C10;Junta tórica;2;0,18;Aceros Montequinto;45;500;No
+P-222;P-222-C11;Pie de goma;4;0,15;Gomas Técnicas Arrabal;30;500;No
+P-222;P-222-C12;Placa de control;1;6,04;Pulsadores Trigal;5;150;No
+P-222;P-222-C13;Microcontrolador de 8 bits;1;1,14;Motores Sotogrís;7;500;No
+P-222;P-222-C14;Regulador de 5 V;1;0,68;Relés y Mandos Orvalle;60;25;No
+P-222;P-222-C15;Regulador de 12 V;1;0,79;Semiconductores Faro Azul;60;1200;No
+P-222;P-222-C16;Relé de 12 V;1;2,8;Motores Pequeños Duero Alto;5;10;Sí
+P-222;P-222-C17;Fusible térmico;1;1,63;Placas Nordeste;20;60;No
+P-222;P-222-C18;Varistor;1;0,6;Transformadores Peñalara Baja;12;150;Sí
+P-222;P-222-C19;Condensador electrolítico;4;0,17;Cables Fontalba;5;60;No
+P-222;P-222-C20;Resistencia de 1 %;22;0,02;Transformadores Peñalara Baja;12;0;Sí
+P-222;P-222-C21;Diodo rectificador;4;0,08;Motores Pequeños Duero Alto;5;25;Sí
+P-222;P-222-C22;Conector de cuatro vías;3;0,65;Relés y Mandos Orvalle;60;500;No
+P-222;P-222-C23;Cable de red con clavija;1;5,51;Placas Nordeste;20;500;No
+P-222;P-222-C24;Mazo de cables interno;1;2,73;Relés y Mandos Orvalle;60;60;No
+P-222;P-222-C25;Sensor de temperatura;2;1,26;Conectores Brisamar;3;0;No
+P-222;P-222-C26;Pulsador;3;0,33;Sensores Altozano;45;25;No
+P-222;P-222-C27;LED indicador;2;0,1;Baterías Altamar;12;1200;No
+P-222;P-222-C28;Zumbador;1;0,61;Electrónica Tresmares;30;500;No
+P-222;P-222-C29;Etiqueta de características;1;0,13;Imprenta Técnica Alameda;60;0;No
+P-222;P-222-C30;Caja de cartón;1;1,44;Imprenta Técnica Alameda;60;0;No
+P-223;P-223-C01;Carcasa superior;1;6,63;Tornillería Peñas Altas;5;0;Sí
+P-223;P-223-C02;Carcasa inferior;1;7,01;Estampados Valdelagua;20;1200;No
+P-223;P-223-C03;Tornillo M3 × 8;12;0,08;Mecanizados Albariza;12;10;Sí
+P-223;P-223-C04;Tornillo M4 × 12;8;0,13;Plásticos Noreste;12;0;Sí
+P-223;P-223-C05;Arandela dentada M4;8;0,07;Resortes Albariño;5;25;No
+P-223;P-223-C06;Muelle de retorno;2;1,08;Gomas Técnicas Arrabal;30;60;No
+P-223;P-223-C07;Soporte de chapa plegada;2;6,73;Plegados Río Tinto Viejo;25;1200;Sí
+P-223;P-223-C08;Eje de acero de 6 mm;1;3,14;Fundición Río Seco;60;0;Sí
+P-223;P-223-C09;Casquillo de bronce;2;2,06;Plegados Río Tinto Viejo;25;150;No
+P-223;P-223-C10;Junta tórica;2;0,32;Aceros Montequinto;45;10;No
+P-223;P-223-C11;Pie de goma;4;0,24;Aceros Montequinto;45;500;No
+P-223;P-223-C12;Placa de control;1;15,27;Sondas Térmicas Retama;45;1200;No
+P-223;P-223-C13;Microcontrolador de 8 bits;1;2,18;Placas Nordeste;20;60;No
+P-223;P-223-C14;Regulador de 5 V;1;1,19;Cableados Entrerríos;15;10;No
+P-223;P-223-C15;Regulador de 12 V;1;1,31;Transformadores Peñalara Baja;12;60;No
+P-223;P-223-C16;Relé de 12 V;1;4,3;Componentes Levadía;25;0;Sí
+P-223;P-223-C17;Fusible térmico;1;2,41;Baterías Altamar;12;150;No
+P-223;P-223-C18;Varistor;1;0,87;Sondas Térmicas Retama;45;150;No
+P-223;P-223-C19;Condensador electrolítico;4;0,33;Pulsadores Trigal;5;25;No
+P-223;P-223-C20;Resistencia de 1 %;22;0,03;Motores Pequeños Duero Alto;5;10;No
+P-223;P-223-C21;Diodo rectificador;4;0,12;Transformadores Peñalara Baja;12;500;No
+P-223;P-223-C22;Conector de cuatro vías;3;1,27;Cableados Entrerríos;15;10;No
+P-223;P-223-C23;Cable de red con clavija;1;8,32;Baterías Altamar;12;1200;No
+P-223;P-223-C24;Mazo de cables interno;1;4,66;Baterías Altamar;12;25;Sí
+P-223;P-223-C25;Sensor de temperatura;2;2,83;Sondas Térmicas Retama;45;500;No
+P-223;P-223-C26;Pulsador;3;0,64;Transformadores Peñalara Baja;12;60;Sí
+P-223;P-223-C27;LED indicador;2;0,16;Circuitos Valdemora;60;0;No
+P-223;P-223-C28;Zumbador;1;1,27;Sensores Altozano;45;10;No
+P-223;P-223-C29;Etiqueta de características;1;0,2;Cartonajes del Henar;30;0;Sí
+P-223;P-223-C30;Caja de cartón;1;2,59;Cartonajes del Henar;30;1200;Sí
+P-224;P-224-C01;Carcasa superior;1;6,44;Gomas Técnicas Arrabal;30;150;No
+P-224;P-224-C02;Carcasa inferior;1;6,53;Plegados Río Tinto Viejo;25;1200;No
+P-224;P-224-C03;Tornillo M3 × 8;12;0,08;Tornillería Peñas Altas;5;0;Sí
+P-224;P-224-C04;Tornillo M4 × 12;8;0,11;Plásticos Noreste;12;500;No
+P-224;P-224-C05;Arandela dentada M4;8;0,07;Gomas Técnicas Arrabal;30;150;No
+P-224;P-224-C06;Muelle de retorno;2;1,12;Plegados Río Tinto Viejo;25;0;Sí
+P-224;P-224-C07;Soporte de chapa plegada;2;3,96;Mecanizados Albariza;12;25;Sí
+P-224;P-224-C08;Eje de acero de 6 mm;1;3,58;Inyección Costa Brava Sur;12;0;No
+P-224;P-224-C09;Casquillo de bronce;2;1,81;Troqueles Sierra Parda;30;0;No
+P-224;P-224-C10;Junta tórica;2;0,35;Juntas y Retenes Olivar;20;0;Sí
+P-224;P-224-C11;Pie de goma;4;0,21;Plásticos Noreste;12;500;Sí
+P-224;P-224-C12;Placa de control;1;10,21;Cables Fontalba;5;0;No
+P-224;P-224-C13;Microcontrolador de 8 bits;1;1,61;Sensores Altozano;45;25;No
+P-224;P-224-C14;Regulador de 5 V;1;1,32;Pulsadores Trigal;5;500;No
+P-224;P-224-C15;Regulador de 12 V;1;1,49;Transformadores Peñalara Baja;12;60;No
+P-224;P-224-C16;Relé de 12 V;1;3,91;Relés y Mandos Orvalle;60;0;No
+P-224;P-224-C17;Fusible térmico;1;1,96;Conectores Brisamar;3;0;No
+P-224;P-224-C18;Varistor;1;0,94;Baterías Altamar;12;500;No
+P-224;P-224-C19;Condensador electrolítico;4;0,35;Motores Sotogrís;7;0;No
+P-224;P-224-C20;Resistencia de 1 %;22;0,03;Pulsadores Trigal;5;150;Sí
+P-224;P-224-C21;Diodo rectificador;4;0,12;Sondas Térmicas Retama;45;0;No
+P-224;P-224-C22;Conector de cuatro vías;3;1,13;Baterías Altamar;12;150;No
+P-224;P-224-C23;Cable de red con clavija;1;7,84;Sondas Térmicas Retama;45;60;Sí
+P-224;P-224-C24;Mazo de cables interno;1;5,04;Sondas Térmicas Retama;45;60;No
+P-224;P-224-C25;Sensor de temperatura;2;1,82;Baterías Altamar;12;60;Sí
+P-224;P-224-C26;Pulsador;3;0,65;Sondas Térmicas Retama;45;60;No
+P-224;P-224-C27;LED indicador;2;0,14;Motores Pequeños Duero Alto;5;0;No
+P-224;P-224-C28;Zumbador;1;0,9;Pulsadores Trigal;5;0;No
+P-224;P-224-C29;Etiqueta de características;1;0,13;Embalajes Las Tres Cruces;25;60;No
+P-224;P-224-C30;Caja de cartón;1;1,71;Etiquetas Montelar;15;500;Sí
+P-225;P-225-C01;Carcasa superior;1;5,22;Plásticos Noreste;12;10;Sí
+P-225;P-225-C02;Carcasa inferior;1;6,19;Tornillería Peñas Altas;5;1200;No
+P-225;P-225-C03;Tornillo M3 × 8;12;0,08;Mecanizados Albariza;12;10;No
+P-225;P-225-C04;Tornillo M4 × 12;8;0,1;Muelles Cantizal;7;60;Sí
+P-225;P-225-C05;Arandela dentada M4;8;0,05;Mecanizados Albariza;12;0;Sí
+P-225;P-225-C06;Muelle de retorno;2;0,83;Inyección Costa Brava Sur;12;60;Sí
+P-225;P-225-C07;Soporte de chapa plegada;2;4,12;Tornillería Peñas Altas;5;1200;No
+P-225;P-225-C08;Eje de acero de 6 mm;1;2,49;Inyección Costa Brava Sur;12;10;Sí
+P-225;P-225-C09;Casquillo de bronce;2;1,32;Aceros Montequinto;45;500;No
+P-225;P-225-C10;Junta tórica;2;0,27;Fundición Río Seco;60;1200;No
+P-225;P-225-C11;Pie de goma;4;0,14;Resortes Albariño;5;25;No
+P-225;P-225-C12;Placa de control;1;9,92;Transformadores Peñalara Baja;12;0;No
+P-225;P-225-C13;Microcontrolador de 8 bits;1;1,32;Baterías Altamar;12;0;No
+P-225;P-225-C14;Regulador de 5 V;1;0,68;Conectores Brisamar;3;0;No
+P-225;P-225-C15;Regulador de 12 V;1;0,81;Componentes Levadía;25;60;No
+P-225;P-225-C16;Relé de 12 V;1;2,6;Semiconductores Faro Azul;60;1200;No
+P-225;P-225-C17;Fusible térmico;1;1,83;Pulsadores Trigal;5;500;No
+P-225;P-225-C18;Varistor;1;0,51;Conectores Brisamar;3;60;No
+P-225;P-225-C19;Condensador electrolítico;4;0,21;Sondas Térmicas Retama;45;25;No
+P-225;P-225-C20;Resistencia de 1 %;22;0,02;Motores Sotogrís;7;1200;No
+P-225;P-225-C21;Diodo rectificador;4;0,08;Transformadores Peñalara Baja;12;1200;No
+P-225;P-225-C22;Conector de cuatro vías;3;0,83;Relés y Mandos Orvalle;60;0;No
+P-225;P-225-C23;Cable de red con clavija;1;4,13;Circuitos Valdemora;60;25;No
+P-225;P-225-C24;Mazo de cables interno;1;3,38;Sondas Térmicas Retama;45;0;Sí
+P-225;P-225-C25;Sensor de temperatura;2;1,7;Relés y Mandos Orvalle;60;1200;No
+P-225;P-225-C26;Pulsador;3;0,49;Pulsadores Trigal;5;0;Sí
+P-225;P-225-C27;LED indicador;2;0,13;Cables Fontalba;5;500;No
+P-225;P-225-C28;Zumbador;1;0,95;Motores Sotogrís;7;0;No
+P-225;P-225-C29;Etiqueta de características;1;0,15;Imprenta Técnica Alameda;60;0;No
+P-225;P-225-C30;Caja de cartón;1;1,65;Etiquetas Montelar;15;0;No
+P-226;P-226-C01;Carcasa superior;1;8,64;Gomas Técnicas Arrabal;30;10;No
+P-226;P-226-C02;Carcasa inferior;1;7,87;Chapas del Guadalmedina;12;10;No
+P-226;P-226-C03;Tornillo M3 × 8;12;0,11;Fundición Río Seco;60;1200;No
+P-226;P-226-C04;Tornillo M4 × 12;8;0,14;Troqueles Sierra Parda;30;0;No
+P-226;P-226-C05;Arandela dentada M4;8;0,08;Fundición Río Seco;60;0;No
+P-226;P-226-C06;Muelle de retorno;2;1,29;Gomas Técnicas Arrabal;30;0;Sí
+P-226;P-226-C07;Soporte de chapa plegada;2;5,45;Juntas y Retenes Olivar;20;0;No
+P-226;P-226-C08;Eje de acero de 6 mm;1;2,99;Juntas y Retenes Olivar;20;10;Sí
+P-226;P-226-C09;Casquillo de bronce;2;1,89;Chapas del Guadalmedina;12;150;Sí
+P-226;P-226-C10;Junta tórica;2;0,49;Fundición Río Seco;60;25;Sí
+P-226;P-226-C11;Pie de goma;4;0,32;Resortes Albariño;5;60;No
+P-226;P-226-C12;Placa de control;1;16,37;Semiconductores Faro Azul;60;1200;No
+P-226;P-226-C13;Microcontrolador de 8 bits;1;1,72;Baterías Altamar;12;25;No
+P-226;P-226-C14;Regulador de 5 V;1;1,54;Componentes Levadía;25;60;Sí
+P-226;P-226-C15;Regulador de 12 V;1;1,61;Relés y Mandos Orvalle;60;60;Sí
+P-226;P-226-C16;Relé de 12 V;1;3,94;Circuitos Valdemora;60;0;Sí
+P-226;P-226-C17;Fusible térmico;1;3,48;Conectores Brisamar;3;60;No
+P-226;P-226-C18;Varistor;1;1,06;Pulsadores Trigal;5;0;No
+P-226;P-226-C19;Condensador electrolítico;4;0,36;Sondas Térmicas Retama;45;0;No
+P-226;P-226-C20;Resistencia de 1 %;22;0,04;Relés y Mandos Orvalle;60;0;No
+P-226;P-226-C21;Diodo rectificador;4;0,11;Electrónica Tresmares;30;0;No
+P-226;P-226-C22;Conector de cuatro vías;3;1,08;Conectores Brisamar;3;0;No
+P-226;P-226-C23;Cable de red con clavija;1;7,13;Electrónica Tresmares;30;10;Sí
+P-226;P-226-C24;Mazo de cables interno;1;5,34;Circuitos Valdemora;60;10;Sí
+P-226;P-226-C25;Sensor de temperatura;2;3,12;Sondas Térmicas Retama;45;150;No
+P-226;P-226-C26;Pulsador;3;0,74;Sensores Altozano;45;0;No
+P-226;P-226-C27;LED indicador;2;0,21;Motores Pequeños Duero Alto;5;1200;Sí
+P-226;P-226-C28;Zumbador;1;1,39;Placas Nordeste;20;1200;No
+P-226;P-226-C29;Etiqueta de características;1;0,23;Embalajes Las Tres Cruces;25;0;Sí
+P-226;P-226-C30;Caja de cartón;1;2,24;Embalajes Las Tres Cruces;25;0;No
+P-227;P-227-C01;Carcasa superior;1;2,25;Gomas Técnicas Arrabal;30;25;No
+P-227;P-227-C02;Carcasa inferior;1;3,88;Troqueles Sierra Parda;30;10;Sí
+P-227;P-227-C03;Tornillo M3 × 8;12;0,05;Muelles Cantizal;7;150;No
+P-227;P-227-C04;Tornillo M4 × 12;8;0,06;Inyección Costa Brava Sur;12;60;No
+P-227;P-227-C05;Arandela dentada M4;8;0,03;Muelles Cantizal;7;25;No
+P-227;P-227-C06;Muelle de retorno;2;0,55;Estampados Valdelagua;20;0;No
+P-227;P-227-C07;Soporte de chapa plegada;2;2,98;Aceros Montequinto;45;0;No
+P-227;P-227-C08;Eje de acero de 6 mm;1;1,4;Gomas Técnicas Arrabal;30;0;No
+P-227;P-227-C09;Casquillo de bronce;2;0,98;Chapas del Guadalmedina;12;25;No
+P-227;P-227-C10;Junta tórica;2;0,19;Estampados Valdelagua;20;1200;No
+P-227;P-227-C11;Pie de goma;4;0,11;Resortes Albariño;5;10;No
+P-227;P-227-C12;Placa de control;1;5,89;Componentes Levadía;25;1200;No
+P-227;P-227-C13;Microcontrolador de 8 bits;1;1;Transformadores Peñalara Baja;12;60;No
+P-227;P-227-C14;Regulador de 5 V;1;0,62;Motores Sotogrís;7;0;No
+P-227;P-227-C15;Regulador de 12 V;1;0,67;Placas Nordeste;20;1200;Sí
+P-227;P-227-C16;Relé de 12 V;1;2,07;Circuitos Valdemora;60;60;Sí
+P-227;P-227-C17;Fusible térmico;1;1;Baterías Altamar;12;25;No
+P-227;P-227-C18;Varistor;1;0,3;Componentes Levadía;25;0;Sí
+P-227;P-227-C19;Condensador electrolítico;4;0,13;Sensores Altozano;45;0;Sí
+P-227;P-227-C20;Resistencia de 1 %;22;0,01;Sondas Térmicas Retama;45;0;Sí
+P-227;P-227-C21;Diodo rectificador;4;0,07;Pulsadores Trigal;5;25;No
+P-227;P-227-C22;Conector de cuatro vías;3;0,33;Pulsadores Trigal;5;1200;No
+P-227;P-227-C23;Cable de red con clavija;1;2,83;Pulsadores Trigal;5;1200;No
+P-227;P-227-C24;Mazo de cables interno;1;2,91;Circuitos Valdemora;60;0;Sí
+P-227;P-227-C25;Sensor de temperatura;2;0,99;Sondas Térmicas Retama;45;0;No
+P-227;P-227-C26;Pulsador;3;0,23;Placas Nordeste;20;25;No
+P-227;P-227-C27;LED indicador;2;0,08;Cableados Entrerríos;15;60;No
+P-227;P-227-C28;Zumbador;1;0,44;Cableados Entrerríos;15;150;No
+P-227;P-227-C29;Etiqueta de características;1;0,08;Imprenta Técnica Alameda;60;60;No
+P-227;P-227-C30;Caja de cartón;1;0,82;Etiquetas Montelar;15;60;No
+P-228;P-228-C01;Carcasa superior;1;1,57;Aceros Montequinto;45;0;No
+P-228;P-228-C02;Carcasa inferior;1;1,56;Estampados Valdelagua;20;10;Sí
+P-228;P-228-C03;Tornillo M3 × 8;12;0,02;Inyección Costa Brava Sur;12;0;No
+P-228;P-228-C04;Tornillo M4 × 12;8;0,02;Resortes Albariño;5;1200;No
+P-228;P-228-C05;Arandela dentada M4;8;0,02;Resortes Albariño;5;0;No
+P-228;P-228-C06;Muelle de retorno;2;0,17;Estampados Valdelagua;20;500;Sí
+P-228;P-228-C07;Soporte de chapa plegada;2;0,97;Plegados Río Tinto Viejo;25;0;No
+P-228;P-228-C08;Eje de acero de 6 mm;1;0,55;Plásticos Noreste;12;0;No
+P-228;P-228-C09;Casquillo de bronce;2;0,31;Tornillería Peñas Altas;5;10;No
+P-228;P-228-C10;Junta tórica;2;0,07;Muelles Cantizal;7;0;No
+P-228;P-228-C11;Pie de goma;4;0,05;Mecanizados Albariza;12;500;Sí
+P-228;P-228-C12;Placa de control;1;2,46;Cables Fontalba;5;150;No
+P-228;P-228-C13;Microcontrolador de 8 bits;1;0,41;Motores Sotogrís;7;150;No
+P-228;P-228-C14;Regulador de 5 V;1;0,21;Componentes Levadía;25;60;Sí
+P-228;P-228-C15;Regulador de 12 V;1;0,27;Relés y Mandos Orvalle;60;500;No
+P-228;P-228-C16;Relé de 12 V;1;0,65;Semiconductores Faro Azul;60;1200;No
+P-228;P-228-C17;Fusible térmico;1;0,67;Motores Pequeños Duero Alto;5;0;Sí
+P-228;P-228-C18;Varistor;1;0,14;Electrónica Tresmares;30;60;No
+P-228;P-228-C19;Condensador electrolítico;4;0,08;Transformadores Peñalara Baja;12;1200;No
+P-228;P-228-C20;Resistencia de 1 %;22;0,01;Relés y Mandos Orvalle;60;150;Sí
+P-228;P-228-C21;Diodo rectificador;4;0,03;Componentes Levadía;25;10;No
+P-228;P-228-C22;Conector de cuatro vías;3;0,18;Componentes Levadía;25;10;No
+P-228;P-228-C23;Cable de red con clavija;1;1,85;Electrónica Tresmares;30;25;No
+P-228;P-228-C24;Mazo de cables interno;1;1,35;Motores Pequeños Duero Alto;5;10;No
+P-228;P-228-C25;Sensor de temperatura;2;0,45;Transformadores Peñalara Baja;12;150;No
+P-228;P-228-C26;Pulsador;3;0,15;Circuitos Valdemora;60;10;No
+P-228;P-228-C27;LED indicador;2;0,03;Conectores Brisamar;3;0;No
+P-228;P-228-C28;Zumbador;1;0,2;Cables Fontalba;5;0;No
+P-228;P-228-C29;Etiqueta de características;1;0,04;Embalajes Las Tres Cruces;25;500;No
+P-228;P-228-C30;Caja de cartón;1;0,43;Embalajes Las Tres Cruces;25;1200;No
+P-229;P-229-C01;Carcasa superior;1;5,24;Gomas Técnicas Arrabal;30;500;Sí
+P-229;P-229-C02;Carcasa inferior;1;5,51;Resortes Albariño;5;500;No
+P-229;P-229-C03;Tornillo M3 × 8;12;0,07;Troqueles Sierra Parda;30;150;No
+P-229;P-229-C04;Tornillo M4 × 12;8;0,13;Plásticos Noreste;12;500;No
+P-229;P-229-C05;Arandela dentada M4;8;0,03;Tornillería Peñas Altas;5;0;No
+P-229;P-229-C06;Muelle de retorno;2;0,84;Gomas Técnicas Arrabal;30;10;No
+P-229;P-229-C07;Soporte de chapa plegada;2;3,65;Troqueles Sierra Parda;30;25;No
+P-229;P-229-C08;Eje de acero de 6 mm;1;2,47;Aceros Montequinto;45;10;Sí
+P-229;P-229-C09;Casquillo de bronce;2;1,45;Plegados Río Tinto Viejo;25;10;No
+P-229;P-229-C10;Junta tórica;2;0,22;Inyección Costa Brava Sur;12;0;No
+P-229;P-229-C11;Pie de goma;4;0,19;Gomas Técnicas Arrabal;30;0;No
+P-229;P-229-C12;Placa de control;1;8,25;Sensores Altozano;45;0;No
+P-229;P-229-C13;Microcontrolador de 8 bits;1;1,53;Motores Sotogrís;7;150;No
+P-229;P-229-C14;Regulador de 5 V;1;1,03;Circuitos Valdemora;60;25;Sí
+P-229;P-229-C15;Regulador de 12 V;1;1,1;Motores Sotogrís;7;0;No
+P-229;P-229-C16;Relé de 12 V;1;2,27;Conectores Brisamar;3;25;No
+P-229;P-229-C17;Fusible térmico;1;1,58;Componentes Levadía;25;0;No
+P-229;P-229-C18;Varistor;1;0,45;Pulsadores Trigal;5;0;No
+P-229;P-229-C19;Condensador electrolítico;4;0,25;Placas Nordeste;20;150;No
+P-229;P-229-C20;Resistencia de 1 %;22;0,02;Cables Fontalba;5;60;Sí
+P-229;P-229-C21;Diodo rectificador;4;0,09;Baterías Altamar;12;0;No
+P-229;P-229-C22;Conector de cuatro vías;3;0,58;Relés y Mandos Orvalle;60;1200;Sí
+P-229;P-229-C23;Cable de red con clavija;1;4,98;Motores Sotogrís;7;10;No
+P-229;P-229-C24;Mazo de cables interno;1;3,15;Pulsadores Trigal;5;0;No
+P-229;P-229-C25;Sensor de temperatura;2;1,72;Circuitos Valdemora;60;25;Sí
+P-229;P-229-C26;Pulsador;3;0,4;Electrónica Tresmares;30;0;Sí
+P-229;P-229-C27;LED indicador;2;0,12;Cables Fontalba;5;500;Sí
+P-229;P-229-C28;Zumbador;1;0,77;Conectores Brisamar;3;150;Sí
+P-229;P-229-C29;Etiqueta de características;1;0,13;Embalajes Las Tres Cruces;25;25;Sí
+P-229;P-229-C30;Caja de cartón;1;1,15;Embalajes Las Tres Cruces;25;60;Sí
+P-230;P-230-C01;Carcasa superior;1;1,06;Plegados Río Tinto Viejo;25;500;Sí
+P-230;P-230-C02;Carcasa inferior;1;1,26;Plásticos Noreste;12;500;No
+P-230;P-230-C03;Tornillo M3 × 8;12;0,02;Muelles Cantizal;7;1200;Sí
+P-230;P-230-C04;Tornillo M4 × 12;8;0,03;Tornillería Peñas Altas;5;150;Sí
+P-230;P-230-C05;Arandela dentada M4;8;0,01;Resortes Albariño;5;0;Sí
+P-230;P-230-C06;Muelle de retorno;2;0,17;Estampados Valdelagua;20;60;No
+P-230;P-230-C07;Soporte de chapa plegada;2;0,7;Juntas y Retenes Olivar;20;1200;No
+P-230;P-230-C08;Eje de acero de 6 mm;1;0,5;Inyección Costa Brava Sur;12;500;Sí
+P-230;P-230-C09;Casquillo de bronce;2;0,22;Juntas y Retenes Olivar;20;0;No
+P-230;P-230-C10;Junta tórica;2;0,07;Juntas y Retenes Olivar;20;1200;No
+P-230;P-230-C11;Pie de goma;4;0,04;Inyección Costa Brava Sur;12;0;No
+P-230;P-230-C12;Placa de control;1;1,84;Sensores Altozano;45;0;No
+P-230;P-230-C13;Microcontrolador de 8 bits;1;0,24;Cableados Entrerríos;15;500;No
+P-230;P-230-C14;Regulador de 5 V;1;0,2;Sondas Térmicas Retama;45;0;No
+P-230;P-230-C15;Regulador de 12 V;1;0,27;Electrónica Tresmares;30;0;No
+P-230;P-230-C16;Relé de 12 V;1;0,74;Cableados Entrerríos;15;0;No
+P-230;P-230-C17;Fusible térmico;1;0,4;Conectores Brisamar;3;1200;No
+P-230;P-230-C18;Varistor;1;0,14;Cableados Entrerríos;15;500;No
+P-230;P-230-C19;Condensador electrolítico;4;0,05;Sondas Térmicas Retama;45;10;No
+P-230;P-230-C20;Resistencia de 1 %;22;0,01;Cableados Entrerríos;15;0;No
+P-230;P-230-C21;Diodo rectificador;4;0,02;Motores Pequeños Duero Alto;5;500;No
+P-230;P-230-C22;Conector de cuatro vías;3;0,14;Motores Sotogrís;7;25;No
+P-230;P-230-C23;Cable de red con clavija;1;1,18;Conectores Brisamar;3;150;No
+P-230;P-230-C24;Mazo de cables interno;1;0,71;Placas Nordeste;20;1200;No
+P-230;P-230-C25;Sensor de temperatura;2;0,44;Relés y Mandos Orvalle;60;0;No
+P-230;P-230-C26;Pulsador;3;0,12;Relés y Mandos Orvalle;60;0;No
+P-230;P-230-C27;LED indicador;2;0,03;Pulsadores Trigal;5;0;Sí
+P-230;P-230-C28;Zumbador;1;0,21;Cables Fontalba;5;500;No
+P-230;P-230-C29;Etiqueta de características;1;0,04;Imprenta Técnica Alameda;60;150;Sí
+P-230;P-230-C30;Caja de cartón;1;0,32;Imprenta Técnica Alameda;60;1200;Sí
+P-231;P-231-C01;Carcasa superior;1;1,21;Gomas Técnicas Arrabal;30;0;No
+P-231;P-231-C02;Carcasa inferior;1;1,72;Resortes Albariño;5;1200;No
+P-231;P-231-C03;Tornillo M3 × 8;12;0,02;Troqueles Sierra Parda;30;0;No
+P-231;P-231-C04;Tornillo M4 × 12;8;0,03;Troqueles Sierra Parda;30;500;No
+P-231;P-231-C05;Arandela dentada M4;8;0,01;Troqueles Sierra Parda;30;25;No
+P-231;P-231-C06;Muelle de retorno;2;0,29;Muelles Cantizal;7;0;No
+P-231;P-231-C07;Soporte de chapa plegada;2;1,68;Inyección Costa Brava Sur;12;10;Sí
+P-231;P-231-C08;Eje de acero de 6 mm;1;1,03;Chapas del Guadalmedina;12;500;No
+P-231;P-231-C09;Casquillo de bronce;2;0,5;Mecanizados Albariza;12;0;Sí
+P-231;P-231-C10;Junta tórica;2;0,11;Fundición Río Seco;60;500;No
+P-231;P-231-C11;Pie de goma;4;0,06;Juntas y Retenes Olivar;20;10;No
+P-231;P-231-C12;Placa de control;1;2,87;Conectores Brisamar;3;25;Sí
+P-231;P-231-C13;Microcontrolador de 8 bits;1;0,36;Placas Nordeste;20;500;No
+P-231;P-231-C14;Regulador de 5 V;1;0,28;Electrónica Tresmares;30;60;No
+P-231;P-231-C15;Regulador de 12 V;1;0,35;Motores Sotogrís;7;0;No
+P-231;P-231-C16;Relé de 12 V;1;1,23;Transformadores Peñalara Baja;12;500;No
+P-231;P-231-C17;Fusible térmico;1;0,66;Componentes Levadía;25;500;No
+P-231;P-231-C18;Varistor;1;0,25;Conectores Brisamar;3;1200;No
+P-231;P-231-C19;Condensador electrolítico;4;0,08;Cables Fontalba;5;10;Sí
+P-231;P-231-C20;Resistencia de 1 %;22;0,01;Componentes Levadía;25;60;Sí
+P-231;P-231-C21;Diodo rectificador;4;0,04;Conectores Brisamar;3;500;No
+P-231;P-231-C22;Conector de cuatro vías;3;0,2;Cableados Entrerríos;15;0;No
+P-231;P-231-C23;Cable de red con clavija;1;1,77;Transformadores Peñalara Baja;12;500;No
+P-231;P-231-C24;Mazo de cables interno;1;1,14;Componentes Levadía;25;0;No
+P-231;P-231-C25;Sensor de temperatura;2;0,62;Sensores Altozano;45;0;No
+P-231;P-231-C26;Pulsador;3;0,19;Sensores Altozano;45;10;Sí
+P-231;P-231-C27;LED indicador;2;0,04;Pulsadores Trigal;5;60;Sí
+P-231;P-231-C28;Zumbador;1;0,25;Relés y Mandos Orvalle;60;1200;Sí
+P-231;P-231-C29;Etiqueta de características;1;0,05;Cartonajes del Henar;30;0;No
+P-231;P-231-C30;Caja de cartón;1;0,51;Etiquetas Montelar;15;500;No
+P-232;P-232-C01;Carcasa superior;1;4,16;Troqueles Sierra Parda;30;0;No
+P-232;P-232-C02;Carcasa inferior;1;3,29;Muelles Cantizal;7;1200;No
+P-232;P-232-C03;Tornillo M3 × 8;12;0,05;Estampados Valdelagua;20;0;No
+P-232;P-232-C04;Tornillo M4 × 12;8;0,07;Troqueles Sierra Parda;30;1200;No
+P-232;P-232-C05;Arandela dentada M4;8;0,03;Gomas Técnicas Arrabal;30;150;Sí
+P-232;P-232-C06;Muelle de retorno;2;0,69;Juntas y Retenes Olivar;20;1200;No
+P-232;P-232-C07;Soporte de chapa plegada;2;2,79;Chapas del Guadalmedina;12;500;Sí
+P-232;P-232-C08;Eje de acero de 6 mm;1;1,62;Mecanizados Albariza;12;25;No
+P-232;P-232-C09;Casquillo de bronce;2;1,14;Plegados Río Tinto Viejo;25;10;No
+P-232;P-232-C10;Junta tórica;2;0,22;Gomas Técnicas Arrabal;30;0;No
+P-232;P-232-C11;Pie de goma;4;0,14;Plásticos Noreste;12;60;Sí
+P-232;P-232-C12;Placa de control;1;6,01;Semiconductores Faro Azul;60;0;No
+P-232;P-232-C13;Microcontrolador de 8 bits;1;0,91;Circuitos Valdemora;60;10;Sí
+P-232;P-232-C14;Regulador de 5 V;1;0,58;Circuitos Valdemora;60;0;Sí
+P-232;P-232-C15;Regulador de 12 V;1;0,8;Pulsadores Trigal;5;0;Sí
+P-232;P-232-C16;Relé de 12 V;1;2,87;Conectores Brisamar;3;25;No
+P-232;P-232-C17;Fusible térmico;1;1,79;Electrónica Tresmares;30;0;No
+P-232;P-232-C18;Varistor;1;0,41;Transformadores Peñalara Baja;12;1200;Sí
+P-232;P-232-C19;Condensador electrolítico;4;0,19;Sensores Altozano;45;0;Sí
+P-232;P-232-C20;Resistencia de 1 %;22;0,02;Motores Pequeños Duero Alto;5;60;Sí
+P-232;P-232-C21;Diodo rectificador;4;0,08;Relés y Mandos Orvalle;60;1200;No
+P-232;P-232-C22;Conector de cuatro vías;3;0,58;Relés y Mandos Orvalle;60;0;No
+P-232;P-232-C23;Cable de red con clavija;1;3,88;Conectores Brisamar;3;60;No
+P-232;P-232-C24;Mazo de cables interno;1;2,86;Placas Nordeste;20;60;Sí
+P-232;P-232-C25;Sensor de temperatura;2;1,74;Motores Sotogrís;7;150;Sí
+P-232;P-232-C26;Pulsador;3;0,44;Cableados Entrerríos;15;0;No
+P-232;P-232-C27;LED indicador;2;0,1;Relés y Mandos Orvalle;60;10;No
+P-232;P-232-C28;Zumbador;1;0,69;Baterías Altamar;12;500;Sí
+P-232;P-232-C29;Etiqueta de características;1;0,08;Embalajes Las Tres Cruces;25;150;Sí
+P-232;P-232-C30;Caja de cartón;1;1,6;Cartonajes del Henar;30;150;No
+P-233;P-233-C01;Carcasa superior;1;1,22;Estampados Valdelagua;20;60;No
+P-233;P-233-C02;Carcasa inferior;1;1,35;Muelles Cantizal;7;25;Sí
+P-233;P-233-C03;Tornillo M3 × 8;12;0,01;Fundición Río Seco;60;500;No
+P-233;P-233-C04;Tornillo M4 × 12;8;0,03;Muelles Cantizal;7;0;No
+P-233;P-233-C05;Arandela dentada M4;8;0,01;Aceros Montequinto;45;150;No
+P-233;P-233-C06;Muelle de retorno;2;0,24;Chapas del Guadalmedina;12;0;Sí
+P-233;P-233-C07;Soporte de chapa plegada;2;0,9;Plásticos Noreste;12;0;Sí
+P-233;P-233-C08;Eje de acero de 6 mm;1;0,54;Inyección Costa Brava Sur;12;150;No
+P-233;P-233-C09;Casquillo de bronce;2;0,38;Plásticos Noreste;12;0;No
+P-233;P-233-C10;Junta tórica;2;0,07;Fundición Río Seco;60;1200;Sí
+P-233;P-233-C11;Pie de goma;4;0,04;Resortes Albariño;5;1200;No
+P-233;P-233-C12;Placa de control;1;2,06;Circuitos Valdemora;60;1200;No
+P-233;P-233-C13;Microcontrolador de 8 bits;1;0,35;Relés y Mandos Orvalle;60;0;No
+P-233;P-233-C14;Regulador de 5 V;1;0,2;Baterías Altamar;12;0;No
+P-233;P-233-C15;Regulador de 12 V;1;0,29;Transformadores Peñalara Baja;12;10;No
+P-233;P-233-C16;Relé de 12 V;1;0,58;Cableados Entrerríos;15;150;Sí
+P-233;P-233-C17;Fusible térmico;1;0,41;Motores Pequeños Duero Alto;5;10;No
+P-233;P-233-C18;Varistor;1;0,17;Relés y Mandos Orvalle;60;1200;No
+P-233;P-233-C19;Condensador electrolítico;4;0,07;Cableados Entrerríos;15;0;No
+P-233;P-233-C20;Resistencia de 1 %;22;0,01;Electrónica Tresmares;30;25;No
+P-233;P-233-C21;Diodo rectificador;4;0,03;Placas Nordeste;20;500;Sí
+P-233;P-233-C22;Conector de cuatro vías;3;0,21;Cables Fontalba;5;60;Sí
+P-233;P-233-C23;Cable de red con clavija;1;1,7;Semiconductores Faro Azul;60;0;Sí
+P-233;P-233-C24;Mazo de cables interno;1;0,9;Baterías Altamar;12;25;No
+P-233;P-233-C25;Sensor de temperatura;2;0,37;Conectores Brisamar;3;0;Sí
+P-233;P-233-C26;Pulsador;3;0,12;Placas Nordeste;20;0;No
+P-233;P-233-C27;LED indicador;2;0,04;Sondas Térmicas Retama;45;1200;Sí
+P-233;P-233-C28;Zumbador;1;0,23;Semiconductores Faro Azul;60;1200;No
+P-233;P-233-C29;Etiqueta de características;1;0,03;Etiquetas Montelar;15;0;Sí
+P-233;P-233-C30;Caja de cartón;1;0,35;Embalajes Las Tres Cruces;25;25;No
+P-234;P-234-C01;Carcasa superior;1;2,86;Plásticos Noreste;12;150;Sí
+P-234;P-234-C02;Carcasa inferior;1;2,52;Aceros Montequinto;45;25;No
+P-234;P-234-C03;Tornillo M3 × 8;12;0,04;Resortes Albariño;5;60;Sí
+P-234;P-234-C04;Tornillo M4 × 12;8;0,06;Plegados Río Tinto Viejo;25;150;Sí
+P-234;P-234-C05;Arandela dentada M4;8;0,02;Inyección Costa Brava Sur;12;10;No
+P-234;P-234-C06;Muelle de retorno;2;0,44;Aceros Montequinto;45;60;No
+P-234;P-234-C07;Soporte de chapa plegada;2;2,99;Aceros Montequinto;45;60;No
+P-234;P-234-C08;Eje de acero de 6 mm;1;1,62;Chapas del Guadalmedina;12;1200;Sí
+P-234;P-234-C09;Casquillo de bronce;2;0,92;Chapas del Guadalmedina;12;0;No
+P-234;P-234-C10;Junta tórica;2;0,15;Inyección Costa Brava Sur;12;0;Sí
+P-234;P-234-C11;Pie de goma;4;0,12;Mecanizados Albariza;12;500;Sí
+P-234;P-234-C12;Placa de control;1;4,36;Relés y Mandos Orvalle;60;0;No
+P-234;P-234-C13;Microcontrolador de 8 bits;1;0,69;Componentes Levadía;25;0;No
+P-234;P-234-C14;Regulador de 5 V;1;0,64;Pulsadores Trigal;5;60;No
+P-234;P-234-C15;Regulador de 12 V;1;0,68;Circuitos Valdemora;60;60;No
+P-234;P-234-C16;Relé de 12 V;1;1,99;Placas Nordeste;20;0;No
+P-234;P-234-C17;Fusible térmico;1;1,31;Placas Nordeste;20;60;No
+P-234;P-234-C18;Varistor;1;0,31;Sondas Térmicas Retama;45;1200;No
+P-234;P-234-C19;Condensador electrolítico;4;0,15;Componentes Levadía;25;25;No
+P-234;P-234-C20;Resistencia de 1 %;22;0,02;Relés y Mandos Orvalle;60;60;Sí
+P-234;P-234-C21;Diodo rectificador;4;0,04;Sondas Térmicas Retama;45;10;No
+P-234;P-234-C22;Conector de cuatro vías;3;0,39;Componentes Levadía;25;0;No
+P-234;P-234-C23;Cable de red con clavija;1;3,01;Motores Pequeños Duero Alto;5;150;No
+P-234;P-234-C24;Mazo de cables interno;1;3,09;Conectores Brisamar;3;0;No
+P-234;P-234-C25;Sensor de temperatura;2;1,39;Sondas Térmicas Retama;45;0;No
+P-234;P-234-C26;Pulsador;3;0,27;Transformadores Peñalara Baja;12;60;No
+P-234;P-234-C27;LED indicador;2;0,06;Sensores Altozano;45;0;Sí
+P-234;P-234-C28;Zumbador;1;0,53;Cableados Entrerríos;15;150;No
+P-234;P-234-C29;Etiqueta de características;1;0,09;Embalajes Las Tres Cruces;25;500;No
+P-234;P-234-C30;Caja de cartón;1;1;Embalajes Las Tres Cruces;25;1200;Sí
+P-235;P-235-C01;Carcasa superior;1;1,82;Inyección Costa Brava Sur;12;1200;No
+P-235;P-235-C02;Carcasa inferior;1;1,85;Muelles Cantizal;7;60;Sí
+P-235;P-235-C03;Tornillo M3 × 8;12;0,02;Resortes Albariño;5;0;No
+P-235;P-235-C04;Tornillo M4 × 12;8;0,05;Estampados Valdelagua;20;0;No
+P-235;P-235-C05;Arandela dentada M4;8;0,01;Mecanizados Albariza;12;500;No
+P-235;P-235-C06;Muelle de retorno;2;0,26;Fundición Río Seco;60;10;No
+P-235;P-235-C07;Soporte de chapa plegada;2;1,56;Fundición Río Seco;60;500;No
+P-235;P-235-C08;Eje de acero de 6 mm;1;0,94;Aceros Montequinto;45;150;No
+P-235;P-235-C09;Casquillo de bronce;2;0,5;Plásticos Noreste;12;0;No
+P-235;P-235-C10;Junta tórica;2;0,08;Plegados Río Tinto Viejo;25;1200;No
+P-235;P-235-C11;Pie de goma;4;0,07;Plegados Río Tinto Viejo;25;0;No
+P-235;P-235-C12;Placa de control;1;3,15;Semiconductores Faro Azul;60;60;Sí
+P-235;P-235-C13;Microcontrolador de 8 bits;1;0,59;Componentes Levadía;25;60;Sí
+P-235;P-235-C14;Regulador de 5 V;1;0,3;Motores Sotogrís;7;0;No
+P-235;P-235-C15;Regulador de 12 V;1;0,45;Semiconductores Faro Azul;60;1200;No
+P-235;P-235-C16;Relé de 12 V;1;1,19;Transformadores Peñalara Baja;12;1200;Sí
+P-235;P-235-C17;Fusible térmico;1;0,86;Relés y Mandos Orvalle;60;0;No
+P-235;P-235-C18;Varistor;1;0,26;Circuitos Valdemora;60;60;No
+P-235;P-235-C19;Condensador electrolítico;4;0,09;Pulsadores Trigal;5;500;No
+P-235;P-235-C20;Resistencia de 1 %;22;0,01;Relés y Mandos Orvalle;60;10;No
+P-235;P-235-C21;Diodo rectificador;4;0,03;Transformadores Peñalara Baja;12;25;No
+P-235;P-235-C22;Conector de cuatro vías;3;0,27;Electrónica Tresmares;30;0;Sí
+P-235;P-235-C23;Cable de red con clavija;1;2,27;Semiconductores Faro Azul;60;150;No
+P-235;P-235-C24;Mazo de cables interno;1;1,14;Sondas Térmicas Retama;45;0;No
+P-235;P-235-C25;Sensor de temperatura;2;0,69;Cables Fontalba;5;500;No
+P-235;P-235-C26;Pulsador;3;0,22;Pulsadores Trigal;5;500;Sí
+P-235;P-235-C27;LED indicador;2;0,04;Sensores Altozano;45;25;No
+P-235;P-235-C28;Zumbador;1;0,37;Transformadores Peñalara Baja;12;150;No
+P-235;P-235-C29;Etiqueta de características;1;0,04;Cartonajes del Henar;30;500;No
+P-235;P-235-C30;Caja de cartón;1;0,74;Cartonajes del Henar;30;150;Sí
+P-236;P-236-C01;Carcasa superior;1;7,87;Juntas y Retenes Olivar;20;0;Sí
+P-236;P-236-C02;Carcasa inferior;1;9,58;Muelles Cantizal;7;60;No
+P-236;P-236-C03;Tornillo M3 × 8;12;0,12;Plásticos Noreste;12;0;No
+P-236;P-236-C04;Tornillo M4 × 12;8;0,18;Muelles Cantizal;7;10;No
+P-236;P-236-C05;Arandela dentada M4;8;0,06;Plásticos Noreste;12;60;No
+P-236;P-236-C06;Muelle de retorno;2;1,31;Gomas Técnicas Arrabal;30;0;No
+P-236;P-236-C07;Soporte de chapa plegada;2;6,67;Fundición Río Seco;60;25;No
+P-236;P-236-C08;Eje de acero de 6 mm;1;4;Aceros Montequinto;45;0;Sí
+P-236;P-236-C09;Casquillo de bronce;2;1,66;Fundición Río Seco;60;60;No
+P-236;P-236-C10;Junta tórica;2;0,39;Mecanizados Albariza;12;0;No
+P-236;P-236-C11;Pie de goma;4;0,3;Tornillería Peñas Altas;5;25;No
+P-236;P-236-C12;Placa de control;1;10,71;Cableados Entrerríos;15;0;No
+P-236;P-236-C13;Microcontrolador de 8 bits;1;1,63;Placas Nordeste;20;150;No
+P-236;P-236-C14;Regulador de 5 V;1;1,44;Cables Fontalba;5;500;No
+P-236;P-236-C15;Regulador de 12 V;1;1,15;Semiconductores Faro Azul;60;150;No
+P-236;P-236-C16;Relé de 12 V;1;4,48;Conectores Brisamar;3;25;Sí
+P-236;P-236-C17;Fusible térmico;1;2,7;Semiconductores Faro Azul;60;10;No
+P-236;P-236-C18;Varistor;1;0,94;Pulsadores Trigal;5;25;No
+P-236;P-236-C19;Condensador electrolítico;4;0,34;Cableados Entrerríos;15;150;No
+P-236;P-236-C20;Resistencia de 1 %;22;0,04;Semiconductores Faro Azul;60;150;Sí
+P-236;P-236-C21;Diodo rectificador;4;0,15;Conectores Brisamar;3;500;Sí
+P-236;P-236-C22;Conector de cuatro vías;3;1,11;Sensores Altozano;45;60;No
+P-236;P-236-C23;Cable de red con clavija;1;10,32;Placas Nordeste;20;150;No
+P-236;P-236-C24;Mazo de cables interno;1;6,3;Placas Nordeste;20;10;Sí
+P-236;P-236-C25;Sensor de temperatura;2;2,38;Sondas Térmicas Retama;45;0;No
+P-236;P-236-C26;Pulsador;3;0,6;Circuitos Valdemora;60;0;No
+P-236;P-236-C27;LED indicador;2;0,13;Sensores Altozano;45;500;No
+P-236;P-236-C28;Zumbador;1;1,15;Transformadores Peñalara Baja;12;10;No
+P-236;P-236-C29;Etiqueta de características;1;0,21;Imprenta Técnica Alameda;60;25;No
+P-236;P-236-C30;Caja de cartón;1;2,42;Imprenta Técnica Alameda;60;0;No
+P-237;P-237-C01;Carcasa superior;1;0,53;Gomas Técnicas Arrabal;30;60;No
+P-237;P-237-C02;Carcasa inferior;1;0,63;Aceros Montequinto;45;0;Sí
+P-237;P-237-C03;Tornillo M3 × 8;12;0,01;Gomas Técnicas Arrabal;30;60;No
+P-237;P-237-C04;Tornillo M4 × 12;8;0,02;Gomas Técnicas Arrabal;30;0;Sí
+P-237;P-237-C05;Arandela dentada M4;8;0,01;Resortes Albariño;5;0;No
+P-237;P-237-C06;Muelle de retorno;2;0,12;Plásticos Noreste;12;1200;No
+P-237;P-237-C07;Soporte de chapa plegada;2;0,69;Aceros Montequinto;45;500;No
+P-237;P-237-C08;Eje de acero de 6 mm;1;0,43;Juntas y Retenes Olivar;20;1200;No
+P-237;P-237-C09;Casquillo de bronce;2;0,16;Mecanizados Albariza;12;25;Sí
+P-237;P-237-C10;Junta tórica;2;0,04;Gomas Técnicas Arrabal;30;0;No
+P-237;P-237-C11;Pie de goma;4;0,03;Fundición Río Seco;60;150;No
+P-237;P-237-C12;Placa de control;1;1,2;Semiconductores Faro Azul;60;60;Sí
+P-237;P-237-C13;Microcontrolador de 8 bits;1;0,21;Motores Pequeños Duero Alto;5;0;No
+P-237;P-237-C14;Regulador de 5 V;1;0,14;Motores Pequeños Duero Alto;5;60;No
+P-237;P-237-C15;Regulador de 12 V;1;0,12;Electrónica Tresmares;30;1200;No
+P-237;P-237-C16;Relé de 12 V;1;0,37;Motores Sotogrís;7;60;No
+P-237;P-237-C17;Fusible térmico;1;0,32;Pulsadores Trigal;5;25;No
+P-237;P-237-C18;Varistor;1;0,07;Sensores Altozano;45;60;No
+P-237;P-237-C19;Condensador electrolítico;4;0,03;Transformadores Peñalara Baja;12;0;Sí
+P-237;P-237-C20;Resistencia de 1 %;22;0,01;Sensores Altozano;45;150;No
+P-237;P-237-C21;Diodo rectificador;4;0,01;Conectores Brisamar;3;0;No
+P-237;P-237-C22;Conector de cuatro vías;3;0,13;Cables Fontalba;5;1200;Sí
+P-237;P-237-C23;Cable de red con clavija;1;0,95;Cableados Entrerríos;15;1200;No
+P-237;P-237-C24;Mazo de cables interno;1;0,59;Motores Sotogrís;7;60;No
+P-237;P-237-C25;Sensor de temperatura;2;0,32;Transformadores Peñalara Baja;12;150;No
+P-237;P-237-C26;Pulsador;3;0,08;Pulsadores Trigal;5;0;No
+P-237;P-237-C27;LED indicador;2;0,02;Sensores Altozano;45;25;No
+P-237;P-237-C28;Zumbador;1;0,12;Cables Fontalba;5;150;No
+P-237;P-237-C29;Etiqueta de características;1;0,02;Imprenta Técnica Alameda;60;150;No
+P-237;P-237-C30;Caja de cartón;1;0,28;Etiquetas Montelar;15;25;No
+P-238;P-238-C01;Carcasa superior;1;1,35;Fundición Río Seco;60;150;No
+P-238;P-238-C02;Carcasa inferior;1;1,43;Inyección Costa Brava Sur;12;10;No
+P-238;P-238-C03;Tornillo M3 × 8;12;0,02;Resortes Albariño;5;0;No
+P-238;P-238-C04;Tornillo M4 × 12;8;0,03;Plegados Río Tinto Viejo;25;25;Sí
+P-238;P-238-C05;Arandela dentada M4;8;0,01;Chapas del Guadalmedina;12;1200;No
+P-238;P-238-C06;Muelle de retorno;2;0,29;Aceros Montequinto;45;0;Sí
+P-238;P-238-C07;Soporte de chapa plegada;2;1,04;Aceros Montequinto;45;1200;No
+P-238;P-238-C08;Eje de acero de 6 mm;1;0,88;Gomas Técnicas Arrabal;30;150;No
+P-238;P-238-C09;Casquillo de bronce;2;0,42;Juntas y Retenes Olivar;20;500;No
+P-238;P-238-C10;Junta tórica;2;0,1;Aceros Montequinto;45;25;Sí
+P-238;P-238-C11;Pie de goma;4;0,06;Resortes Albariño;5;10;No
+P-238;P-238-C12;Placa de control;1;3,28;Relés y Mandos Orvalle;60;25;Sí
+P-238;P-238-C13;Microcontrolador de 8 bits;1;0,33;Cableados Entrerríos;15;0;No
+P-238;P-238-C14;Regulador de 5 V;1;0,3;Baterías Altamar;12;60;No
+P-238;P-238-C15;Regulador de 12 V;1;0,24;Relés y Mandos Orvalle;60;0;No
+P-238;P-238-C16;Relé de 12 V;1;0,75;Componentes Levadía;25;500;No
+P-238;P-238-C17;Fusible térmico;1;0,65;Cableados Entrerríos;15;0;No
+P-238;P-238-C18;Varistor;1;0,18;Cableados Entrerríos;15;0;Sí
+P-238;P-238-C19;Condensador electrolítico;4;0,06;Semiconductores Faro Azul;60;1200;No
+P-238;P-238-C20;Resistencia de 1 %;22;0,01;Cables Fontalba;5;10;No
+P-238;P-238-C21;Diodo rectificador;4;0,03;Circuitos Valdemora;60;150;No
+P-238;P-238-C22;Conector de cuatro vías;3;0,27;Conectores Brisamar;3;0;Sí
+P-238;P-238-C23;Cable de red con clavija;1;2,06;Electrónica Tresmares;30;60;No
+P-238;P-238-C24;Mazo de cables interno;1;1,29;Relés y Mandos Orvalle;60;500;No
+P-238;P-238-C25;Sensor de temperatura;2;0,69;Conectores Brisamar;3;500;Sí
+P-238;P-238-C26;Pulsador;3;0,17;Placas Nordeste;20;0;No
+P-238;P-238-C27;LED indicador;2;0,04;Cableados Entrerríos;15;1200;No
+P-238;P-238-C28;Zumbador;1;0,3;Conectores Brisamar;3;0;No
+P-238;P-238-C29;Etiqueta de características;1;0,05;Embalajes Las Tres Cruces;25;1200;No
+P-238;P-238-C30;Caja de cartón;1;0,45;Imprenta Técnica Alameda;60;0;No
+P-239;P-239-C01;Carcasa superior;1;0,82;Plegados Río Tinto Viejo;25;25;Sí
+P-239;P-239-C02;Carcasa inferior;1;1,09;Muelles Cantizal;7;1200;No
+P-239;P-239-C03;Tornillo M3 × 8;12;0,02;Plegados Río Tinto Viejo;25;1200;No
+P-239;P-239-C04;Tornillo M4 × 12;8;0,03;Mecanizados Albariza;12;1200;No
+P-239;P-239-C05;Arandela dentada M4;8;0,01;Resortes Albariño;5;0;Sí
+P-239;P-239-C06;Muelle de retorno;2;0,15;Estampados Valdelagua;20;60;No
+P-239;P-239-C07;Soporte de chapa plegada;2;0,81;Resortes Albariño;5;0;No
+P-239;P-239-C08;Eje de acero de 6 mm;1;0,45;Fundición Río Seco;60;1200;No
+P-239;P-239-C09;Casquillo de bronce;2;0,24;Plegados Río Tinto Viejo;25;60;Sí
+P-239;P-239-C10;Junta tórica;2;0,06;Estampados Valdelagua;20;500;No
+P-239;P-239-C11;Pie de goma;4;0,03;Juntas y Retenes Olivar;20;1200;No
+P-239;P-239-C12;Placa de control;1;1,83;Cables Fontalba;5;150;No
+P-239;P-239-C13;Microcontrolador de 8 bits;1;0,22;Cableados Entrerríos;15;25;Sí
+P-239;P-239-C14;Regulador de 5 V;1;0,21;Motores Sotogrís;7;25;No
+P-239;P-239-C15;Regulador de 12 V;1;0,21;Placas Nordeste;20;150;No
+P-239;P-239-C16;Relé de 12 V;1;0,75;Cableados Entrerríos;15;10;No
+P-239;P-239-C17;Fusible térmico;1;0,34;Motores Sotogrís;7;60;No
+P-239;P-239-C18;Varistor;1;0,14;Cableados Entrerríos;15;60;No
+P-239;P-239-C19;Condensador electrolítico;4;0,06;Electrónica Tresmares;30;0;No
+P-239;P-239-C20;Resistencia de 1 %;22;0,01;Relés y Mandos Orvalle;60;0;Sí
+P-239;P-239-C21;Diodo rectificador;4;0,02;Sondas Térmicas Retama;45;0;No
+P-239;P-239-C22;Conector de cuatro vías;3;0,12;Conectores Brisamar;3;60;No
+P-239;P-239-C23;Cable de red con clavija;1;1,13;Pulsadores Trigal;5;500;No
+P-239;P-239-C24;Mazo de cables interno;1;1,07;Motores Sotogrís;7;0;No
+P-239;P-239-C25;Sensor de temperatura;2;0,38;Circuitos Valdemora;60;0;Sí
+P-239;P-239-C26;Pulsador;3;0,12;Componentes Levadía;25;0;No
+P-239;P-239-C27;LED indicador;2;0,03;Conectores Brisamar;3;25;No
+P-239;P-239-C28;Zumbador;1;0,19;Motores Pequeños Duero Alto;5;0;No
+P-239;P-239-C29;Etiqueta de características;1;0,03;Cartonajes del Henar;30;60;No
+P-239;P-239-C30;Caja de cartón;1;0,34;Etiquetas Montelar;15;0;No
+P-240;P-240-C01;Carcasa superior;1;0,5;Fundición Río Seco;60;60;No
+P-240;P-240-C02;Carcasa inferior;1;0,57;Plásticos Noreste;12;25;No
+P-240;P-240-C03;Tornillo M3 × 8;12;0,01;Troqueles Sierra Parda;30;60;No
+P-240;P-240-C04;Tornillo M4 × 12;8;0,01;Gomas Técnicas Arrabal;30;25;No
+P-240;P-240-C05;Arandela dentada M4;8;0,01;Troqueles Sierra Parda;30;10;No
+P-240;P-240-C06;Muelle de retorno;2;0,1;Estampados Valdelagua;20;1200;No
+P-240;P-240-C07;Soporte de chapa plegada;2;0,41;Troqueles Sierra Parda;30;25;No
+P-240;P-240-C08;Eje de acero de 6 mm;1;0,25;Inyección Costa Brava Sur;12;500;No
+P-240;P-240-C09;Casquillo de bronce;2;0,16;Aceros Montequinto;45;60;No
+P-240;P-240-C10;Junta tórica;2;0,04;Resortes Albariño;5;0;No
+P-240;P-240-C11;Pie de goma;4;0,02;Plásticos Noreste;12;1200;No
+P-240;P-240-C12;Placa de control;1;0,89;Sondas Térmicas Retama;45;0;No
+P-240;P-240-C13;Microcontrolador de 8 bits;1;0,16;Circuitos Valdemora;60;25;No
+P-240;P-240-C14;Regulador de 5 V;1;0,11;Componentes Levadía;25;500;No
+P-240;P-240-C15;Regulador de 12 V;1;0,12;Circuitos Valdemora;60;500;No
+P-240;P-240-C16;Relé de 12 V;1;0,43;Cableados Entrerríos;15;1200;Sí
+P-240;P-240-C17;Fusible térmico;1;0,19;Conectores Brisamar;3;10;No
+P-240;P-240-C18;Varistor;1;0,06;Relés y Mandos Orvalle;60;10;No
+P-240;P-240-C19;Condensador electrolítico;4;0,03;Semiconductores Faro Azul;60;150;Sí
+P-240;P-240-C20;Resistencia de 1 %;22;0,01;Conectores Brisamar;3;0;No
+P-240;P-240-C21;Diodo rectificador;4;0,01;Relés y Mandos Orvalle;60;150;No
+P-240;P-240-C22;Conector de cuatro vías;3;0,08;Placas Nordeste;20;60;No
+P-240;P-240-C23;Cable de red con clavija;1;0,84;Baterías Altamar;12;25;No
+P-240;P-240-C24;Mazo de cables interno;1;0,59;Relés y Mandos Orvalle;60;0;No
+P-240;P-240-C25;Sensor de temperatura;2;0,25;Motores Sotogrís;7;0;Sí
+P-240;P-240-C26;Pulsador;3;0,05;Pulsadores Trigal;5;0;Sí
+P-240;P-240-C27;LED indicador;2;0,01;Cables Fontalba;5;150;Sí
+P-240;P-240-C28;Zumbador;1;0,08;Circuitos Valdemora;60;0;Sí
+P-240;P-240-C29;Etiqueta de características;1;0,02;Etiquetas Montelar;15;150;No
+P-240;P-240-C30;Caja de cartón;1;0,24;Imprenta Técnica Alameda;60;10;Sí
