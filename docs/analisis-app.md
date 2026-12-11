@@ -86,6 +86,7 @@ erDiagram
         string Donde
         string QueSeVe
         string Pregunta
+        string Requisito "R-08, si afecta a uno"
         string Decision
         string DecididoPor
         datetime DecididoEl

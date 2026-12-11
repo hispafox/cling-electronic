@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/pruebas/">
+    <Project Path="pruebas/Cuaderno.Pruebas/Cuaderno.Pruebas.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Cuaderno.Api/Cuaderno.Api.csproj" />
+  </Folder>
+</Solution>
