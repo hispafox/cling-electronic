@@ -68,7 +68,7 @@ La primera vez, el servidor crea la base de datos, `cuaderno.db`, con el product
 
 ## Hablar con la aplicación desde Claude
 
-Un servidor MCP es la puerta por la que Claude usa un programa: le dice qué puede pedir y con qué datos. El de esta aplicación va dentro del servidor, así que cumple las mismas reglas que la pantalla.
+Un servidor MCP es lo que permite a Claude usar un programa: le dice qué puede pedirle y con qué datos. Para practicarlo paso a paso está el [laboratorio 12](labs/lab-12-hablar-con-la-aplicacion.md). El de esta aplicación va dentro del servidor, así que cumple las mismas reglas que la pantalla.
 
 1. Arranca el servidor.
 2. Abre esta carpeta con Claude Code. La conexión ya está escrita en `.mcp.json`.
