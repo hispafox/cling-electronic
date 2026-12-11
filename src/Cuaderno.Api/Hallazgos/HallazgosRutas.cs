@@ -22,6 +22,10 @@ public static class HallazgosRutas
         rutas.MapGet("/api/proyectos/{codigo}/hallazgos", async (string codigo, BaseDeDatos datos) =>
             await datos.Proyectos.AsNoTracking().Include(p => p.Hallazgos).SingleOrDefaultAsync(p => p.Codigo == codigo) is { } proyecto
                 ? Results.Ok(proyecto.Hallazgos.EnOrden().Select(HallazgoEnLista.De))
-                : Results.NotFound());
+                : Results.NotFound())
+            .WithTags("Hallazgos")
+            .WithSummary("Los hallazgos, de mayor a menor gravedad")
+            .Produces<IEnumerable<HallazgoEnLista>>()
+            .ProducesProblem(StatusCodes.Status404NotFound);
     }
 }
