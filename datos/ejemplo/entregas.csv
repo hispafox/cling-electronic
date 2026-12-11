@@ -1,0 +1,43 @@
+﻿Proyecto;Entrega;Fecha;Responsable;Estado
+P-101;Requisitos aprobados;10/09/2026;Compras;Entregado
+P-101;Revisión de diseño;18/11/2026;Electrónica;Entregado
+P-101;Planos para prototipo;29/12/2026;Electrónica;Pendiente
+P-101;Prototipo montado;03/01/2027;Software;Pendiente
+P-101;Informe de ensayos;03/01/2027;Calidad;Pendiente
+P-101;Expediente técnico;18/01/2027;Electrónica;Pendiente
+P-101;Primera serie;13/03/2027;Diseño mecánico;Pendiente
+P-102;Requisitos aprobados;08/09/2026;Diseño mecánico;Entregado
+P-102;Revisión de diseño;10/11/2026;Compras;Retrasado
+P-102;Planos para prototipo;13/12/2026;Software;Pendiente
+P-102;Prototipo montado;31/12/2026;Diseño mecánico;Pendiente
+P-102;Informe de ensayos;30/12/2026;Software;Pendiente
+P-102;Expediente técnico;08/02/2027;Electrónica;Pendiente
+P-102;Primera serie;02/03/2027;Software;Pendiente
+P-103;Requisitos aprobados;17/09/2026;Diseño mecánico;Retrasado
+P-103;Revisión de diseño;25/11/2026;Compras;Entregado
+P-103;Planos para prototipo;09/12/2026;Compras;Entregado
+P-103;Prototipo montado;31/12/2026;Software;Pendiente
+P-103;Informe de ensayos;02/01/2027;Diseño mecánico;Pendiente
+P-103;Expediente técnico;01/02/2027;Diseño mecánico;Pendiente
+P-103;Primera serie;14/03/2027;Diseño mecánico;Pendiente
+P-104;Requisitos aprobados;09/09/2026;Calidad;Entregado
+P-104;Revisión de diseño;04/11/2026;Compras;Retrasado
+P-104;Planos para prototipo;24/12/2026;Software;Pendiente
+P-104;Prototipo montado;24/12/2026;Calidad;Pendiente
+P-104;Informe de ensayos;08/01/2027;Diseño mecánico;Pendiente
+P-104;Expediente técnico;07/02/2027;Calidad;Pendiente
+P-104;Primera serie;02/03/2027;Software;Pendiente
+P-105;Requisitos aprobados;10/09/2026;Electrónica;Entregado
+P-105;Revisión de diseño;11/11/2026;Electrónica;Entregado
+P-105;Planos para prototipo;10/12/2026;Calidad;Entregado
+P-105;Prototipo montado;06/01/2027;Software;Pendiente
+P-105;Informe de ensayos;14/01/2027;Electrónica;Pendiente
+P-105;Expediente técnico;27/01/2027;Software;Pendiente
+P-105;Primera serie;27/02/2027;Diseño mecánico;Pendiente
+P-106;Requisitos aprobados;24/09/2026;Compras;Entregado
+P-106;Revisión de diseño;21/11/2026;Compras;Entregado
+P-106;Planos para prototipo;23/12/2026;Electrónica;Pendiente
+P-106;Prototipo montado;06/01/2027;Calidad;Pendiente
+P-106;Informe de ensayos;13/01/2027;Compras;Pendiente
+P-106;Expediente técnico;05/02/2027;Electrónica;Pendiente
+P-106;Primera serie;25/02/2027;Electrónica;Pendiente

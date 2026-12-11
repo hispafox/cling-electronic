@@ -1,0 +1,181 @@
+﻿Proyecto;Referencia;Pieza;Cantidad;Precio unitario (€);Proveedor;Plazo (días);En almacén;Crítica
+P-101;P-101-C01;Carcasa superior;1;1,54;Mecanizados Albariza;15;120;No
+P-101;P-101-C02;Carcasa inferior;1;2,06;Plásticos Noreste;5;0;No
+P-101;P-101-C03;Tornillo M3 × 8;12;0,02;Plásticos Noreste;5;120;No
+P-101;P-101-C04;Tornillo M4 × 12;8;0,03;Mecanizados Albariza;15;50;No
+P-101;P-101-C05;Arandela dentada M4;8;0,02;Fundición Río Seco;30;400;No
+P-101;P-101-C06;Muelle de retorno;2;0,22;Fundición Río Seco;30;0;No
+P-101;P-101-C07;Soporte de chapa plegada;2;1,49;Mecanizados Albariza;15;5;No
+P-101;P-101-C08;Eje de acero de 6 mm;1;1,02;Chapas del Guadalmedina;7;50;No
+P-101;P-101-C09;Casquillo de bronce;2;0,43;Plásticos Noreste;5;50;No
+P-101;P-101-C10;Junta tórica;2;0,08;Plásticos Noreste;5;120;No
+P-101;P-101-C11;Pie de goma;4;0,08;Mecanizados Albariza;15;400;No
+P-101;P-101-C12;Placa de control;1;2,72;Cables Fontalba;7;20;No
+P-101;P-101-C13;Microcontrolador de 8 bits;1;0,51;Relés y Mandos Orvalle;45;5;Sí
+P-101;P-101-C14;Regulador de 5 V;1;0,35;Componentes Levadía;15;50;No
+P-101;P-101-C15;Regulador de 12 V;1;0,44;Cables Fontalba;7;5;Sí
+P-101;P-101-C16;Relé de 12 V;1;1,16;Conectores Brisamar;30;5;No
+P-101;P-101-C17;Fusible térmico;1;0,63;Electrónica Tresmares;15;0;No
+P-101;P-101-C18;Varistor;1;0,15;Cables Fontalba;7;50;No
+P-101;P-101-C19;Condensador electrolítico;4;0,1;Conectores Brisamar;30;50;No
+P-101;P-101-C20;Resistencia de 1 %;22;0,01;Relés y Mandos Orvalle;45;0;Sí
+P-101;P-101-C21;Diodo rectificador;4;0,02;Electrónica Tresmares;15;5;No
+P-101;P-101-C22;Conector de cuatro vías;3;0,25;Cables Fontalba;7;0;No
+P-101;P-101-C23;Cable de red con clavija;1;2,34;Conectores Brisamar;30;5;No
+P-101;P-101-C24;Mazo de cables interno;1;1,32;Electrónica Tresmares;15;20;No
+P-101;P-101-C25;Sensor de temperatura;2;0,54;Motores Sotogrís;15;50;No
+P-101;P-101-C26;Pulsador;3;0,17;Sensores Altozano;7;50;No
+P-101;P-101-C27;LED indicador;2;0,03;Conectores Brisamar;30;0;No
+P-101;P-101-C28;Zumbador;1;0,26;Electrónica Tresmares;15;0;No
+P-101;P-101-C29;Etiqueta de características;1;0,04;Embalajes Las Tres Cruces;45;0;No
+P-101;P-101-C30;Caja de cartón;1;0,75;Etiquetas Montelar;20;0;Sí
+P-102;P-102-C01;Carcasa superior;1;2,79;Tornillería Peñas Altas;10;50;No
+P-102;P-102-C02;Carcasa inferior;1;2,5;Fundición Río Seco;30;5;Sí
+P-102;P-102-C03;Tornillo M3 × 8;12;0,03;Muelles Cantizal;10;120;Sí
+P-102;P-102-C04;Tornillo M4 × 12;8;0,07;Tornillería Peñas Altas;10;0;No
+P-102;P-102-C05;Arandela dentada M4;8;0,02;Tornillería Peñas Altas;10;0;No
+P-102;P-102-C06;Muelle de retorno;2;0,44;Muelles Cantizal;10;50;Sí
+P-102;P-102-C07;Soporte de chapa plegada;2;2,02;Muelles Cantizal;10;0;No
+P-102;P-102-C08;Eje de acero de 6 mm;1;1,39;Muelles Cantizal;10;0;Sí
+P-102;P-102-C09;Casquillo de bronce;2;0,64;Mecanizados Albariza;15;0;No
+P-102;P-102-C10;Junta tórica;2;0,17;Tornillería Peñas Altas;10;120;No
+P-102;P-102-C11;Pie de goma;4;0,08;Mecanizados Albariza;15;0;No
+P-102;P-102-C12;Placa de control;1;3,39;Circuitos Valdemora;30;400;No
+P-102;P-102-C13;Microcontrolador de 8 bits;1;0,57;Electrónica Tresmares;15;20;No
+P-102;P-102-C14;Regulador de 5 V;1;0,44;Conectores Brisamar;30;120;No
+P-102;P-102-C15;Regulador de 12 V;1;0,57;Componentes Levadía;15;0;No
+P-102;P-102-C16;Relé de 12 V;1;1,89;Sensores Altozano;7;400;Sí
+P-102;P-102-C17;Fusible térmico;1;1,05;Sensores Altozano;7;20;No
+P-102;P-102-C18;Varistor;1;0,32;Componentes Levadía;15;120;No
+P-102;P-102-C19;Condensador electrolítico;4;0,18;Motores Sotogrís;15;50;No
+P-102;P-102-C20;Resistencia de 1 %;22;0,01;Motores Sotogrís;15;120;No
+P-102;P-102-C21;Diodo rectificador;4;0,04;Conectores Brisamar;30;5;No
+P-102;P-102-C22;Conector de cuatro vías;3;0,52;Componentes Levadía;15;20;No
+P-102;P-102-C23;Cable de red con clavija;1;2,75;Sensores Altozano;7;120;No
+P-102;P-102-C24;Mazo de cables interno;1;2,89;Relés y Mandos Orvalle;45;0;Sí
+P-102;P-102-C25;Sensor de temperatura;2;1,23;Circuitos Valdemora;30;0;No
+P-102;P-102-C26;Pulsador;3;0,29;Relés y Mandos Orvalle;45;5;No
+P-102;P-102-C27;LED indicador;2;0,07;Relés y Mandos Orvalle;45;5;No
+P-102;P-102-C28;Zumbador;1;0,55;Electrónica Tresmares;15;5;Sí
+P-102;P-102-C29;Etiqueta de características;1;0,06;Embalajes Las Tres Cruces;45;0;No
+P-102;P-102-C30;Caja de cartón;1;1,15;Etiquetas Montelar;20;50;No
+P-103;P-103-C01;Carcasa superior;1;4,36;Fundición Río Seco;30;5;Sí
+P-103;P-103-C02;Carcasa inferior;1;5,6;Fundición Río Seco;30;0;No
+P-103;P-103-C03;Tornillo M3 × 8;12;0,08;Plásticos Noreste;5;50;Sí
+P-103;P-103-C04;Tornillo M4 × 12;8;0,07;Muelles Cantizal;10;20;No
+P-103;P-103-C05;Arandela dentada M4;8;0,03;Tornillería Peñas Altas;10;5;No
+P-103;P-103-C06;Muelle de retorno;2;0,64;Plásticos Noreste;5;120;No
+P-103;P-103-C07;Soporte de chapa plegada;2;3,55;Mecanizados Albariza;15;120;No
+P-103;P-103-C08;Eje de acero de 6 mm;1;2,25;Muelles Cantizal;10;50;No
+P-103;P-103-C09;Casquillo de bronce;2;0,93;Muelles Cantizal;10;5;No
+P-103;P-103-C10;Junta tórica;2;0,25;Fundición Río Seco;30;20;Sí
+P-103;P-103-C11;Pie de goma;4;0,17;Muelles Cantizal;10;20;No
+P-103;P-103-C12;Placa de control;1;6,58;Cables Fontalba;7;50;No
+P-103;P-103-C13;Microcontrolador de 8 bits;1;1,55;Conectores Brisamar;30;120;Sí
+P-103;P-103-C14;Regulador de 5 V;1;0,78;Conectores Brisamar;30;120;No
+P-103;P-103-C15;Regulador de 12 V;1;1,17;Conectores Brisamar;30;400;No
+P-103;P-103-C16;Relé de 12 V;1;2,22;Relés y Mandos Orvalle;45;400;No
+P-103;P-103-C17;Fusible térmico;1;2,04;Relés y Mandos Orvalle;45;0;Sí
+P-103;P-103-C18;Varistor;1;0,54;Motores Sotogrís;15;0;No
+P-103;P-103-C19;Condensador electrolítico;4;0,25;Componentes Levadía;15;50;Sí
+P-103;P-103-C20;Resistencia de 1 %;22;0,02;Circuitos Valdemora;30;400;No
+P-103;P-103-C21;Diodo rectificador;4;0,1;Motores Sotogrís;15;0;No
+P-103;P-103-C22;Conector de cuatro vías;3;0,78;Componentes Levadía;15;400;No
+P-103;P-103-C23;Cable de red con clavija;1;6,07;Motores Sotogrís;15;400;No
+P-103;P-103-C24;Mazo de cables interno;1;3,1;Relés y Mandos Orvalle;45;400;No
+P-103;P-103-C25;Sensor de temperatura;2;1,5;Componentes Levadía;15;400;No
+P-103;P-103-C26;Pulsador;3;0,47;Electrónica Tresmares;15;20;Sí
+P-103;P-103-C27;LED indicador;2;0,11;Relés y Mandos Orvalle;45;50;No
+P-103;P-103-C28;Zumbador;1;0,54;Sensores Altozano;7;5;No
+P-103;P-103-C29;Etiqueta de características;1;0,1;Etiquetas Montelar;20;5;No
+P-103;P-103-C30;Caja de cartón;1;1,42;Embalajes Las Tres Cruces;45;50;No
+P-104;P-104-C01;Carcasa superior;1;3,88;Mecanizados Albariza;15;50;No
+P-104;P-104-C02;Carcasa inferior;1;3,76;Mecanizados Albariza;15;120;Sí
+P-104;P-104-C03;Tornillo M3 × 8;12;0,03;Fundición Río Seco;30;400;No
+P-104;P-104-C04;Tornillo M4 × 12;8;0,07;Fundición Río Seco;30;120;No
+P-104;P-104-C05;Arandela dentada M4;8;0,03;Plásticos Noreste;5;0;No
+P-104;P-104-C06;Muelle de retorno;2;0,39;Fundición Río Seco;30;50;No
+P-104;P-104-C07;Soporte de chapa plegada;2;2,94;Plásticos Noreste;5;0;Sí
+P-104;P-104-C08;Eje de acero de 6 mm;1;1,36;Muelles Cantizal;10;20;Sí
+P-104;P-104-C09;Casquillo de bronce;2;0,62;Plásticos Noreste;5;5;No
+P-104;P-104-C10;Junta tórica;2;0,14;Chapas del Guadalmedina;7;50;No
+P-104;P-104-C11;Pie de goma;4;0,12;Mecanizados Albariza;15;0;No
+P-104;P-104-C12;Placa de control;1;4;Cables Fontalba;7;400;Sí
+P-104;P-104-C13;Microcontrolador de 8 bits;1;1,02;Circuitos Valdemora;30;50;No
+P-104;P-104-C14;Regulador de 5 V;1;0,71;Motores Sotogrís;15;0;Sí
+P-104;P-104-C15;Regulador de 12 V;1;0,48;Circuitos Valdemora;30;400;No
+P-104;P-104-C16;Relé de 12 V;1;2,31;Relés y Mandos Orvalle;45;50;Sí
+P-104;P-104-C17;Fusible térmico;1;1,37;Relés y Mandos Orvalle;45;5;No
+P-104;P-104-C18;Varistor;1;0,31;Motores Sotogrís;15;0;No
+P-104;P-104-C19;Condensador electrolítico;4;0,15;Sensores Altozano;7;50;No
+P-104;P-104-C20;Resistencia de 1 %;22;0,01;Relés y Mandos Orvalle;45;50;Sí
+P-104;P-104-C21;Diodo rectificador;4;0,07;Motores Sotogrís;15;400;No
+P-104;P-104-C22;Conector de cuatro vías;3;0,36;Circuitos Valdemora;30;50;Sí
+P-104;P-104-C23;Cable de red con clavija;1;3,86;Sensores Altozano;7;120;No
+P-104;P-104-C24;Mazo de cables interno;1;2,69;Motores Sotogrís;15;20;No
+P-104;P-104-C25;Sensor de temperatura;2;1,15;Componentes Levadía;15;5;No
+P-104;P-104-C26;Pulsador;3;0,38;Componentes Levadía;15;0;Sí
+P-104;P-104-C27;LED indicador;2;0,06;Sensores Altozano;7;20;No
+P-104;P-104-C28;Zumbador;1;0,57;Componentes Levadía;15;20;No
+P-104;P-104-C29;Etiqueta de características;1;0,1;Embalajes Las Tres Cruces;45;0;No
+P-104;P-104-C30;Caja de cartón;1;1,2;Embalajes Las Tres Cruces;45;20;Sí
+P-105;P-105-C01;Carcasa superior;1;5,34;Tornillería Peñas Altas;10;0;Sí
+P-105;P-105-C02;Carcasa inferior;1;6,59;Chapas del Guadalmedina;7;0;No
+P-105;P-105-C03;Tornillo M3 × 8;12;0,09;Chapas del Guadalmedina;7;20;Sí
+P-105;P-105-C04;Tornillo M4 × 12;8;0,14;Fundición Río Seco;30;120;No
+P-105;P-105-C05;Arandela dentada M4;8;0,06;Chapas del Guadalmedina;7;5;No
+P-105;P-105-C06;Muelle de retorno;2;0,76;Chapas del Guadalmedina;7;0;No
+P-105;P-105-C07;Soporte de chapa plegada;2;4,8;Mecanizados Albariza;15;5;Sí
+P-105;P-105-C08;Eje de acero de 6 mm;1;3,14;Plásticos Noreste;5;400;Sí
+P-105;P-105-C09;Casquillo de bronce;2;1,88;Muelles Cantizal;10;0;Sí
+P-105;P-105-C10;Junta tórica;2;0,31;Mecanizados Albariza;15;0;Sí
+P-105;P-105-C11;Pie de goma;4;0,18;Chapas del Guadalmedina;7;0;No
+P-105;P-105-C12;Placa de control;1;8,61;Electrónica Tresmares;15;0;No
+P-105;P-105-C13;Microcontrolador de 8 bits;1;1,94;Circuitos Valdemora;30;0;No
+P-105;P-105-C14;Regulador de 5 V;1;1,32;Motores Sotogrís;15;120;No
+P-105;P-105-C15;Regulador de 12 V;1;1,49;Circuitos Valdemora;30;50;Sí
+P-105;P-105-C16;Relé de 12 V;1;2,65;Electrónica Tresmares;15;400;No
+P-105;P-105-C17;Fusible térmico;1;2,79;Relés y Mandos Orvalle;45;50;No
+P-105;P-105-C18;Varistor;1;0,54;Motores Sotogrís;15;50;No
+P-105;P-105-C19;Condensador electrolítico;4;0,24;Circuitos Valdemora;30;20;No
+P-105;P-105-C20;Resistencia de 1 %;22;0,03;Electrónica Tresmares;15;120;No
+P-105;P-105-C21;Diodo rectificador;4;0,09;Electrónica Tresmares;15;120;No
+P-105;P-105-C22;Conector de cuatro vías;3;0,83;Motores Sotogrís;15;400;Sí
+P-105;P-105-C23;Cable de red con clavija;1;4,86;Sensores Altozano;7;120;No
+P-105;P-105-C24;Mazo de cables interno;1;4,82;Cables Fontalba;7;20;No
+P-105;P-105-C25;Sensor de temperatura;2;1,88;Relés y Mandos Orvalle;45;120;No
+P-105;P-105-C26;Pulsador;3;0,65;Relés y Mandos Orvalle;45;0;No
+P-105;P-105-C27;LED indicador;2;0,15;Electrónica Tresmares;15;0;No
+P-105;P-105-C28;Zumbador;1;1,19;Circuitos Valdemora;30;400;No
+P-105;P-105-C29;Etiqueta de características;1;0,14;Etiquetas Montelar;20;0;Sí
+P-105;P-105-C30;Caja de cartón;1;1,97;Embalajes Las Tres Cruces;45;5;No
+P-106;P-106-C01;Carcasa superior;1;12,63;Chapas del Guadalmedina;7;400;No
+P-106;P-106-C02;Carcasa inferior;1;17,81;Tornillería Peñas Altas;10;400;No
+P-106;P-106-C03;Tornillo M3 × 8;12;0,13;Fundición Río Seco;30;50;No
+P-106;P-106-C04;Tornillo M4 × 12;8;0,2;Muelles Cantizal;10;400;Sí
+P-106;P-106-C05;Arandela dentada M4;8;0,12;Muelles Cantizal;10;50;No
+P-106;P-106-C06;Muelle de retorno;2;2,09;Tornillería Peñas Altas;10;5;No
+P-106;P-106-C07;Soporte de chapa plegada;2;7,6;Chapas del Guadalmedina;7;5;No
+P-106;P-106-C08;Eje de acero de 6 mm;1;7,15;Fundición Río Seco;30;20;No
+P-106;P-106-C09;Casquillo de bronce;2;4,17;Mecanizados Albariza;15;120;Sí
+P-106;P-106-C10;Junta tórica;2;0,69;Muelles Cantizal;10;0;No
+P-106;P-106-C11;Pie de goma;4;0,37;Mecanizados Albariza;15;0;No
+P-106;P-106-C12;Placa de control;1;23,16;Cables Fontalba;7;20;Sí
+P-106;P-106-C13;Microcontrolador de 8 bits;1;2,88;Electrónica Tresmares;15;400;No
+P-106;P-106-C14;Regulador de 5 V;1;2,21;Relés y Mandos Orvalle;45;0;No
+P-106;P-106-C15;Regulador de 12 V;1;3,33;Sensores Altozano;7;0;No
+P-106;P-106-C16;Relé de 12 V;1;9,41;Circuitos Valdemora;30;50;No
+P-106;P-106-C17;Fusible térmico;1;6,67;Componentes Levadía;15;5;No
+P-106;P-106-C18;Varistor;1;2,05;Sensores Altozano;7;0;No
+P-106;P-106-C19;Condensador electrolítico;4;0,67;Circuitos Valdemora;30;50;Sí
+P-106;P-106-C20;Resistencia de 1 %;22;0,05;Conectores Brisamar;30;50;No
+P-106;P-106-C21;Diodo rectificador;4;0,26;Sensores Altozano;7;400;No
+P-106;P-106-C22;Conector de cuatro vías;3;2,05;Motores Sotogrís;15;120;Sí
+P-106;P-106-C23;Cable de red con clavija;1;18,52;Sensores Altozano;7;5;Sí
+P-106;P-106-C24;Mazo de cables interno;1;11,52;Conectores Brisamar;30;120;No
+P-106;P-106-C25;Sensor de temperatura;2;3,52;Electrónica Tresmares;15;20;No
+P-106;P-106-C26;Pulsador;3;1,45;Circuitos Valdemora;30;0;No
+P-106;P-106-C27;LED indicador;2;0,35;Componentes Levadía;15;0;No
+P-106;P-106-C28;Zumbador;1;2,03;Circuitos Valdemora;30;0;Sí
+P-106;P-106-C29;Etiqueta de características;1;0,35;Embalajes Las Tres Cruces;45;400;Sí
+P-106;P-106-C30;Caja de cartón;1;5,52;Etiquetas Montelar;20;120;No

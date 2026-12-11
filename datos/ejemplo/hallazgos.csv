@@ -1,0 +1,151 @@
+﻿Hallazgo;Proyecto;Requisito;Tipo;Hallazgo en una frase;Gravedad;Lo vio;Abierto;Cerrado;Decisión
+H-001;P-101;P-101-R07;Hueco;Falta decir con qué se mide;Corregir;Electrónica;07/08/2026;;
+H-002;P-101;P-101-R14;Hueco;Falta decir con qué se mide;Bloquea;Calidad;26/06/2026;;
+H-003;P-101;P-101-R21;Duda técnica;El margen parece justo para el uso previsto;Observación;Electrónica;05/11/2026;11/12/2026;Se acepta
+H-004;P-101;P-101-R07;Hueco;Falta decir con qué se mide;Bloquea;Software;12/10/2026;;
+H-005;P-101;P-101-R15;Duda técnica;El margen parece justo para el uso previsto;Corregir;Software;11/09/2026;17/09/2026;Se cambia el requisito
+H-006;P-101;P-101-R17;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Compras;24/07/2026;15/08/2026;Se acepta
+H-007;P-101;P-101-R21;Hueco;Falta decir con qué se mide;Observación;Software;03/11/2026;;
+H-008;P-101;P-101-R16;Duda técnica;El margen parece justo para el uso previsto;Observación;Diseño mecánico;17/09/2026;;
+H-009;P-101;P-101-R13;Duda técnica;El margen parece justo para el uso previsto;Observación;Electrónica;23/08/2026;;
+H-010;P-101;P-101-R19;Hueco;Falta decir con qué se mide;Observación;Diseño mecánico;17/08/2026;;
+H-011;P-101;P-101-R12;Hueco;Falta decir con qué se mide;Corregir;Electrónica;08/09/2026;;
+H-012;P-101;P-101-R07;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Diseño mecánico;04/07/2026;;
+H-013;P-101;P-101-R30;Hueco;Falta decir con qué se mide;Corregir;Compras;28/08/2026;29/08/2026;Se cambia el requisito
+H-014;P-101;P-101-R15;Duda técnica;El margen parece justo para el uso previsto;Bloquea;Diseño mecánico;01/08/2026;;
+H-015;P-101;P-101-R02;Duda técnica;El margen parece justo para el uso previsto;Observación;Diseño mecánico;17/07/2026;14/09/2026;Se cambia el requisito
+H-016;P-101;P-101-R32;Hueco;Falta decir con qué se mide;Observación;Compras;24/08/2026;;
+H-017;P-101;P-101-R21;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Electrónica;26/06/2026;;
+H-018;P-101;P-101-R10;Hueco;Falta decir con qué se mide;Corregir;Electrónica;24/09/2026;;
+H-019;P-101;P-101-R22;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Compras;12/07/2026;;
+H-020;P-101;P-101-R25;Duda técnica;El margen parece justo para el uso previsto;Corregir;Diseño mecánico;21/11/2026;08/12/2026;Se cambia el requisito
+H-021;P-101;P-101-R01;Duda técnica;El margen parece justo para el uso previsto;Observación;Diseño mecánico;11/11/2026;;
+H-022;P-101;P-101-R16;Duda técnica;El margen parece justo para el uso previsto;Observación;Compras;01/08/2026;;
+H-023;P-101;P-101-R28;Hueco;Falta decir con qué se mide;Observación;Electrónica;24/09/2026;16/11/2026;Se cambia el requisito
+H-024;P-101;P-101-R01;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Calidad;05/09/2026;16/09/2026;Se cambia el diseño
+H-025;P-101;P-101-R08;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Calidad;18/09/2026;;
+H-026;P-102;P-102-R07;Hueco;Falta decir con qué se mide;Bloquea;Diseño mecánico;04/08/2026;05/08/2026;Se cambia el diseño
+H-027;P-102;P-102-R34;Duda técnica;El margen parece justo para el uso previsto;Corregir;Calidad;23/07/2026;31/07/2026;Se cambia el requisito
+H-028;P-102;P-102-R17;Hueco;Falta decir con qué se mide;Observación;Diseño mecánico;09/07/2026;24/07/2026;Se cambia el diseño
+H-029;P-102;P-102-R32;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Calidad;25/09/2026;;
+H-030;P-102;P-102-R15;Duda técnica;El margen parece justo para el uso previsto;Corregir;Calidad;04/10/2026;;
+H-031;P-102;P-102-R26;Duda técnica;El margen parece justo para el uso previsto;Corregir;Compras;02/07/2026;31/07/2026;Se cambia el diseño
+H-032;P-102;P-102-R05;Duda técnica;El margen parece justo para el uso previsto;Observación;Compras;23/06/2026;;
+H-033;P-102;P-102-R25;Duda técnica;El margen parece justo para el uso previsto;Corregir;Diseño mecánico;03/08/2026;14/08/2026;Se cambia el requisito
+H-034;P-102;P-102-R05;Duda técnica;El margen parece justo para el uso previsto;Observación;Electrónica;11/09/2026;;
+H-035;P-102;P-102-R10;Duda técnica;El margen parece justo para el uso previsto;Observación;Compras;28/10/2026;14/11/2026;Se acepta
+H-036;P-102;P-102-R32;Duda técnica;El margen parece justo para el uso previsto;Corregir;Software;03/07/2026;;
+H-037;P-102;P-102-R25;Hueco;Falta decir con qué se mide;Observación;Electrónica;28/08/2026;29/09/2026;Se cambia el requisito
+H-038;P-102;P-102-R15;Hueco;Falta decir con qué se mide;Observación;Software;12/10/2026;;
+H-039;P-102;P-102-R26;Duda técnica;El margen parece justo para el uso previsto;Corregir;Calidad;17/09/2026;15/10/2026;Se cambia el diseño
+H-040;P-102;P-102-R14;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Compras;06/12/2026;11/12/2026;Se cambia el requisito
+H-041;P-102;P-102-R27;Duda técnica;El margen parece justo para el uso previsto;Corregir;Compras;12/11/2026;11/12/2026;Se cambia el requisito
+H-042;P-102;P-102-R09;Hueco;Falta decir con qué se mide;Observación;Compras;07/12/2026;11/12/2026;Se cambia el diseño
+H-043;P-102;P-102-R20;Hueco;Falta decir con qué se mide;Observación;Compras;17/07/2026;11/08/2026;Se cambia el diseño
+H-044;P-102;P-102-R19;Hueco;Falta decir con qué se mide;Observación;Calidad;22/08/2026;;
+H-045;P-102;P-102-R17;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Diseño mecánico;02/08/2026;29/08/2026;Se acepta
+H-046;P-102;P-102-R04;Duda técnica;El margen parece justo para el uso previsto;Observación;Software;19/06/2026;;
+H-047;P-102;P-102-R29;Duda técnica;El margen parece justo para el uso previsto;Bloquea;Software;24/11/2026;02/12/2026;Se cambia el diseño
+H-048;P-102;P-102-R07;Hueco;Falta decir con qué se mide;Corregir;Diseño mecánico;26/10/2026;24/11/2026;Se acepta
+H-049;P-102;P-102-R30;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Calidad;08/09/2026;15/10/2026;Se cambia el requisito
+H-050;P-102;P-102-R16;Duda técnica;El margen parece justo para el uso previsto;Corregir;Diseño mecánico;31/07/2026;;
+H-051;P-103;P-103-R11;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Electrónica;30/06/2026;20/07/2026;Se cambia el requisito
+H-052;P-103;P-103-R03;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Software;17/07/2026;24/08/2026;Se cambia el requisito
+H-053;P-103;P-103-R17;Hueco;Falta decir con qué se mide;Corregir;Diseño mecánico;21/11/2026;;
+H-054;P-103;P-103-R32;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Software;28/06/2026;04/08/2026;Se acepta
+H-055;P-103;P-103-R08;Duda técnica;El margen parece justo para el uso previsto;Observación;Compras;05/04/2026;17/04/2026;Se cambia el diseño
+H-056;P-103;P-103-R07;Duda técnica;El margen parece justo para el uso previsto;Corregir;Electrónica;18/10/2026;;
+H-057;P-103;P-103-R22;Hueco;Falta decir con qué se mide;Bloquea;Electrónica;19/06/2026;23/06/2026;Se acepta
+H-058;P-103;P-103-R12;Duda técnica;El margen parece justo para el uso previsto;Observación;Compras;23/09/2026;;
+H-059;P-103;P-103-R27;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Software;22/01/2026;06/02/2026;Se cambia el requisito
+H-060;P-103;P-103-R32;Hueco;Falta decir con qué se mide;Observación;Electrónica;24/08/2026;20/10/2026;Se cambia el requisito
+H-061;P-103;P-103-R11;Duda técnica;El margen parece justo para el uso previsto;Corregir;Software;20/04/2026;18/06/2026;Se acepta
+H-062;P-103;P-103-R14;Duda técnica;El margen parece justo para el uso previsto;Observación;Calidad;21/08/2026;;
+H-063;P-103;P-103-R11;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Software;08/04/2026;;
+H-064;P-103;P-103-R30;Duda técnica;El margen parece justo para el uso previsto;Observación;Compras;08/06/2026;09/07/2026;Se cambia el diseño
+H-065;P-103;P-103-R18;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Compras;30/01/2026;;
+H-066;P-103;P-103-R07;Hueco;Falta decir con qué se mide;Corregir;Diseño mecánico;31/05/2026;04/07/2026;Se acepta
+H-067;P-103;P-103-R24;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Electrónica;18/05/2026;29/06/2026;Se acepta
+H-068;P-103;P-103-R05;Duda técnica;El margen parece justo para el uso previsto;Observación;Software;10/10/2026;16/11/2026;Se cambia el diseño
+H-069;P-103;P-103-R34;Hueco;Falta decir con qué se mide;Observación;Software;21/02/2026;11/04/2026;Se cambia el diseño
+H-070;P-103;P-103-R20;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Electrónica;11/04/2026;;
+H-071;P-103;P-103-R25;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Software;19/06/2026;22/07/2026;Se cambia el diseño
+H-072;P-103;P-103-R12;Hueco;Falta decir con qué se mide;Observación;Diseño mecánico;31/05/2026;09/06/2026;Se acepta
+H-073;P-103;P-103-R14;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Electrónica;28/02/2026;16/04/2026;Se cambia el diseño
+H-074;P-103;P-103-R25;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Diseño mecánico;16/09/2026;31/10/2026;Se cambia el diseño
+H-075;P-103;P-103-R15;Duda técnica;El margen parece justo para el uso previsto;Corregir;Diseño mecánico;23/02/2026;18/04/2026;Se cambia el diseño
+H-076;P-104;P-104-R18;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Software;12/05/2026;23/06/2026;Se acepta
+H-077;P-104;P-104-R17;Duda técnica;El margen parece justo para el uso previsto;Observación;Electrónica;25/05/2026;08/06/2026;Se acepta
+H-078;P-104;P-104-R30;Hueco;Falta decir con qué se mide;Observación;Electrónica;01/06/2026;06/06/2026;Se cambia el diseño
+H-079;P-104;P-104-R04;Duda técnica;El margen parece justo para el uso previsto;Observación;Electrónica;29/10/2026;;
+H-080;P-104;P-104-R02;Contradicción;El valor del plano y el del requisito no coinciden;Bloquea;Diseño mecánico;28/06/2026;15/07/2026;Se cambia el diseño
+H-081;P-104;P-104-R24;Duda técnica;El margen parece justo para el uso previsto;Corregir;Diseño mecánico;03/09/2026;21/10/2026;Se acepta
+H-082;P-104;P-104-R09;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Software;15/08/2026;18/08/2026;Se cambia el diseño
+H-083;P-104;P-104-R04;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Calidad;27/06/2026;26/07/2026;Se cambia el requisito
+H-084;P-104;P-104-R06;Hueco;Falta decir con qué se mide;Bloquea;Software;12/11/2026;;
+H-085;P-104;P-104-R03;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Software;05/12/2026;;
+H-086;P-104;P-104-R23;Hueco;Falta decir con qué se mide;Observación;Software;13/06/2026;27/07/2026;Se cambia el requisito
+H-087;P-104;P-104-R19;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Electrónica;26/04/2026;;
+H-088;P-104;P-104-R13;Hueco;Falta decir con qué se mide;Observación;Diseño mecánico;05/08/2026;18/08/2026;Se cambia el requisito
+H-089;P-104;P-104-R18;Duda técnica;El margen parece justo para el uso previsto;Corregir;Compras;26/07/2026;04/09/2026;Se cambia el requisito
+H-090;P-104;P-104-R20;Duda técnica;El margen parece justo para el uso previsto;Corregir;Diseño mecánico;23/05/2026;21/06/2026;Se cambia el diseño
+H-091;P-104;P-104-R14;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Diseño mecánico;12/07/2026;05/08/2026;Se cambia el diseño
+H-092;P-104;P-104-R04;Duda técnica;El margen parece justo para el uso previsto;Corregir;Software;29/04/2026;25/05/2026;Se acepta
+H-093;P-104;P-104-R05;Hueco;Falta decir con qué se mide;Bloquea;Software;13/05/2026;27/06/2026;Se cambia el diseño
+H-094;P-104;P-104-R12;Hueco;Falta decir con qué se mide;Corregir;Calidad;27/05/2026;05/07/2026;Se cambia el diseño
+H-095;P-104;P-104-R31;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Compras;11/09/2026;21/10/2026;Se acepta
+H-096;P-104;P-104-R34;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Diseño mecánico;09/08/2026;23/08/2026;Se acepta
+H-097;P-104;P-104-R15;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Calidad;25/07/2026;11/09/2026;Se cambia el requisito
+H-098;P-104;P-104-R05;Duda técnica;El margen parece justo para el uso previsto;Corregir;Compras;21/09/2026;05/10/2026;Se acepta
+H-099;P-104;P-104-R34;Hueco;Falta decir con qué se mide;Observación;Diseño mecánico;29/11/2026;11/12/2026;Se cambia el diseño
+H-100;P-104;P-104-R33;Hueco;Falta decir con qué se mide;Corregir;Compras;19/11/2026;22/11/2026;Se cambia el diseño
+H-101;P-105;P-105-R12;Hueco;Falta decir con qué se mide;Corregir;Calidad;25/05/2026;;
+H-102;P-105;P-105-R28;Hueco;Falta decir con qué se mide;Bloquea;Diseño mecánico;02/01/2026;;
+H-103;P-105;P-105-R13;Duda técnica;El margen parece justo para el uso previsto;Corregir;Compras;23/03/2026;;
+H-104;P-105;P-105-R14;Duda técnica;El margen parece justo para el uso previsto;Bloquea;Calidad;23/01/2026;;
+H-105;P-105;P-105-R05;Hueco;Falta decir con qué se mide;Corregir;Compras;21/01/2026;22/03/2026;Se cambia el requisito
+H-106;P-105;P-105-R13;Duda técnica;El margen parece justo para el uso previsto;Bloquea;Diseño mecánico;18/11/2026;;
+H-107;P-105;P-105-R04;Hueco;Falta decir con qué se mide;Corregir;Software;20/10/2026;;
+H-108;P-105;P-105-R23;Duda técnica;El margen parece justo para el uso previsto;Observación;Compras;16/05/2026;;
+H-109;P-105;P-105-R02;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Software;06/04/2026;;
+H-110;P-105;P-105-R32;Hueco;Falta decir con qué se mide;Observación;Software;11/05/2026;29/05/2026;Se cambia el requisito
+H-111;P-105;P-105-R06;Hueco;Falta decir con qué se mide;Corregir;Calidad;01/03/2026;;
+H-112;P-105;P-105-R03;Hueco;Falta decir con qué se mide;Observación;Compras;15/11/2026;;
+H-113;P-105;P-105-R01;Duda técnica;El margen parece justo para el uso previsto;Corregir;Electrónica;04/06/2026;;
+H-114;P-105;P-105-R29;Duda técnica;El margen parece justo para el uso previsto;Corregir;Diseño mecánico;16/11/2026;11/12/2026;Se cambia el diseño
+H-115;P-105;P-105-R25;Duda técnica;El margen parece justo para el uso previsto;Corregir;Diseño mecánico;09/06/2026;;
+H-116;P-105;P-105-R24;Hueco;Falta decir con qué se mide;Corregir;Software;21/07/2026;;
+H-117;P-105;P-105-R08;Duda técnica;El margen parece justo para el uso previsto;Observación;Diseño mecánico;27/08/2026;;
+H-118;P-105;P-105-R12;Hueco;Falta decir con qué se mide;Observación;Electrónica;02/05/2026;19/06/2026;Se acepta
+H-119;P-105;P-105-R04;Duda técnica;El margen parece justo para el uso previsto;Corregir;Diseño mecánico;03/10/2026;;
+H-120;P-105;P-105-R20;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Compras;14/07/2026;;
+H-121;P-105;P-105-R01;Hueco;Falta decir con qué se mide;Observación;Diseño mecánico;08/05/2026;04/07/2026;Se acepta
+H-122;P-105;P-105-R09;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Calidad;06/01/2026;;
+H-123;P-105;P-105-R24;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Compras;16/01/2026;23/02/2026;Se cambia el diseño
+H-124;P-105;P-105-R31;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Diseño mecánico;04/02/2026;04/04/2026;Se acepta
+H-125;P-105;P-105-R25;Duda técnica;El margen parece justo para el uso previsto;Observación;Diseño mecánico;21/02/2026;;
+H-126;P-106;P-106-R13;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Compras;07/06/2026;03/08/2026;Se cambia el diseño
+H-127;P-106;P-106-R21;Duda técnica;El margen parece justo para el uso previsto;Corregir;Software;08/04/2026;;
+H-128;P-106;P-106-R25;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Compras;06/08/2026;;
+H-129;P-106;P-106-R29;Hueco;Falta decir con qué se mide;Bloquea;Electrónica;21/02/2026;;
+H-130;P-106;P-106-R21;Hueco;Falta decir con qué se mide;Corregir;Compras;28/09/2026;;
+H-131;P-106;P-106-R18;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Software;23/07/2026;31/08/2026;Se cambia el diseño
+H-132;P-106;P-106-R22;Duda técnica;El margen parece justo para el uso previsto;Observación;Electrónica;17/06/2026;23/07/2026;Se cambia el diseño
+H-133;P-106;P-106-R06;Contradicción;El valor del plano y el del requisito no coinciden;Bloquea;Calidad;28/06/2026;;
+H-134;P-106;P-106-R05;Hueco;Falta decir con qué se mide;Observación;Calidad;19/08/2026;;
+H-135;P-106;P-106-R23;Hueco;Falta decir con qué se mide;Corregir;Software;30/05/2026;;
+H-136;P-106;P-106-R33;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Electrónica;29/09/2026;06/11/2026;Se acepta
+H-137;P-106;P-106-R29;Hueco;Falta decir con qué se mide;Observación;Compras;08/08/2026;;
+H-138;P-106;P-106-R21;Duda técnica;El margen parece justo para el uso previsto;Observación;Electrónica;21/06/2026;22/06/2026;Se cambia el diseño
+H-139;P-106;P-106-R18;Contradicción;El valor del plano y el del requisito no coinciden;Corregir;Calidad;17/10/2026;29/10/2026;Se cambia el requisito
+H-140;P-106;P-106-R05;Hueco;Falta decir con qué se mide;Observación;Calidad;17/09/2026;07/11/2026;Se cambia el requisito
+H-141;P-106;P-106-R31;Duda técnica;El margen parece justo para el uso previsto;Bloquea;Software;28/12/2025;09/01/2026;Se cambia el diseño
+H-142;P-106;P-106-R15;Hueco;Falta decir con qué se mide;Observación;Diseño mecánico;30/05/2026;;
+H-143;P-106;P-106-R32;Hueco;Falta decir con qué se mide;Bloquea;Compras;05/11/2026;06/12/2026;Se cambia el requisito
+H-144;P-106;P-106-R24;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Compras;15/01/2026;14/03/2026;Se acepta
+H-145;P-106;P-106-R04;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Compras;16/09/2026;;
+H-146;P-106;P-106-R13;Contradicción;El valor del plano y el del requisito no coinciden;Bloquea;Calidad;26/10/2026;11/12/2026;Se cambia el requisito
+H-147;P-106;P-106-R18;Hueco;Falta decir con qué se mide;Corregir;Compras;20/05/2026;18/06/2026;Se cambia el diseño
+H-148;P-106;P-106-R12;Contradicción;El valor del plano y el del requisito no coinciden;Observación;Diseño mecánico;22/06/2026;;
+H-149;P-106;P-106-R05;Hueco;Falta decir con qué se mide;Corregir;Compras;27/05/2026;;
+H-150;P-106;P-106-R19;Hueco;Falta decir con qué se mide;Observación;Electrónica;04/08/2026;24/09/2026;Se cambia el diseño
