@@ -110,12 +110,12 @@ erDiagram
 
 | Pantalla | Qué contesta | Acción principal |
 |---|---|---|
-| Productos | ¿Cómo va cada uno? | Entrar en un producto |
 | Requisitos | ¿Qué falta por comprobar? | Filtrar por cobertura y por origen |
 | Ficha de un requisito | ¿Con qué se comprueba y qué salió? | Asignar un ensayo y anotar el resultado |
 | Revisión | ¿Qué hay que decidir? | Decidir un hallazgo |
+| Productos, en la tercera entrega | ¿Cómo va cada uno? | Entrar en un producto |
 
-Se diseñan en Claude Design y se guardan en `docs/pantallas/` antes de programarlas.
+Las tres primeras están diseñadas en `docs/pantallas/`, hechas con Claude Design.
 
 ## La API
 

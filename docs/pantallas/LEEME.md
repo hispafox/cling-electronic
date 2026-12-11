@@ -1,0 +1,11 @@
+# Las pantallas
+
+Tres pantallas diseñadas en Claude Design con los datos de `datos/matriz.csv` y `revisiones/diseno.md`. Son la referencia de las tareas T-03, T-04 y T-06.
+
+| Pantalla | Imagen | Para copiar medidas y colores |
+|---|---|---|
+| Requisitos, con su recuento y sus filtros | `1-requisitos.png` | `1-requisitos.html` |
+| Ficha de un requisito | `2-ficha.png` | `2-ficha.html` |
+| Revisión y decisión de los hallazgos | `3-revision.png` | `3-revision.html` |
+
+El HTML enseña el aspecto y no hace nada: los filtros y los botones se programan en React. Si el diseño y la especificación no coinciden, manda la especificación.
