@@ -1,0 +1,25 @@
+# Laboratorios
+
+Diez prácticas sobre el mismo proyecto, una línea ficticia de electrodomésticos. Cada una parte de ficheros preparados, así que puedes hacer la siguiente aunque no hayas acabado la anterior.
+
+| N.º | Laboratorio | Día | Min | Qué necesitas | Qué te llevas |
+|---|---|---|---|---|---|
+| 1 | De dos documentos a los requisitos | Viernes | 15 | Claude, también gratuito | Un Word con los requisitos |
+| 2 | La matriz de trazabilidad | Viernes | 15 | Claude, también gratuito | Un Excel que enseña lo que falta |
+| 3 | Las normas y tu primera habilidad | Viernes | 20 | Claude Code | Un informe de revisión en Word |
+| 4 | Un equipo de revisores | Viernes | 20 | Claude Code | El efecto de un cambio, visto por tres especialistas |
+| 5 | Las pantallas, en Claude Design | Viernes | 20 | Claude, también gratuito | El diseño de una aplicación propia |
+| 6 | De la especificación a los issues | Lunes | 20 | Claude Code y GitHub | Siete tareas que se pueden comprobar |
+| 7 | El servidor: reglas e importación | Lunes | 40 | Claude Code y .NET 10 | Los requisitos guardados en una base de datos |
+| 8 | La pantalla y la ficha | Lunes | 40 | Claude Code, .NET 10 y Node | La aplicación funcionando |
+| 9 | Dos tareas a la vez | Martes | 40 | Claude Code | El Excel y los hallazgos, desde la aplicación |
+| 10 | Poner a prueba al revisor | Martes | 25 | Claude Code | La seguridad de que tu revisión sirve |
+
+**Una norma para todos:** solo datos inventados. Nada de planos, clientes ni nombres reales.
+
+## La cuenta que pide cada uno
+
+- **1, 2 y 5:** cualquiera, también la gratuita.
+- **3, 4 y del 6 al 10:** usan Claude Code, que pide un plan de pago.
+
+**Nadie se queda parado por la cuenta.** Si la tuya no llega, sigue la demostración con la misma hoja y marca las comprobaciones sobre lo que se ve en pantalla. Las peticiones están escritas enteras para que repitas el laboratorio el día que la tengas.

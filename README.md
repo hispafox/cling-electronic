@@ -9,6 +9,7 @@ Repositorio de práctica para trabajar con Claude Code en un proyecto de ingenie
 | `docs/` | El diseño base y el escandallo, en texto para que Claude los lea |
 | `datos/` | La matriz que une cada requisito con su ensayo |
 | `datos/ejemplo/` | Seis proyectos inventados, con sus requisitos, ensayos, piezas y hallazgos |
+| `labs/` | Diez laboratorios, del primer documento a la aplicación terminada |
 | `scripts/` | El programa que crea los datos de ejemplo |
 
 ## Una rama por paso
@@ -22,5 +23,8 @@ Cada rama trae hecho lo que se construye en ese paso. Si te quedas atrás, cambi
 | `paso-2-documentos` | Dos habilidades: la matriz en Excel y el informe en Word |
 | `paso-3-equipo` | Tres revisores y la habilidad que los coordina |
 | `paso-4-especificacion` | El análisis de la aplicación, su especificación, sus tareas y el equipo que la construye |
+| `paso-5-servidor` | El servidor en .NET: datos, reglas e importación |
+| `paso-6-pantallas` | La lista y la ficha, en React |
+| `paso-7-documentos` | Los hallazgos, el Excel y el Word desde la aplicación |
 
 El diseño es material de formación. Antes de fabricar nada lo revisa una persona cualificada y lo ensaya un laboratorio.
