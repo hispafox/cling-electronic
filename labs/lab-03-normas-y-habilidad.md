@@ -27,6 +27,7 @@ Hasta ahora has explicado lo mismo en cada conversación. Aquí lo escribes una 
    | `docs/img/esquema.png` | El esquema eléctrico de la sección 5 |
    | `docs/img/bloques.png` | El diagrama de bloques de la sección 4 |
    | `datos/matriz.csv` | 15 requisitos con su ensayo y su estado |
+   | `.claude/skills/` | Cuatro habilidades de Anthropic, `docx`, `pdf`, `pptx` y `xlsx`, para crear esos ficheros |
 
 3. Ábrela con Claude Code.
 
