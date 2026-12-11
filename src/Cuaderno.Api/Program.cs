@@ -1,6 +1,8 @@
 using System.Text.Json.Serialization;
 using Cuaderno;
 using Microsoft.EntityFrameworkCore;
+using Scalar.AspNetCore;
+using Serilog;
 
 var constructor = WebApplication.CreateBuilder(args);
 
@@ -13,6 +15,12 @@ constructor.Services.AddDbContext<BaseDeDatos>((servicios, opciones) =>
     opciones.UseSqlite(servicios.GetRequiredService<IConfiguration>().GetConnectionString("Cuaderno")));
 constructor.Services.ConfigureHttpJsonOptions(opciones =>
     opciones.SerializerOptions.Converters.Add(new JsonStringEnumConverter(allowIntegerValues: false)));
+constructor.Services.AddOpenApi();
+constructor.Services.AddHealthChecks().AddDbContextCheck<BaseDeDatos>();
+// Qué se apunta y dónde está en «Serilog», en appsettings.json.
+constructor.Services.AddSerilog((servicios, registro) => registro
+    .ReadFrom.Configuration(servicios.GetRequiredService<IConfiguration>())
+    .ReadFrom.Services(servicios));
 
 var aplicacion = constructor.Build();
 
@@ -23,8 +31,17 @@ using (var ambito = aplicacion.Services.CreateScope())
     await CargaDeEjemplo.Aplicar(datos);
 }
 
+// Va primero para apuntar la respuesta que sale de verdad, también la de un error.
+aplicacion.UseSerilogRequestLogging();
 aplicacion.UseExceptionHandler();
 aplicacion.UseStatusCodePages();
+
+aplicacion.MapHealthChecks("/health");
+if (aplicacion.Environment.IsDevelopment())
+{
+    aplicacion.MapOpenApi();
+    aplicacion.MapScalarApiReference(opciones => opciones.WithTitle("Cuaderno de proyecto"));
+}
 
 aplicacion.MapearProyectos();
 aplicacion.MapearRequisitos();

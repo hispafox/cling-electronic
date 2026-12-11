@@ -19,7 +19,9 @@ public static class ProyectosRutas
     {
         rutas.MapGet("/api/proyectos", async (BaseDeDatos datos) =>
             (await datos.Proyectos.AsNoTracking().Include(p => p.Requisitos).OrderBy(p => p.Codigo).ToListAsync())
-            .Select(p => new ProyectoEnLista(p.Codigo, p.Nombre, p.Fase, Recuento.De(p.Requisitos))));
+            .Select(p => new ProyectoEnLista(p.Codigo, p.Nombre, p.Fase, Recuento.De(p.Requisitos))))
+            .WithTags("Proyectos")
+            .WithSummary("Los productos, con su recuento");
 
         rutas.MapPost("/api/proyectos/{codigo}/importar", async (string codigo, HttpRequest peticion, BaseDeDatos datos) =>
         {
@@ -31,6 +33,12 @@ public static class ProyectosRutas
             proyecto.Requisitos.AddRange(ImportarMatriz.Leer(texto, proyecto.Requisitos.Select(r => r.Numero)));
             await datos.SaveChangesAsync();
             return Results.Ok(Recuento.De(proyecto.Requisitos));
-        });
+        })
+            .WithTags("Proyectos")
+            .WithSummary("Importar la matriz en CSV: entran todas las líneas o ninguna")
+            .Accepts<string>("text/csv")
+            .Produces<Recuento>()
+            .ProducesProblem(StatusCodes.Status400BadRequest)
+            .ProducesProblem(StatusCodes.Status404NotFound);
     }
 }
