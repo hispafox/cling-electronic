@@ -24,7 +24,7 @@ describe('la ficha', () => {
     expect(await screen.findByRole('heading', { level: 1 })).toHaveTextContent('R-08 · Ningún ciclo pasa de 240 s');
     expect(screen.getByRole('link', { name: 'Ficha' })).toHaveAttribute('aria-current', 'page');
     expect(screen.getByRole('row', { name: /Funcionamiento anormal Sin hacer Pendiente Sin adjuntar/ })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /H-04 El nivel 7 con pan grande/ })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /H-04 El nivel 7 con pan grande/ })).toHaveAttribute('href', '/revision?hallazgo=H-04');
     expect(screen.getByRole('radio', { name: 'Parcial' })).toBeChecked();
     expect(screen.getByLabelText('Qué falta')).toHaveValue('Falta probar el nivel 7 con pan grande');
   });

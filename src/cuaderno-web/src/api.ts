@@ -1,6 +1,7 @@
 export type Cobertura = 'ConEnsayo' | 'Parcial' | 'SinEnsayo';
 export type Resultado = 'Pendiente' | 'Cumple' | 'NoCumple';
 export type Gravedad = 'Bloquea' | 'Corregir' | 'Observacion';
+export type Tipo = 'Contradiccion' | 'Hueco' | 'DudaTecnica';
 
 export interface Recuento {
   total: number;
@@ -46,10 +47,26 @@ export interface Hallazgo {
   id: number;
   numero: string;
   frase: string;
+  tipo: Tipo;
   gravedad: Gravedad;
+  donde: string;
+  queSeVe: string;
+  pregunta: string;
+  requisito: string | null;
   decision: string | null;
   decididoPor: string | null;
   decididoEl: string | null;
+}
+
+/** Como sale del formulario: lo que no se ha elegido va vacío, y el servidor dice qué falta. */
+export interface HallazgoNuevo {
+  frase: string;
+  tipo: Tipo | null;
+  gravedad: Gravedad | null;
+  donde: string;
+  queSeVe: string;
+  pregunta: string;
+  requisito: string;
 }
 
 export interface Ficha {
@@ -112,3 +129,9 @@ export const anotarEnsayo = (id: number, anotado: Pick<Ensayo, 'resultado' | 'fe
   pedir<Ficha>(`/ensayos/${id}`, conCuerpo('PUT', anotado));
 
 export const listarHallazgos = (codigo: string) => pedir<Hallazgo[]>(`/proyectos/${codigo}/hallazgos`);
+
+export const apuntarHallazgo = (codigo: string, nuevo: HallazgoNuevo) =>
+  pedir<Hallazgo>(`/proyectos/${codigo}/hallazgos`, conCuerpo('POST', nuevo));
+
+export const decidirHallazgo = (id: number, decision: string, persona: string) =>
+  pedir<Hallazgo>(`/hallazgos/${id}/decision`, conCuerpo('PUT', { decision, persona }));

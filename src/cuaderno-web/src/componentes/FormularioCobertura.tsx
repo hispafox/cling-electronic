@@ -39,8 +39,10 @@ export default function FormularioCobertura({ codigo, ficha, alGuardar }: Propie
         ))}
       </fieldset>
       <div>
-        <label htmlFor="falta">Qué falta</label>
-        <textarea id="falta" rows={3} value={queFalta} onChange={(e) => setQueFalta(e.target.value)} aria-describedby="ayuda-falta" />
+        <label className="campo">
+          Qué falta
+          <textarea rows={3} value={queFalta} onChange={(e) => setQueFalta(e.target.value)} aria-describedby="ayuda-falta" />
+        </label>
         <p id="ayuda-falta" className="ayuda">
           Hace falta en los requisitos parciales.
         </p>

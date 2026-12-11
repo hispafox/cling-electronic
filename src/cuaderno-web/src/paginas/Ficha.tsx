@@ -52,7 +52,7 @@ export default function Ficha({ codigo }: { codigo: string }) {
           <h2>Hallazgos abiertos</h2>
           {ficha.hallazgosAbiertos.length === 0 && <p className="suave">No hay ninguno que afecte a este requisito.</p>}
           {ficha.hallazgosAbiertos.map((h) => (
-            <Link key={h.id} to="/revision" className="hallazgo">
+            <Link key={h.id} to={`/revision?hallazgo=${h.numero}`} className="hallazgo">
               <span className="numero">{h.numero}</span> <span className="frase">{h.frase}</span>{' '}
               <Etiqueta valor={h.gravedad} />
             </Link>

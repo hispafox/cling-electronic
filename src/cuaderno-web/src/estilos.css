@@ -335,6 +335,10 @@ tbody th.numero {
   font-weight: 600;
 }
 
+tr.elegida > * {
+  background: #e6f0f4;
+}
+
 /* Etiquetas de cobertura y de gravedad */
 
 .etiqueta {
@@ -412,6 +416,38 @@ dd {
   align-items: center;
 }
 
+/* Detalle de un hallazgo */
+
+.detalle dl {
+  display: flex;
+  flex-direction: column;
+}
+
+.detalle dt {
+  font-weight: 600;
+}
+
+.detalle dd {
+  font-weight: 400;
+}
+
+.detalle dd.pregunta {
+  font-weight: 600;
+}
+
+.detalle form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.campo > * {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  font-weight: 400;
+}
+
 .panel fieldset {
   display: flex;
   flex-direction: column;
@@ -441,12 +477,6 @@ dd {
   accent-color: var(--principal);
 }
 
-.panel textarea {
-  display: block;
-  width: 100%;
-  margin-top: 6px;
-}
-
 .formulario {
   display: flex;
   flex-direction: column;
@@ -455,13 +485,6 @@ dd {
   border: 1px solid var(--linea);
   border-radius: 6px;
   background: var(--fondo);
-}
-
-.formulario label > * {
-  display: block;
-  width: 100%;
-  margin-top: 6px;
-  font-weight: 400;
 }
 
 .hallazgo {

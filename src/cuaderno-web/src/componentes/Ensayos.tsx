@@ -96,7 +96,7 @@ function EnsayoNuevo({ codigo, numero, alGuardar, alCancelar }: DeFormulario & {
   return (
     <form className="formulario" onSubmit={guardar}>
       <h3>Ensayo nuevo</h3>
-      <label>
+      <label className="campo">
         Cómo se hace
         <input autoFocus value={metodo} onChange={(e) => setMetodo(e.target.value)} />
       </label>
@@ -120,7 +120,7 @@ function AnotarResultado({ ensayo, alGuardar, alCancelar }: DeFormulario & { ens
   return (
     <form className="formulario" onSubmit={guardar}>
       <h3>{ensayo.metodo}</h3>
-      <label>
+      <label className="campo">
         Resultado
         <select autoFocus value={resultado} onChange={(e) => setResultado(e.target.value as Resultado)}>
           <option value="Pendiente">{TEXTO.Pendiente}</option>
@@ -128,11 +128,11 @@ function AnotarResultado({ ensayo, alGuardar, alCancelar }: DeFormulario & { ens
           <option value="NoCumple">{TEXTO.NoCumple}</option>
         </select>
       </label>
-      <label>
+      <label className="campo">
         Fecha
         <input type="date" value={dia} onChange={(e) => setDia(e.target.value)} />
       </label>
-      <label>
+      <label className="campo">
         Evidencia, como texto o como enlace
         <input value={evidencia} onChange={(e) => setEvidencia(e.target.value)} />
       </label>

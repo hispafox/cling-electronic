@@ -22,4 +22,15 @@ public class Hallazgo
     public string? Decision { get; private set; }
     public string? DecididoPor { get; private set; }
     public DateTimeOffset? DecididoEl { get; private set; }
+
+    /// <summary>RN-05. Una decisión lleva siempre quién la toma y cuándo.</summary>
+    public void Decidir(string? decision, string? persona, DateTimeOffset ahora)
+    {
+        if (string.IsNullOrWhiteSpace(decision)) throw new ReglaIncumplida("Elige una decisión.");
+        if (string.IsNullOrWhiteSpace(persona)) throw new ReglaIncumplida("Escribe quién toma la decisión.");
+
+        Decision = decision.Trim();
+        DecididoPor = persona.Trim();
+        DecididoEl = ahora;
+    }
 }

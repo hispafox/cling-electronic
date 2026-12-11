@@ -1,6 +1,6 @@
-import type { Cobertura, Gravedad, Resultado } from './api';
+import type { Cobertura, Gravedad, Resultado, Tipo } from './api';
 
-export const TEXTO: Record<Cobertura | Resultado | Gravedad, string> = {
+export const TEXTO: Record<Cobertura | Resultado | Gravedad | Tipo, string> = {
   ConEnsayo: 'Con ensayo',
   Parcial: 'Parcial',
   SinEnsayo: 'Sin ensayo',
@@ -10,6 +10,9 @@ export const TEXTO: Record<Cobertura | Resultado | Gravedad, string> = {
   Bloquea: 'Bloquea',
   Corregir: 'Corregir',
   Observacion: 'Observación',
+  Contradiccion: 'Contradicción',
+  Hueco: 'Hueco',
+  DudaTecnica: 'Duda técnica',
 };
 
 const formato = new Intl.DateTimeFormat('es-ES', { day: '2-digit', month: '2-digit', year: 'numeric' });
