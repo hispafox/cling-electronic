@@ -18,6 +18,8 @@ Tienes el diseño de una tostadora y la lista de sus piezas. Falta el paso de an
 | `CLING-diseno-base.docx` | 11 secciones. Las que más mirarás: 2.1 (datos eléctricos), 2.2 (funciones), 6.3 (control), 7 (protecciones) y 10 (ensayos) |
 | `CLING-escandallo.docx` | 4 secciones. La 1 trae las seis piezas con precio |
 
+Los dos están en la carpeta [`material/`](https://github.com/hispafox/cling-electronic/tree/main/material) del repositorio. Ábrelos en GitHub y descárgalos con el botón «Download raw file».
+
 | Sale | Qué lleva |
 |---|---|
 | `requisitos-v1.docx` | Una tabla con número, qué tiene que cumplir, de dónde sale y sección, y una lista de preguntas para el equipo |
