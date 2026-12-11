@@ -20,6 +20,8 @@ flowchart LR
 
 ## 1. Catálogo
 
+Con un ejemplo de cada una, en `GUIA-AGENTES-Y-SKILLS.md`.
+
 Hay dos familias: las que hacen el trabajo de ingeniería y las que construyen la aplicación. Las primeras, proceso a proceso, están en `PROCESOS-DE-INGENIERIA.md`.
 
 ### Para el trabajo de ingeniería

@@ -19,7 +19,7 @@
 | `revisor-mecanico` | Piezas móviles, materiales y calor | No | Cambia la mecánica |
 | `revisor-calidad` | Requisitos, ensayos y evidencias | No | Antes de cerrar una versión |
 
-Cómo está montado y por qué: `ARQUITECTURA-AGENTES.md`. Las habilidades, con lo que lee y deja cada una: `skills-orquestacion.md`. Los procesos de ingeniería, de los requisitos a las entregas: `PROCESOS-DE-INGENIERIA.md`. Cuándo hace falta el equipo entero: `orquestacion/rutas.md`.
+Un ejemplo de uso de cada agente y cada habilidad: `GUIA-AGENTES-Y-SKILLS.md`. Cómo está montado y por qué: `ARQUITECTURA-AGENTES.md`. Las habilidades, con lo que lee y deja cada una: `skills-orquestacion.md`. Los procesos de ingeniería, de los requisitos a las entregas: `PROCESOS-DE-INGENIERIA.md`. Cuándo hace falta el equipo entero: `orquestacion/rutas.md`.
 
 ## Lo que decide una persona
 
