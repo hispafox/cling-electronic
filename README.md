@@ -7,6 +7,7 @@ Repositorio de práctica para trabajar con Claude Code en un proyecto de ingenie
 | Carpeta | Contenido |
 |---|---|
 | `docs/` | El diseño base y el escandallo, en texto para que Claude los lea |
+| `material/` | El diseño base y el escandallo en Word, y los datos de ejemplo en Excel, para los laboratorios 1 y 2 |
 | `datos/` | La matriz que une cada requisito con su ensayo |
 | `datos/ejemplo/` | Seis proyectos inventados, con sus requisitos, ensayos, piezas y hallazgos |
 | `.claude/skills/` | Las habilidades de Anthropic para Word, Excel, PowerPoint y PDF. Su origen y su licencia, en `TERCEROS.md` |
