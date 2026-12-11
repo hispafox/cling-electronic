@@ -82,6 +82,18 @@ describe('los ensayos', () => {
   });
 });
 
+describe('un dato que el servidor no entiende', () => {
+  it('se avisa aunque el rechazo venga sin motivo', async () => {
+    responder({ [`GET ${R08}`]: r08, 'PUT /api/ensayos/7': () => new Response('', { status: 400 }) });
+    abrir('/requisitos/R-08');
+
+    await userEvent.click(await screen.findByRole('button', { name: /Anotar el resultado/ }));
+    await userEvent.click(screen.getByRole('button', { name: 'Guardar resultado' }));
+
+    expect(await screen.findByRole('alert')).toHaveTextContent('El servidor no entiende alguno de los datos. Revísalos.');
+  });
+});
+
 describe('la cobertura', () => {
   it('si el servidor no deja guardar, enseña su motivo y no pierde lo escrito', async () => {
     const motivo = 'R-08 es parcial: escribe qué falta para completarlo.';

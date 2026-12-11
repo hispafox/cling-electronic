@@ -148,7 +148,9 @@ pruebas/Cuaderno.Pruebas/  pruebas del servidor con xUnit
 | API mínima, con una carpeta por función | Son doce rutas y se leen de un vistazo | Capas separadas en proyectos |
 | SQLite con EF Core y migraciones | Es un fichero: se copia y se prueba sin instalar nada | Un servidor de base de datos, hasta que la usen varios equipos |
 | Las reglas, en las clases del dominio | Se prueban sin base de datos ni pantalla | Ponerlas en las rutas o en React |
+| CsvHelper para leer la matriz | Entiende las comillas y dice en qué línea está el error | Partir cada línea por el punto y coma |
 | ClosedXML para el Excel y Open XML SDK para el Word | Funcionan en el servidor, sin tener Office instalado | Automatizar Word y Excel |
+| React Router para ir de una pantalla a otra | Cada ficha tiene su dirección y se puede enlazar | Guardar la pantalla abierta en una variable |
 | La pantalla no repite las reglas | El servidor contesta con el motivo y la pantalla lo enseña | Validar dos veces |
 
 ## Qué se prueba

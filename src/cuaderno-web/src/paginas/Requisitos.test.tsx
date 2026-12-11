@@ -129,4 +129,11 @@ describe('mientras carga y si falla', () => {
     expect(await screen.findByRole('alert')).toHaveTextContent('El servidor no contesta. Comprueba que está arrancado.');
     expect(screen.queryByRole('status')).not.toBeInTheDocument();
   });
+
+  it('si la lista no llega, también', async () => {
+    responder({});
+    abrir('/requisitos');
+
+    expect(await screen.findByRole('alert')).toHaveTextContent('El servidor no contesta. Comprueba que está arrancado.');
+  });
 });

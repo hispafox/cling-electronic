@@ -73,5 +73,6 @@ public class ImportarMatrizPruebas
         var error = Assert.Throws<ReglaIncumplida>(() => ImportarMatriz.Leer("Requisito;Estado\r\nR-01;Sin ensayo", []));
 
         Assert.StartsWith("Línea 1: faltan las columnas Qué tiene que cumplir, De dónde sale", error.Message);
+        Assert.Contains("CSV UTF-8", error.Message);
     }
 }
