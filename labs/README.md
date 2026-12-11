@@ -43,7 +43,7 @@ Se parte de cero: los laboratorios 1, 2 y 5 no necesitan carpeta, y el 3 empieza
 
 | Laboratorio | Lo mínimo que tiene que haber |
 |---|---|
-| 1 y 2 | Los dos documentos en Word: el diseño base y el escandallo |
+| 1 y 2 | Los dos documentos en Word, el diseño base y el escandallo, y para el 2 también el Excel de datos. Están en [`material/`](https://github.com/hispafox/cling-electronic/tree/main/material) |
 | 3 | Una carpeta nueva con `docs/diseno.md`, `docs/escandallo.md`, `docs/img/`, `datos/matriz.csv` y `.claude/skills/`, con `docx`, `pdf`, `pptx` y `xlsx` |
 | 4 | La carpeta del laboratorio 3 |
 | 5 | Nada |
