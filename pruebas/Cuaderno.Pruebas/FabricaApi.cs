@@ -21,6 +21,7 @@ public class FabricaApi : WebApplicationFactory<Program>
     protected override void ConfigureWebHost(IWebHostBuilder constructor)
     {
         constructor.UseSetting("ConnectionStrings:Cuaderno", $"Data Source={fichero}");
+        constructor.UseSetting("Cartera", "");
         constructor.ConfigureTestServices(servicios => servicios.AddSingleton<TimeProvider>(Reloj));
     }
 

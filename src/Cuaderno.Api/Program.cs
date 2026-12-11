@@ -21,6 +21,9 @@ using (var ambito = aplicacion.Services.CreateScope())
     var datos = ambito.ServiceProvider.GetRequiredService<BaseDeDatos>();
     await datos.Database.MigrateAsync();
     await CargaDeEjemplo.Aplicar(datos);
+    // Con «Cartera» vacía en la configuración, la aplicación arranca solo con el P-101.
+    if (aplicacion.Configuration["Cartera"] is { Length: > 0 } cartera)
+        await CargaDeCartera.Aplicar(datos, Path.Combine(AppContext.BaseDirectory, cartera));
 }
 
 aplicacion.UseExceptionHandler();

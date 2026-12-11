@@ -14,7 +14,7 @@ const numeros = () =>
 describe('la lista de requisitos', () => {
   it('enseña el recuento del proyecto y una fila por requisito, con su enlace a la ficha', async () => {
     responder({ [LISTA]: todos });
-    abrir('/');
+    abrir('/P-101/requisitos');
 
     const recuento = await screen.findByRole('group', { name: 'Filtrar por cobertura' });
     expect(within(recuento).getAllByRole('button').map((boton) => boton.textContent)).toEqual([
@@ -24,14 +24,14 @@ describe('la lista de requisitos', () => {
       '4 Sin ensayo',
     ]);
     const fila = screen.getByRole('row', { name: /900 W con las dos caras/ });
-    expect(within(fila).getByRole('link', { name: 'R-07' })).toHaveAttribute('href', '/requisitos/R-07');
+    expect(within(fila).getByRole('link', { name: 'R-07' })).toHaveAttribute('href', '/P-101/requisitos/R-07');
     expect(within(fila).getByText('Con ensayo')).toBeInTheDocument();
     expect(within(fila).getByText('Pendiente')).toBeInTheDocument();
   });
 
   it('deja descargar la matriz en Excel', async () => {
     responder({ [LISTA]: todos });
-    abrir('/requisitos');
+    abrir('/P-101/requisitos');
 
     expect(await screen.findByRole('link', { name: 'Descargar Excel' })).toHaveAttribute(
       'href',
@@ -41,7 +41,7 @@ describe('la lista de requisitos', () => {
 
   it('al pulsar «Sin ensayo» quedan R-05, R-06, R-11 y R-14', async () => {
     responder({ [LISTA]: todos, [`${LISTA}cobertura=SinEnsayo`]: listaDe(sinEnsayo) });
-    abrir('/requisitos');
+    abrir('/P-101/requisitos');
 
     await userEvent.click(await screen.findByRole('button', { name: '4 Sin ensayo' }));
 
@@ -57,7 +57,7 @@ describe('la lista de requisitos', () => {
       [`${LISTA}cobertura=SinEnsayo`]: listaDe(sinEnsayo),
       [`${LISTA}cobertura=SinEnsayo&origen=Seguridad`]: listaDe(sinEnsayo.slice(2)),
     });
-    abrir('/requisitos');
+    abrir('/P-101/requisitos');
 
     await userEvent.click(await screen.findByRole('button', { name: '4 Sin ensayo' }));
     await userEvent.selectOptions(screen.getByLabelText('De dónde sale'), 'Seguridad');
@@ -70,7 +70,7 @@ describe('la lista de requisitos', () => {
 describe('sin requisitos', () => {
   it('explica cómo importar la matriz', async () => {
     responder({ [LISTA]: listaVacia });
-    abrir('/requisitos');
+    abrir('/P-101/requisitos');
 
     expect(await screen.findByRole('heading', { name: 'Todavía no hay requisitos' })).toBeInTheDocument();
     expect(screen.getByText(/Pulsa «Importar matriz» y elige el fichero CSV/)).toBeInTheDocument();
@@ -87,7 +87,7 @@ describe('sin requisitos', () => {
         return Response.json(todos.recuento);
       },
     });
-    abrir('/requisitos');
+    abrir('/P-101/requisitos');
     await screen.findByRole('heading', { name: 'Todavía no hay requisitos' });
 
     await userEvent.upload(screen.getByLabelText('Matriz en CSV'), matriz);
@@ -105,7 +105,7 @@ describe('sin requisitos', () => {
       [LISTA]: listaVacia,
       'POST /api/proyectos/P-101/importar': rechazo('Línea 9: R-08 tiene un estado que no existe: «A medias».'),
     });
-    abrir('/requisitos');
+    abrir('/P-101/requisitos');
     await screen.findByRole('heading', { name: 'Todavía no hay requisitos' });
 
     await userEvent.upload(screen.getByLabelText('Matriz en CSV'), matriz);
@@ -117,14 +117,14 @@ describe('sin requisitos', () => {
 describe('mientras carga y si falla', () => {
   it('avisa de que está cargando', () => {
     responder({});
-    abrir('/requisitos');
+    abrir('/P-101/requisitos');
 
     expect(screen.getByRole('status')).toHaveTextContent('Cargando el proyecto…');
   });
 
   it('si el servidor está apagado, lo dice', async () => {
     responder({ 'GET /api/proyectos': undefined });
-    abrir('/requisitos');
+    abrir('/P-101/requisitos');
 
     expect(await screen.findByRole('alert')).toHaveTextContent('El servidor no contesta. Comprueba que está arrancado.');
     expect(screen.queryByRole('status')).not.toBeInTheDocument();
@@ -132,7 +132,7 @@ describe('mientras carga y si falla', () => {
 
   it('si la lista no llega, también', async () => {
     responder({});
-    abrir('/requisitos');
+    abrir('/P-101/requisitos');
 
     expect(await screen.findByRole('alert')).toHaveTextContent('El servidor no contesta. Comprueba que está arrancado.');
   });

@@ -13,6 +13,10 @@ export interface Recuento {
 export interface Proyecto {
   codigo: string;
   nombre: string;
+  fase: string;
+  recuento: Recuento;
+  noCumplen: number;
+  bloquean: number;
 }
 
 export interface RequisitoEnLista {

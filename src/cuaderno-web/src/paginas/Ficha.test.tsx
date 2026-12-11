@@ -19,19 +19,19 @@ const enviado = (peticiones: ReturnType<typeof responder>, metodo: string) =>
 describe('la ficha', () => {
   it('enseña el requisito, sus ensayos y sus hallazgos abiertos', async () => {
     responder({ [`GET ${R08}`]: r08 });
-    abrir('/requisitos/R-08');
+    abrir('/P-101/requisitos/R-08');
 
     expect(await screen.findByRole('heading', { level: 1 })).toHaveTextContent('R-08 · Ningún ciclo pasa de 240 s');
     expect(screen.getByRole('link', { name: 'Ficha' })).toHaveAttribute('aria-current', 'page');
     expect(screen.getByRole('row', { name: /Funcionamiento anormal Sin hacer Pendiente Sin adjuntar/ })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /H-04 El nivel 7 con pan grande/ })).toHaveAttribute('href', '/revision?hallazgo=H-04');
+    expect(screen.getByRole('link', { name: /H-04 El nivel 7 con pan grande/ })).toHaveAttribute('href', '/P-101/revision?hallazgo=H-04');
     expect(screen.getByRole('radio', { name: 'Parcial' })).toBeChecked();
     expect(screen.getByLabelText('Qué falta')).toHaveValue('Falta probar el nivel 7 con pan grande');
   });
 
   it('un requisito que no existe lo dice', async () => {
     responder({ 'GET /api/proyectos/P-101/requisitos/R-99': () => new Response('', { status: 404 }) });
-    abrir('/requisitos/R-99');
+    abrir('/P-101/requisitos/R-99');
 
     expect(await screen.findByRole('alert')).toHaveTextContent('R-99: No está en este proyecto.');
   });
@@ -44,7 +44,7 @@ describe('los ensayos', () => {
       [`GET ${R08}`]: r08,
       [`POST ${R08}/ensayos`]: { ...r08, ensayos: [...r08.ensayos, nuevo] },
     });
-    abrir('/requisitos/R-08');
+    abrir('/P-101/requisitos/R-08');
 
     await userEvent.click(await screen.findByRole('button', { name: 'Añadir ensayo' }));
     await userEvent.type(screen.getByLabelText('Cómo se hace'), 'Nivel 7 con pan grande');
@@ -58,7 +58,7 @@ describe('los ensayos', () => {
   it('al anotar el resultado cambia el del requisito, y una evidencia con dirección se puede abrir', async () => {
     const enlace = 'https://ejemplo.test/acta-12';
     const peticiones = responder({ [`GET ${R08}`]: r08, 'PUT /api/ensayos/7': anotada(enlace) });
-    abrir('/requisitos/R-08');
+    abrir('/P-101/requisitos/R-08');
 
     await userEvent.click(await screen.findByRole('button', { name: /Anotar el resultado/ }));
     await userEvent.selectOptions(screen.getByLabelText('Resultado'), 'No cumple');
@@ -75,7 +75,7 @@ describe('los ensayos', () => {
 
   it('una evidencia escrita se queda como texto', async () => {
     responder({ [`GET ${R08}`]: anotada('Acta 12, en el archivo') });
-    abrir('/requisitos/R-08');
+    abrir('/P-101/requisitos/R-08');
 
     expect(await screen.findByText('Acta 12, en el archivo')).toBeInTheDocument();
     expect(screen.queryByRole('link', { name: /Acta 12/ })).not.toBeInTheDocument();
@@ -85,7 +85,7 @@ describe('los ensayos', () => {
 describe('un dato que el servidor no entiende', () => {
   it('se avisa aunque el rechazo venga sin motivo', async () => {
     responder({ [`GET ${R08}`]: r08, 'PUT /api/ensayos/7': () => new Response('', { status: 400 }) });
-    abrir('/requisitos/R-08');
+    abrir('/P-101/requisitos/R-08');
 
     await userEvent.click(await screen.findByRole('button', { name: /Anotar el resultado/ }));
     await userEvent.click(screen.getByRole('button', { name: 'Guardar resultado' }));
@@ -98,7 +98,7 @@ describe('la cobertura', () => {
   it('si el servidor no deja guardar, enseña su motivo y no pierde lo escrito', async () => {
     const motivo = 'R-08 es parcial: escribe qué falta para completarlo.';
     const peticiones = responder({ [`GET ${R08}`]: r08, [`PUT ${R08}`]: rechazo(motivo) });
-    abrir('/requisitos/R-08');
+    abrir('/P-101/requisitos/R-08');
 
     await userEvent.clear(await screen.findByLabelText('Qué falta'));
     await userEvent.click(screen.getByRole('button', { name: 'Guardar cambios' }));
@@ -111,7 +111,7 @@ describe('la cobertura', () => {
 
   it('al guardar cambia la etiqueta de la ficha', async () => {
     responder({ [`GET ${R08}`]: r08, [`PUT ${R08}`]: { ...r08, cobertura: 'ConEnsayo' } });
-    abrir('/requisitos/R-08');
+    abrir('/P-101/requisitos/R-08');
 
     await userEvent.click(await screen.findByRole('radio', { name: 'Con ensayo' }));
     await userEvent.click(screen.getByRole('button', { name: 'Guardar cambios' }));

@@ -21,7 +21,7 @@ const decidido: Hallazgo = {
 describe('la lista de hallazgos', () => {
   it('enseña cada hallazgo en el orden del servidor, con su decisión si la tiene', async () => {
     responder({ [LISTA]: [h04, decidido] });
-    abrir('/revision');
+    abrir('/P-101/revision');
 
     expect(await screen.findByText('2 hallazgos, 1 sin decidir. Los que bloquean van primero.')).toBeInTheDocument();
     const [, primera, segunda] = screen.getAllByRole('row');
@@ -31,7 +31,7 @@ describe('la lista de hallazgos', () => {
 
   it('deja descargar la revisión en Word', async () => {
     responder({ [LISTA]: [] });
-    abrir('/revision');
+    abrir('/P-101/revision');
 
     expect(await screen.findByRole('link', { name: 'Descargar Word' })).toHaveAttribute(
       'href',
@@ -41,7 +41,7 @@ describe('la lista de hallazgos', () => {
 
   it('al elegir uno enseña su detalle, y si está decidido no deja decidirlo otra vez', async () => {
     responder({ [LISTA]: [h04, decidido] });
-    abrir('/revision?hallazgo=H-04');
+    abrir('/P-101/revision?hallazgo=H-04');
 
     const abierto = await screen.findByRole('region', { name: 'Hallazgo H-04' });
     expect(within(abierto).getByText('¿Se baja el nivel 7 o se sube el máximo?')).toBeInTheDocument();
@@ -58,7 +58,7 @@ describe('la lista de hallazgos', () => {
 describe('decidir un hallazgo', () => {
   it('sin el nombre de la persona enseña el motivo del servidor', async () => {
     responder({ [LISTA]: [h04], 'PUT /api/hallazgos/4/decision': rechazo('Escribe quién toma la decisión.') });
-    abrir('/revision');
+    abrir('/P-101/revision');
 
     await userEvent.selectOptions(await screen.findByLabelText('Decisión'), 'Se acepta');
     await userEvent.click(screen.getByRole('button', { name: 'Guardar decisión' }));
@@ -77,7 +77,7 @@ describe('decidir un hallazgo', () => {
         return Response.json(cerrado);
       },
     });
-    abrir('/revision');
+    abrir('/P-101/revision');
 
     await userEvent.selectOptions(await screen.findByLabelText('Decisión'), 'Se acepta');
     await userEvent.type(screen.getByLabelText('Quién decide'), 'Ana, electrónica');
@@ -99,7 +99,7 @@ describe('apuntar un hallazgo', () => {
         return Response.json(nuevo);
       },
     });
-    abrir('/revision');
+    abrir('/P-101/revision');
 
     await userEvent.click(await screen.findByRole('button', { name: 'Apuntar hallazgo' }));
     await userEvent.type(screen.getByLabelText('Qué pasa, en una frase'), 'La luz no tiene resistencia');
@@ -126,7 +126,7 @@ describe('apuntar un hallazgo', () => {
 
   it('si falta algo enseña el motivo del servidor', async () => {
     responder({ [LISTA]: [h04], 'POST /api/proyectos/P-101/hallazgos': rechazo('Elige la gravedad.') });
-    abrir('/revision');
+    abrir('/P-101/revision');
 
     await userEvent.click(await screen.findByRole('button', { name: 'Apuntar hallazgo' }));
     await userEvent.click(screen.getByRole('button', { name: 'Guardar hallazgo' }));
