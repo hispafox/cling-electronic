@@ -16,3 +16,6 @@ __pycache__/
 !.claude/skills/revision-en-equipo/
 !.claude/skills/construir-tarea/
 !.claude/skills/issues-desde-prd/
+!.claude/skills/control-documental/
+!.claude/skills/plan-pruebas/
+!.claude/skills/estimar-tareas/
