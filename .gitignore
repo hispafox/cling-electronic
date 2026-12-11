@@ -13,3 +13,4 @@ __pycache__/
 .claude/skills/*
 !.claude/skills/matriz-trazabilidad/
 !.claude/skills/informe-revision/
+!.claude/skills/revision-en-equipo/
