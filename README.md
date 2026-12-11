@@ -21,6 +21,6 @@ Cada rama trae hecho lo que se construye en ese paso. Si te quedas atrás, cambi
 | `paso-1-contexto` | `CLAUDE.md` y la lista de requisitos |
 | `paso-2-documentos` | Dos habilidades: la matriz en Excel y el informe en Word |
 | `paso-3-equipo` | Tres revisores y la habilidad que los coordina |
-| `paso-4-especificacion` | La especificación de la aplicación y sus tareas |
+| `paso-4-especificacion` | La especificación de la aplicación, sus tareas y el equipo que la construye |
 
 El diseño es material de formación. Antes de fabricar nada lo revisa una persona cualificada y lo ensaya un laboratorio.
