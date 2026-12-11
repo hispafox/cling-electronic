@@ -27,4 +27,33 @@ Cada rama trae hecho lo que se construye en ese paso. Si te quedas atrás, cambi
 | `paso-6-pantallas` | La lista y la ficha, en React |
 | `paso-7-documentos` | Los hallazgos, el Excel y el Word desde la aplicación |
 
+## Cómo se arranca
+
+Necesitas .NET 10. La primera vez, confía en el certificado de desarrollo con `dotnet dev-certs https --trust`.
+
+En una terminal, el servidor:
+
+```
+cd src/Cuaderno.Api
+dotnet run
+```
+
+Escucha en `https://localhost:5001`. La primera vez crea la base de datos, `cuaderno.db`, con el producto P-101 y los hallazgos de su primera revisión. Para empezar de cero, detén el servidor y borra ese fichero.
+
+Los requisitos entran al importar la matriz. Desde otra terminal, en la carpeta del repositorio:
+
+```
+curl.exe -k --data-binary "@datos/matriz.csv" https://localhost:5001/api/proyectos/P-101/importar
+```
+
+Después, abre `https://localhost:5001/api/proyectos/P-101/requisitos` en el navegador.
+
+## Cómo se lanzan las pruebas
+
+En la carpeta del repositorio. No hace falta arrancar nada:
+
+```
+dotnet test
+```
+
 El diseño es material de formación. Antes de fabricar nada lo revisa una persona cualificada y lo ensaya un laboratorio.

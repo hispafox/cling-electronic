@@ -17,6 +17,8 @@ Qué tiene que hacer la aplicación y cómo se sabe que lo hace. El porqué, las
 
 Cada línea del CSV crea un requisito. Si «Ensayo previsto» trae texto, crea además un ensayo con ese método y el resultado «Pendiente». La columna «Estado» es la cobertura.
 
+La columna «Evidencia» no se importa: la evidencia se anota después en cada ensayo. Un texto con punto y coma tiene que ir entre comillas; si no, la línea se rechaza.
+
 ## Con qué se hace
 
 - Servidor: .NET 10, API mínima, EF Core con SQLite. `https://localhost:5001`.

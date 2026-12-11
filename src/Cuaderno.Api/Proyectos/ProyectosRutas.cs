@@ -20,5 +20,17 @@ public static class ProyectosRutas
         rutas.MapGet("/api/proyectos", async (BaseDeDatos datos) =>
             (await datos.Proyectos.AsNoTracking().Include(p => p.Requisitos).OrderBy(p => p.Codigo).ToListAsync())
             .Select(p => new ProyectoEnLista(p.Codigo, p.Nombre, p.Fase, Recuento.De(p.Requisitos))));
+
+        rutas.MapPost("/api/proyectos/{codigo}/importar", async (string codigo, HttpRequest peticion, BaseDeDatos datos) =>
+        {
+            var proyecto = await datos.Proyectos.Include(p => p.Requisitos).SingleOrDefaultAsync(p => p.Codigo == codigo);
+            if (proyecto is null) return Results.NotFound();
+
+            using var lector = new StreamReader(peticion.Body);
+            var texto = await lector.ReadToEndAsync();
+            proyecto.Requisitos.AddRange(ImportarMatriz.Leer(texto, proyecto.Requisitos.Select(r => r.Numero)));
+            await datos.SaveChangesAsync();
+            return Results.Ok(Recuento.De(proyecto.Requisitos));
+        });
     }
 }
