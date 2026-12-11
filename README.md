@@ -9,6 +9,7 @@ Repositorio de práctica para trabajar con Claude Code en un proyecto de ingenie
 | `docs/` | El diseño base y el escandallo, en texto para que Claude los lea |
 | `datos/` | La matriz que une cada requisito con su ensayo |
 | `datos/ejemplo/` | Seis proyectos inventados, con sus requisitos, ensayos, piezas y hallazgos |
+| `.claude/skills/` | Las habilidades de Anthropic para Word, Excel, PowerPoint y PDF. Su origen y su licencia, en `TERCEROS.md` |
 | `labs/` | Once laboratorios, del primer documento a la aplicación terminada |
 | `scripts/` | El programa que crea los datos de ejemplo |
 
