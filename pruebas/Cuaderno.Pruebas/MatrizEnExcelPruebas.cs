@@ -28,7 +28,7 @@ public class MatrizEnExcelPruebas : PruebaDeApi
 
         var hoja = await Descargar();
 
-        var lineas = Matriz.Trim().Split("\r\n").Select(linea => linea.Split(';')).ToList();
+        var lineas = Matriz.Trim().Split('\n', StringSplitOptions.TrimEntries).Select(linea => linea.Split(';')).ToList();
         Assert.Equal(16, lineas.Count);
         Assert.Equal(lineas, Enumerable.Range(8, 16).Select(fila => Fila(hoja, fila)));
         Assert.Equal(23, hoja.LastRowUsed()!.RowNumber());
