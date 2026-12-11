@@ -33,6 +33,7 @@ flowchart LR
 | Saber qué vence esta semana | `/seguimiento-de-entregas` |
 | Justificar una dimensión | `/memoria-de-calculo` |
 | Contar a dirección cómo va un producto | `/informe-de-producto` |
+| Hacer un Word, un Excel, un PowerPoint o un PDF cualquiera | `/docx`, `/xlsx`, `/pptx`, `/pdf` |
 | Añadir algo a la aplicación | `/nueva-funcion` |
 | Construir una tarea que ya existe | `/construir-tarea` ✋ |
 | Saber cuánto costará | `/estimar-tareas` |
@@ -468,6 +469,60 @@ Usa el documentador: la T-05 ya está aprobada.
 ```
 
 **Tiene que salir:** en `docs/manual.md`, cómo descargar la matriz, con el nombre exacto del botón.
+
+---
+
+# Las cuatro habilidades de Anthropic
+
+Crean y leen los ficheros de oficina. Las nuestras se apoyan en ellas: `/informe-revision` decide qué se cuenta, y `docx` sabe hacer el Word. Su origen y su licencia están en `TERCEROS.md`. La primera vez pueden pedir permiso para instalar alguna librería.
+
+### `/docx`
+
+Crea, lee y cambia documentos de Word.
+
+**Entra:** un texto o un Word. **Sale:** un `.docx`.
+
+```
+/docx Pasa docs/escandallo.md a entregables/escandallo.docx, con las tablas como tablas de Word y el número de página al pie.
+```
+
+**Tiene que salir:** las cuatro secciones del escandallo, con sus tablas, y títulos que Word reconozca en el panel de navegación.
+
+### `/xlsx`
+
+Crea, lee y cambia libros de Excel.
+
+**Entra:** un CSV, un Excel o unos datos. **Sale:** un `.xlsx`.
+
+```
+/xlsx Crea entregables/cartera.xlsx con los productos de datos/cartera/productos.csv y una hoja «Resumen» que cuente cuántos hay en cada fase, con fórmulas.
+```
+
+**Tiene que salir:** 40 productos: 14 en «Producción», 11 en «Prototipo», 9 en «Diseño», 5 en «Validación», 1 en «Idea». Si cambias una fase, el resumen se mueve.
+
+### `/pptx`
+
+Crea, lee y cambia presentaciones de PowerPoint.
+
+**Entra:** un texto o una presentación. **Sale:** un `.pptx`.
+
+```
+/pptx Crea entregables/revision-diseno.pptx con cinco diapositivas para la reunión de diseño, a partir de revisiones/diseno.md. Empieza por lo que bloquea.
+```
+
+**Tiene que salir:** H-01 y H-02 delante, cada uno con su pregunta para el equipo, y ningún dato que no esté en la revisión.
+
+### `/pdf`
+
+Crea documentos PDF, los une, los separa y saca su texto y sus tablas.
+
+**Entra:** un texto o uno o varios PDF. **Sale:** un `.pdf`, o el texto que llevaba dentro.
+
+```
+/pdf Crea entregables/sin-ensayo.pdf, una página A4 con los requisitos de datos/matriz.csv que están sin ensayo y qué le falta a cada uno.
+```
+
+**Tiene que salir:** cuatro filas: R-05, R-06, R-11 y R-14.
 
 ---
 
