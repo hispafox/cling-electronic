@@ -93,7 +93,7 @@ export default function Requisitos({ codigo }: { codigo: string }) {
             <span role="status">{`Se ven ${lista.requisitos.length} de ${lista.recuento.total} requisitos.`}</span>
           </div>
 
-          <Tabla requisitos={lista.requisitos} />
+          <Tabla codigo={codigo} requisitos={lista.requisitos} />
         </>
       )}
     </>
@@ -115,7 +115,7 @@ function SinRequisitos() {
   );
 }
 
-function Tabla({ requisitos }: Pick<ListaDeRequisitos, 'requisitos'>) {
+function Tabla({ codigo, requisitos }: { codigo: string } & Pick<ListaDeRequisitos, 'requisitos'>) {
   if (requisitos.length === 0) return <p>Ningún requisito cumple los dos filtros a la vez.</p>;
 
   return (
@@ -135,7 +135,7 @@ function Tabla({ requisitos }: Pick<ListaDeRequisitos, 'requisitos'>) {
           {requisitos.map((r) => (
             <tr key={r.numero}>
               <th scope="row" className="numero">
-                <Link to={`/requisitos/${encodeURIComponent(r.numero)}`}>{r.numero}</Link>
+                <Link to={`/${codigo}/requisitos/${encodeURIComponent(r.numero)}`}>{r.numero}</Link>
               </th>
               <td>{r.texto}</td>
               <td className="suave">{r.origen}</td>

@@ -14,7 +14,7 @@ public static class MatrizEnExcel
         ("De dónde sale", 20, r => r.Origen),
         ("Sección del diseño", 14, r => r.Seccion),
         ("Componentes", 20, r => r.Componentes),
-        ("Ensayo previsto (sección 10)", 40, r => string.Join("\n", r.Ensayos.Select(e => e.Metodo))),
+        ("Ensayo previsto (sección 10)", 40, r => string.Join("\n", r.Ensayos.Select(e => e.Metodo).Distinct())),
         ("Estado", 13, r => r.Cobertura.Texto()),
         ("Qué falta", 40, r => r.QueFalta),
         ("Evidencia", 24, Evidencia),

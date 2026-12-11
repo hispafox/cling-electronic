@@ -2,14 +2,23 @@ import { render } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { vi } from 'vitest';
 import App from './App';
-import type { Ficha, ListaDeRequisitos, RequisitoEnLista } from './api';
+import type { Ficha, ListaDeRequisitos, Proyecto, RequisitoEnLista } from './api';
 
 type Respuesta = unknown | (() => Response);
+
+export const p101: Proyecto = {
+  codigo: 'P-101',
+  nombre: 'Tostadora de dos ranuras',
+  fase: 'Diseño',
+  recuento: { total: 15, conEnsayo: 8, parcial: 3, sinEnsayo: 4 },
+  noCumplen: 0,
+  bloquean: 2,
+};
 
 /** Contesta a cada «MÉTODO ruta» con su respuesta. Lo que no está en la lista es un servidor apagado. */
 export function responder(rutas: Record<string, Respuesta>) {
   const todas: Record<string, Respuesta> = {
-    'GET /api/proyectos': [{ codigo: 'P-101', nombre: 'Tostadora de dos ranuras' }],
+    'GET /api/proyectos': [p101],
     ...rutas,
   };
   const fetchFalso = vi.fn(async (url: string, opciones?: RequestInit) => {

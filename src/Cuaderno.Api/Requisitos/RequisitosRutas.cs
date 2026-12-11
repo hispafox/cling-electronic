@@ -37,7 +37,7 @@ public static class RequisitosRutas
                 .Where(r => string.IsNullOrEmpty(origen) || r.Origen == origen)
                 .OrderBy(r => r.Numero)
                 .Select(r => new RequisitoEnLista(
-                    r.Numero, r.Texto, r.Origen, string.Join(" · ", r.Ensayos.Select(e => e.Metodo)), r.Cobertura, r.Resultado));
+                    r.Numero, r.Texto, r.Origen, string.Join(" · ", r.Ensayos.Select(e => e.Metodo).Distinct()), r.Cobertura, r.Resultado));
 
             // El recuento y los orígenes son de todo el proyecto, también con un filtro puesto.
             var origenes = proyecto.Requisitos.Select(r => r.Origen).Distinct().Order();
