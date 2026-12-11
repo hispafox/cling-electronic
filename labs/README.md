@@ -42,14 +42,14 @@ Se parte de cero: los laboratorios 1, 2 y 5 no necesitan carpeta, y el 3 empieza
 | Laboratorio | Lo mínimo que tiene que haber |
 |---|---|
 | 1 y 2 | Los dos documentos en Word: el diseño base y el escandallo |
-| 3 | Una carpeta nueva con `docs/diseno.md`, `docs/escandallo.md`, `docs/img/` y `datos/matriz.csv` |
+| 3 | Una carpeta nueva con `docs/diseno.md`, `docs/escandallo.md`, `docs/img/`, `datos/matriz.csv` y `.claude/skills/`, con `docx`, `pdf`, `pptx` y `xlsx` |
 | 4 | La carpeta del laboratorio 3 |
 | 5 | Nada |
 | 6 | La carpeta del 4, más `docs/analisis-app.md`, `docs/especificacion-app.md`, `docs/tareas.md`, `docs/equipo.md`, `docs/orquestacion/` y `docs/pantallas/`, de la rama `paso-4-especificacion` |
 | 7 a 10 | La carpeta del laboratorio anterior |
 | 11 | La carpeta del 4, más `docs/PROCESOS-DE-INGENIERIA.md` |
 
-Los ficheros del laboratorio 3 están en la rama `main`. En GitHub, botón «Code» y «Download ZIP»: copia a tu carpeta solo `docs/` y `datos/`. Después inicia git, para poder volver atrás:
+Los ficheros del laboratorio 3 están en la rama `main`. En GitHub, botón «Code» y «Download ZIP»: copia a tu carpeta solo `docs/`, `datos/`, `.claude/` y `TERCEROS.md`. Después inicia git, para poder volver atrás:
 
 ```
 git init

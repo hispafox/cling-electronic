@@ -8,9 +8,3 @@ __pycache__/
 *.db-wal
 ~$*
 .claude/settings.local.json
-
-# Habilidades de terceros: se instalan en el equipo de cada uno y no se suben
-.claude/skills/*
-!.claude/skills/matriz-trazabilidad/
-!.claude/skills/informe-revision/
-!.claude/skills/revision-en-equipo/
