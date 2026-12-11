@@ -36,7 +36,8 @@ public static class ImportarMatriz
         try
         {
             var faltan = Columnas.Where(columna => !csv.TryGetFieldIndex(columna, out _)).ToList();
-            if (faltan.Count > 0) throw new ReglaIncumplida($"Línea 1: faltan las columnas {string.Join(", ", faltan)}.");
+            if (faltan.Count > 0)
+                throw new ReglaIncumplida($"Línea 1: faltan las columnas {string.Join(", ", faltan)}. Si están, guarda el fichero como «CSV UTF-8».");
 
             while (csv.Read())
             {
