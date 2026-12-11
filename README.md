@@ -30,5 +30,6 @@ Cada rama trae hecho lo que se construye en ese paso. Si te quedas atrás, cambi
 | `paso-6-pantallas` | La lista y la ficha, en React |
 | `paso-7-documentos` | Los hallazgos, el Excel y el Word desde la aplicación |
 | `paso-8-cartera` | La aplicación terminada, con cuarenta productos dentro. Es la que hay que abrir para ver a dónde se llega |
+| `paso-9-mcp` | Un servidor MCP en la aplicación, para consultarla y trabajar con ella desde Claude |
 
 El diseño es material de formación. Antes de fabricar nada lo revisa una persona cualificada y lo ensaya un laboratorio.
