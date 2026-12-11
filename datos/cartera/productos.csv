@@ -1,0 +1,41 @@
+﻿Producto;Nombre;Fase;Inicio;Entrega prevista;Responsable;Coste objetivo (€)
+P-201;Tostadora de cuatro ranuras;Diseño;18/09/2026;31/10/2027;Software;27
+P-202;Hervidor de agua de 1,7 litros;Producción;04/11/2024;05/10/2027;Diseño mecánico;15
+P-203;Cafetera de goteo;Producción;16/04/2025;06/10/2027;Calidad;22
+P-204;Cafetera exprés manual;Producción;01/12/2025;28/03/2027;Software;74
+P-205;Molinillo de café;Prototipo;30/11/2024;14/01/2027;Calidad;14
+P-206;Batidora de mano;Prototipo;03/09/2024;17/05/2027;Software;17
+P-207;Robot de cocina;Producción;28/11/2025;30/12/2027;Calidad;168
+P-208;Amasadora planetaria;Prototipo;06/08/2026;04/11/2027;Electrónica;121
+P-209;Exprimidor eléctrico;Producción;24/02/2026;08/11/2027;Calidad;13
+P-210;Licuadora lenta;Diseño;10/11/2025;01/03/2027;Calidad;64
+P-211;Sandwichera;Diseño;23/07/2026;08/07/2027;Calidad;14
+P-212;Gofrera;Prototipo;08/09/2026;01/04/2027;Software;18
+P-213;Plancha de asar;Idea;08/03/2025;20/06/2027;Calidad;25
+P-214;Horno de sobremesa de 30 litros;Diseño;09/06/2026;02/07/2027;Diseño mecánico;69
+P-215;Microondas de 23 litros;Producción;09/08/2024;29/05/2027;Calidad;71
+P-216;Olla de cocción lenta;Producción;27/05/2026;26/03/2027;Diseño mecánico;29
+P-217;Arrocera;Validación;21/09/2026;31/10/2027;Software;21
+P-218;Yogurtera;Validación;10/04/2025;22/05/2027;Calidad;15
+P-219;Envasadora al vacío;Diseño;26/02/2026;24/09/2027;Software;33
+P-220;Deshidratador de alimentos;Producción;22/09/2024;24/05/2027;Diseño mecánico;31
+P-221;Panificadora;Diseño;11/05/2026;18/12/2027;Software;52
+P-222;Campana extractora de 60 cm;Prototipo;16/08/2026;16/01/2028;Software;66
+P-223;Nevera para vinos de 12 botellas;Diseño;20/05/2026;10/01/2027;Diseño mecánico;95
+P-224;Aspiradora sin cable;Producción;30/11/2024;27/12/2027;Software;92
+P-225;Aspiradora de trineo;Producción;12/03/2025;08/09/2027;Calidad;61
+P-226;Robot aspirador;Diseño;08/10/2026;05/09/2027;Diseño mecánico;118
+P-227;Fregona a vapor;Prototipo;24/05/2025;16/07/2027;Calidad;37
+P-228;Plancha de vapor;Producción;23/08/2026;14/02/2027;Diseño mecánico;20
+P-229;Centro de planchado;Validación;18/01/2025;24/11/2027;Calidad;63
+P-230;Cepillo de vapor para ropa;Diseño;21/06/2025;09/04/2027;Electrónica;18
+P-231;Ventilador de torre;Producción;09/06/2025;22/08/2027;Electrónica;28
+P-232;Ventilador de techo;Prototipo;25/08/2024;29/05/2027;Diseño mecánico;59
+P-233;Calefactor cerámico;Prototipo;27/04/2025;02/10/2027;Calidad;19
+P-234;Radiador de aceite;Prototipo;20/09/2026;22/09/2027;Software;41
+P-235;Humidificador ultrasónico;Validación;14/02/2026;16/05/2027;Diseño mecánico;22
+P-236;Deshumidificador de 12 litros;Producción;27/09/2025;26/04/2027;Diseño mecánico;89
+P-237;Secador de pelo;Producción;02/10/2025;08/12/2027;Calidad;12
+P-238;Afeitadora recargable;Validación;09/04/2025;13/09/2027;Electrónica;24
+P-239;Cepillo de dientes eléctrico;Prototipo;09/08/2026;29/07/2027;Diseño mecánico;16
+P-240;Báscula de cocina;Prototipo;09/06/2026;01/01/2028;Calidad;8
