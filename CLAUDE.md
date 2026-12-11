@@ -1,6 +1,6 @@
-# Proyecto: tostadora eléctrica
+# cling-electronic: línea de pequeño electrodoméstico
 
-Diseño de una tostadora doméstica de dos ranuras, 230 V y 900 W, de Clase I. Es un proyecto ficticio de formación.
+Proyecto ficticio de formación. El producto en marcha es el P-101, una tostadora de dos ranuras, 230 V y 900 W, de Clase I.
 
 ## Dónde está cada cosa
 
@@ -8,6 +8,7 @@ Diseño de una tostadora doméstica de dos ranuras, 230 V y 900 W, de Clase I. E
 - `docs/diseno.md`: el diseño eléctrico base, con sus cálculos, componentes y ensayos (sección 10).
 - `docs/escandallo.md`: las piezas, sus proveedores y sus precios.
 - `datos/matriz.csv`: una fila por requisito, con su ensayo y su estado. Separador `;`, UTF-8 con BOM.
+- `datos/ejemplo/`: los seis productos de la línea, con sus requisitos, ensayos, piezas y hallazgos. Empieza por su `LEEME.md`.
 
 ## Cómo se trabaja aquí
 
