@@ -16,10 +16,10 @@ HOY = date(2026, 12, 11)
 PROYECTOS = [
     ("P-101", "Tostadora de dos ranuras", "Diseño", 1.8, 230, 900, 5, 40, 20, 10000, 55, 18),
     ("P-102", "Freidora de aire de 4 litros", "Prototipo", 4.5, 230, 1500, 5, 40, 20, 8000, 62, 46),
-    ("P-103", "Estación meteorológica de exterior", "Validación", 2.2, 12, 6, -20, 55, 65, 50000, 35, 120),
-    ("P-104", "Caja de control para riego", "Producción", 1.1, 24, 15, -10, 50, 66, 100000, 30, 64),
-    ("P-105", "Brazo articulado para cámara de taller", "Diseño", 3.4, 24, 48, 5, 45, 40, 60000, 45, 210),
-    ("P-106", "Banco de ensayo de motores pequeños", "Prototipo", 38.0, 230, 600, 10, 35, 30, 20000, 70, 980),
+    ("P-103", "Batidora de vaso", "Validación", 3.6, 230, 1200, 5, 40, 40, 15000, 80, 38),
+    ("P-104", "Cafetera de cápsulas", "Producción", 3.1, 230, 1350, 5, 40, 20, 12000, 60, 52),
+    ("P-105", "Placa de inducción portátil", "Diseño", 2.9, 230, 2000, 5, 40, 20, 20000, 50, 58),
+    ("P-106", "Purificador de aire", "Prototipo", 5.8, 230, 45, 5, 40, 20, 40000, 48, 85),
 ]
 ROLES = ["Diseño mecánico", "Electrónica", "Software", "Calidad", "Compras"]
 PROVEEDORES = [
@@ -60,8 +60,8 @@ PLANTILLAS = [
     ("Software", "El error de la medida de temperatura no pasa de {v} °C", "°C", lambda p: 1.5, "max", "Comparación con sonda patrón", "Cliente"),
     ("Software", "Las pruebas automáticas cubren al menos el {v} % del código de control", "%", lambda p: 80, "min", "Informe de cobertura", "Calidad"),
     ("Ambiente", "El ruido a un metro no pasa de {v} dB", "dB", lambda p: p[10], "max", "Sonómetro a un metro", "Cliente"),
-    ("Ambiente", "El equipo aguanta {v} h en cámara de niebla salina", "h", lambda p: 96 if p[8] >= 65 else 24, "min", "Niebla salina", "Cliente"),
-    ("Ambiente", "La caja aguanta {v} min bajo chorro de agua sin que entre", "min", lambda p: 3 if p[8] >= 65 else 1, "min", "Chorro de agua con boquilla", "Cliente"),
+    ("Ambiente", "Las piezas metálicas aguantan {v} h en cámara de niebla salina", "h", lambda p: 24, "min", "Niebla salina", "Cliente"),
+    ("Ambiente", "El equipo aguanta {v} min de goteo vertical sin que entre agua", "min", lambda p: 10, "min", "Goteo sobre el equipo en reposo", "Cliente"),
     ("Ambiente", "El equipo aguanta {v} min de vibración por eje", "min", lambda p: 30, "min", "Mesa de vibración, tres ejes", "Cliente"),
     ("Fabricación", "El montaje de una unidad no pasa de {v} min", "min", lambda p: 12 if p[3] < 5 else 90, "max", "Cronometraje de cinco unidades", "Fabricación"),
     ("Fabricación", "El coste de materiales no pasa de {v} €", "€", lambda p: p[11], "max", "Suma del escandallo", "Cliente"),
@@ -125,10 +125,10 @@ def generar():
                 t["ensayos"].append({"Ensayo": f"E-{len(t['ensayos']) + 1:04}", "Requisito": req, "Método": metodo, "Muestra": f"{cod}-M{vez:02}",
                                      "Fecha": fecha if hecho else "", "Medida": n(medida) if hecho else "", "Unidad": unidad,
                                      "Resultado": ("Cumple" if cumple else "No cumple") if hecho else "Pendiente", "Lo hace": A.choice(["Calidad", "Calidad", "Electrónica", "Laboratorio externo"])})
-        escala = p[11] / 30
+        escala = p[11] / sum(precio * cant for _, _, precio, cant in PIEZAS) * A.uniform(0.85, 1.12)
         for i, (pieza, tipo, precio, cant) in enumerate(PIEZAS, 1):
             prov = A.choice([x for x, y in PROVEEDORES if y == tipo])
-            t["componentes"].append({"Proyecto": cod, "Referencia": f"{cod}-C{i:02}", "Pieza": pieza, "Cantidad": cant, "Precio unitario (€)": n(max(0.01, precio * A.uniform(0.7, 1.3) * max(0.4, escala ** 0.5))),
+            t["componentes"].append({"Proyecto": cod, "Referencia": f"{cod}-C{i:02}", "Pieza": pieza, "Cantidad": cant, "Precio unitario (€)": n(max(0.01, precio * A.uniform(0.8, 1.2) * escala)),
                                      "Proveedor": prov, "Plazo (días)": PLAZOS[prov], "En almacén": A.choice([0, 0, 5, 20, 50, 120, 400]), "Crítica": A.choice(["Sí", "No", "No", "No"])})
         reqs = [r["Requisito"] for r in t["requisitos"] if r["Proyecto"] == cod]
         for _ in range(25):

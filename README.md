@@ -1,6 +1,6 @@
-# Una tostadora, de los requisitos a la aplicación
+# cling-electronic: de los requisitos a la aplicación
 
-Repositorio de práctica para trabajar con Claude Code en un proyecto de ingeniería. El producto es ficticio: una tostadora de dos ranuras, 230 V y 900 W.
+Repositorio de práctica para trabajar con Claude Code en un proyecto de ingeniería. Es una línea ficticia de pequeño electrodoméstico con seis productos, y el primero, una tostadora de 900 W, trae su diseño completo.
 
 ## Qué hay aquí
 

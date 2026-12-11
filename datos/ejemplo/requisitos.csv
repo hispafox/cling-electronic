@@ -25,8 +25,8 @@ P-101;P-101-R23;Software;El registro guarda al menos 1000 eventos;1000;eventos;C
 P-101;P-101-R24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;A;Software
 P-101;P-101-R25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;C;Software
 P-101;P-101-R26;Ambiente;El ruido a un metro no pasa de 55 dB;55;dB;Como máximo;Cliente;B;Calidad
-P-101;P-101-R27;Ambiente;El equipo aguanta 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;C;Calidad
-P-101;P-101-R28;Ambiente;La caja aguanta 1 min bajo chorro de agua sin que entre;1;min;Como mínimo;Cliente;B;Calidad
+P-101;P-101-R27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;C;Calidad
+P-101;P-101-R28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;B;Calidad
 P-101;P-101-R29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;C;Calidad
 P-101;P-101-R30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;A;Compras
 P-101;P-101-R31;Fabricación;El coste de materiales no pasa de 18 €;18;€;Como máximo;Cliente;A;Compras
@@ -60,8 +60,8 @@ P-102;P-102-R23;Software;El registro guarda al menos 1000 eventos;1000;eventos;C
 P-102;P-102-R24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;C;Software
 P-102;P-102-R25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;A;Software
 P-102;P-102-R26;Ambiente;El ruido a un metro no pasa de 62 dB;62;dB;Como máximo;Cliente;A;Calidad
-P-102;P-102-R27;Ambiente;El equipo aguanta 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;B;Calidad
-P-102;P-102-R28;Ambiente;La caja aguanta 1 min bajo chorro de agua sin que entre;1;min;Como mínimo;Cliente;A;Calidad
+P-102;P-102-R27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;B;Calidad
+P-102;P-102-R28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;A;Calidad
 P-102;P-102-R29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;A;Calidad
 P-102;P-102-R30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;A;Compras
 P-102;P-102-R31;Fabricación;El coste de materiales no pasa de 46 €;46;€;Como máximo;Cliente;A;Compras
@@ -69,19 +69,19 @@ P-102;P-102-R32;Fabricación;El número de referencias distintas de tornillo no 
 P-102;P-102-R33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;A;Calidad
 P-102;P-102-R34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;C;Calidad
 P-102;P-102-R35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;B;Calidad
-P-103;P-103-R01;Mecánica;La masa total no pasa de 2,2 kg;2,2;kg;Como máximo;Cliente;B;Diseño mecánico
+P-103;P-103-R01;Mecánica;La masa total no pasa de 3,6 kg;3,6;kg;Como máximo;Cliente;B;Diseño mecánico
 P-103;P-103-R02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;B;Diseño mecánico
 P-103;P-103-R03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;B;Diseño mecánico
 P-103;P-103-R04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;C;Diseño mecánico
 P-103;P-103-R05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;A;Diseño mecánico
 P-103;P-103-R06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;A;Diseño mecánico
-P-103;P-103-R07;Mecánica;El mecanismo aguanta 50000 ciclos de uso;50000;ciclos;Como mínimo;Cliente;B;Diseño mecánico
+P-103;P-103-R07;Mecánica;El mecanismo aguanta 15000 ciclos de uso;15000;ciclos;Como mínimo;Cliente;B;Diseño mecánico
 P-103;P-103-R08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;C;Diseño mecánico
 P-103;P-103-R09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;A;Diseño mecánico
-P-103;P-103-R10;Térmica;El equipo funciona a 55 °C de temperatura ambiente;55;°C;Como mínimo;Cliente;A;Diseño mecánico
+P-103;P-103-R10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;A;Diseño mecánico
 P-103;P-103-R11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;B;Diseño mecánico
 P-103;P-103-R12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;C;Diseño mecánico
-P-103;P-103-R13;Electrónica;El consumo no pasa de 6 W;6;W;Como máximo;Cliente;B;Electrónica
+P-103;P-103-R13;Electrónica;El consumo no pasa de 1200 W;1200;W;Como máximo;Cliente;B;Electrónica
 P-103;P-103-R14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;C;Electrónica
 P-103;P-103-R15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;B;Electrónica
 P-103;P-103-R16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;A;Electrónica
@@ -94,118 +94,118 @@ P-103;P-103-R22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms
 P-103;P-103-R23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;C;Software
 P-103;P-103-R24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;C;Software
 P-103;P-103-R25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;A;Software
-P-103;P-103-R26;Ambiente;El ruido a un metro no pasa de 35 dB;35;dB;Como máximo;Cliente;A;Calidad
-P-103;P-103-R27;Ambiente;El equipo aguanta 96 h en cámara de niebla salina;96;h;Como mínimo;Cliente;A;Calidad
-P-103;P-103-R28;Ambiente;La caja aguanta 3 min bajo chorro de agua sin que entre;3;min;Como mínimo;Cliente;C;Calidad
+P-103;P-103-R26;Ambiente;El ruido a un metro no pasa de 80 dB;80;dB;Como máximo;Cliente;A;Calidad
+P-103;P-103-R27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;A;Calidad
+P-103;P-103-R28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;C;Calidad
 P-103;P-103-R29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;B;Calidad
 P-103;P-103-R30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;C;Compras
-P-103;P-103-R31;Fabricación;El coste de materiales no pasa de 120 €;120;€;Como máximo;Cliente;C;Compras
+P-103;P-103-R31;Fabricación;El coste de materiales no pasa de 38 €;38;€;Como máximo;Cliente;C;Compras
 P-103;P-103-R32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;A;Compras
 P-103;P-103-R33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;A;Calidad
 P-103;P-103-R34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;B;Calidad
 P-103;P-103-R35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;A;Calidad
-P-104;P-104-R01;Mecánica;La masa total no pasa de 1,1 kg;1,1;kg;Como máximo;Cliente;A;Diseño mecánico
-P-104;P-104-R02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;A;Diseño mecánico
-P-104;P-104-R03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;A;Diseño mecánico
-P-104;P-104-R04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;A;Diseño mecánico
+P-104;P-104-R01;Mecánica;La masa total no pasa de 3,1 kg;3,1;kg;Como máximo;Cliente;A;Diseño mecánico
+P-104;P-104-R02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;B;Diseño mecánico
+P-104;P-104-R03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;B;Diseño mecánico
+P-104;P-104-R04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;B;Diseño mecánico
 P-104;P-104-R05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;B;Diseño mecánico
-P-104;P-104-R06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;C;Diseño mecánico
-P-104;P-104-R07;Mecánica;El mecanismo aguanta 100000 ciclos de uso;100000;ciclos;Como mínimo;Cliente;B;Diseño mecánico
+P-104;P-104-R06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;B;Diseño mecánico
+P-104;P-104-R07;Mecánica;El mecanismo aguanta 12000 ciclos de uso;12000;ciclos;Como mínimo;Cliente;A;Diseño mecánico
 P-104;P-104-R08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;A;Diseño mecánico
 P-104;P-104-R09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;A;Diseño mecánico
-P-104;P-104-R10;Térmica;El equipo funciona a 50 °C de temperatura ambiente;50;°C;Como mínimo;Cliente;B;Diseño mecánico
+P-104;P-104-R10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;A;Diseño mecánico
 P-104;P-104-R11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;A;Diseño mecánico
 P-104;P-104-R12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;A;Diseño mecánico
-P-104;P-104-R13;Electrónica;El consumo no pasa de 15 W;15;W;Como máximo;Cliente;A;Electrónica
+P-104;P-104-R13;Electrónica;El consumo no pasa de 1350 W;1350;W;Como máximo;Cliente;A;Electrónica
 P-104;P-104-R14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;A;Electrónica
-P-104;P-104-R15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;B;Electrónica
+P-104;P-104-R15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;A;Electrónica
 P-104;P-104-R16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;A;Electrónica
-P-104;P-104-R17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;A;Electrónica
+P-104;P-104-R17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;C;Electrónica
 P-104;P-104-R18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;A;Electrónica
-P-104;P-104-R19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;B;Electrónica
+P-104;P-104-R19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;A;Electrónica
 P-104;P-104-R20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;A;Electrónica
-P-104;P-104-R21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;A;Software
-P-104;P-104-R22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;A;Software
+P-104;P-104-R21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;B;Software
+P-104;P-104-R22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;C;Software
 P-104;P-104-R23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;A;Software
 P-104;P-104-R24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;A;Software
 P-104;P-104-R25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;A;Software
-P-104;P-104-R26;Ambiente;El ruido a un metro no pasa de 30 dB;30;dB;Como máximo;Cliente;A;Calidad
-P-104;P-104-R27;Ambiente;El equipo aguanta 96 h en cámara de niebla salina;96;h;Como mínimo;Cliente;C;Calidad
-P-104;P-104-R28;Ambiente;La caja aguanta 3 min bajo chorro de agua sin que entre;3;min;Como mínimo;Cliente;A;Calidad
-P-104;P-104-R29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;A;Calidad
-P-104;P-104-R30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;C;Compras
-P-104;P-104-R31;Fabricación;El coste de materiales no pasa de 64 €;64;€;Como máximo;Cliente;C;Compras
-P-104;P-104-R32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;B;Compras
-P-104;P-104-R33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;A;Calidad
+P-104;P-104-R26;Ambiente;El ruido a un metro no pasa de 60 dB;60;dB;Como máximo;Cliente;A;Calidad
+P-104;P-104-R27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;A;Calidad
+P-104;P-104-R28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;A;Calidad
+P-104;P-104-R29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;C;Calidad
+P-104;P-104-R30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;B;Compras
+P-104;P-104-R31;Fabricación;El coste de materiales no pasa de 52 €;52;€;Como máximo;Cliente;A;Compras
+P-104;P-104-R32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;A;Compras
+P-104;P-104-R33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;B;Calidad
 P-104;P-104-R34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;A;Calidad
-P-104;P-104-R35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;C;Calidad
-P-105;P-105-R01;Mecánica;La masa total no pasa de 3,4 kg;3,4;kg;Como máximo;Cliente;B;Diseño mecánico
+P-104;P-104-R35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;B;Calidad
+P-105;P-105-R01;Mecánica;La masa total no pasa de 2,9 kg;2,9;kg;Como máximo;Cliente;A;Diseño mecánico
 P-105;P-105-R02;Mecánica;El conjunto aguanta una caída de 800 mm sobre superficie dura;800;mm;Como mínimo;Cliente;A;Diseño mecánico
-P-105;P-105-R03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;B;Diseño mecánico
+P-105;P-105-R03;Mecánica;La carcasa soporta una fuerza de 250 N en el centro de la tapa;250;N;Como mínimo;Diseño;A;Diseño mecánico
 P-105;P-105-R04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;B;Diseño mecánico
 P-105;P-105-R05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;A;Diseño mecánico
-P-105;P-105-R06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;C;Diseño mecánico
-P-105;P-105-R07;Mecánica;El mecanismo aguanta 60000 ciclos de uso;60000;ciclos;Como mínimo;Cliente;A;Diseño mecánico
+P-105;P-105-R06;Mecánica;El par de apriete de los tornillos de cierre llega a 1,2 N·m;1,2;N·m;Como mínimo;Fabricación;A;Diseño mecánico
+P-105;P-105-R07;Mecánica;El mecanismo aguanta 20000 ciclos de uso;20000;ciclos;Como mínimo;Cliente;B;Diseño mecánico
 P-105;P-105-R08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;A;Diseño mecánico
-P-105;P-105-R09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;C;Diseño mecánico
-P-105;P-105-R10;Térmica;El equipo funciona a 45 °C de temperatura ambiente;45;°C;Como mínimo;Cliente;B;Diseño mecánico
-P-105;P-105-R11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;A;Diseño mecánico
+P-105;P-105-R09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;A;Diseño mecánico
+P-105;P-105-R10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;C;Diseño mecánico
+P-105;P-105-R11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;B;Diseño mecánico
 P-105;P-105-R12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;B;Diseño mecánico
-P-105;P-105-R13;Electrónica;El consumo no pasa de 48 W;48;W;Como máximo;Cliente;A;Electrónica
-P-105;P-105-R14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;C;Electrónica
-P-105;P-105-R15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;B;Electrónica
+P-105;P-105-R13;Electrónica;El consumo no pasa de 2000 W;2000;W;Como máximo;Cliente;C;Electrónica
+P-105;P-105-R14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;A;Electrónica
+P-105;P-105-R15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;A;Electrónica
 P-105;P-105-R16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;B;Electrónica
-P-105;P-105-R17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;C;Electrónica
-P-105;P-105-R18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;A;Electrónica
+P-105;P-105-R17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;B;Electrónica
+P-105;P-105-R18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;B;Electrónica
 P-105;P-105-R19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;A;Electrónica
-P-105;P-105-R20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;B;Electrónica
+P-105;P-105-R20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;A;Electrónica
 P-105;P-105-R21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;B;Software
-P-105;P-105-R22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;B;Software
+P-105;P-105-R22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;A;Software
 P-105;P-105-R23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;A;Software
-P-105;P-105-R24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;A;Software
-P-105;P-105-R25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;B;Software
-P-105;P-105-R26;Ambiente;El ruido a un metro no pasa de 45 dB;45;dB;Como máximo;Cliente;A;Calidad
-P-105;P-105-R27;Ambiente;El equipo aguanta 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;B;Calidad
-P-105;P-105-R28;Ambiente;La caja aguanta 1 min bajo chorro de agua sin que entre;1;min;Como mínimo;Cliente;A;Calidad
-P-105;P-105-R29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;A;Calidad
+P-105;P-105-R24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;B;Software
+P-105;P-105-R25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;A;Software
+P-105;P-105-R26;Ambiente;El ruido a un metro no pasa de 50 dB;50;dB;Como máximo;Cliente;C;Calidad
+P-105;P-105-R27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;A;Calidad
+P-105;P-105-R28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;C;Calidad
+P-105;P-105-R29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;B;Calidad
 P-105;P-105-R30;Fabricación;El montaje de una unidad no pasa de 12 min;12;min;Como máximo;Fabricación;A;Compras
-P-105;P-105-R31;Fabricación;El coste de materiales no pasa de 210 €;210;€;Como máximo;Cliente;A;Compras
+P-105;P-105-R31;Fabricación;El coste de materiales no pasa de 58 €;58;€;Como máximo;Cliente;C;Compras
 P-105;P-105-R32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;A;Compras
-P-105;P-105-R33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;B;Calidad
+P-105;P-105-R33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;A;Calidad
 P-105;P-105-R34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;A;Calidad
 P-105;P-105-R35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;A;Calidad
-P-106;P-106-R01;Mecánica;La masa total no pasa de 38 kg;38;kg;Como máximo;Cliente;B;Diseño mecánico
-P-106;P-106-R02;Mecánica;El conjunto aguanta una caída de 100 mm sobre superficie dura;100;mm;Como mínimo;Cliente;B;Diseño mecánico
-P-106;P-106-R03;Mecánica;La carcasa soporta una fuerza de 900 N en el centro de la tapa;900;N;Como mínimo;Diseño;B;Diseño mecánico
+P-106;P-106-R01;Mecánica;La masa total no pasa de 5,8 kg;5,8;kg;Como máximo;Cliente;A;Diseño mecánico
+P-106;P-106-R02;Mecánica;El conjunto aguanta una caída de 100 mm sobre superficie dura;100;mm;Como mínimo;Cliente;A;Diseño mecánico
+P-106;P-106-R03;Mecánica;La carcasa soporta una fuerza de 900 N en el centro de la tapa;900;N;Como mínimo;Diseño;C;Diseño mecánico
 P-106;P-106-R04;Mecánica;La flecha máxima del soporte es de 1,5 mm con la carga de uso;1,5;mm;Como máximo;Diseño;A;Diseño mecánico
-P-106;P-106-R05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;B;Diseño mecánico
-P-106;P-106-R06;Mecánica;El par de apriete de los tornillos de cierre llega a 8 N·m;8;N·m;Como mínimo;Fabricación;C;Diseño mecánico
-P-106;P-106-R07;Mecánica;El mecanismo aguanta 20000 ciclos de uso;20000;ciclos;Como mínimo;Cliente;A;Diseño mecánico
+P-106;P-106-R05;Mecánica;La holgura entre piezas móviles no pasa de 0,4 mm;0,4;mm;Como máximo;Fabricación;A;Diseño mecánico
+P-106;P-106-R06;Mecánica;El par de apriete de los tornillos de cierre llega a 8 N·m;8;N·m;Como mínimo;Fabricación;A;Diseño mecánico
+P-106;P-106-R07;Mecánica;El mecanismo aguanta 40000 ciclos de uso;40000;ciclos;Como mínimo;Cliente;B;Diseño mecánico
 P-106;P-106-R08;Mecánica;La fuerza para accionar el mando no pasa de 20 N;20;N;Como máximo;Cliente;A;Diseño mecánico
-P-106;P-106-R09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;B;Diseño mecánico
-P-106;P-106-R10;Térmica;El equipo funciona a 35 °C de temperatura ambiente;35;°C;Como mínimo;Cliente;A;Diseño mecánico
+P-106;P-106-R09;Térmica;Las zonas que se tocan no pasan de 60 °C;60;°C;Como máximo;Seguridad;A;Diseño mecánico
+P-106;P-106-R10;Térmica;El equipo funciona a 40 °C de temperatura ambiente;40;°C;Como mínimo;Cliente;A;Diseño mecánico
 P-106;P-106-R11;Térmica;El interior de la caja de control no pasa de 75 °C;75;°C;Como máximo;Diseño;A;Diseño mecánico
-P-106;P-106-R12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;A;Diseño mecánico
-P-106;P-106-R13;Electrónica;El consumo no pasa de 600 W;600;W;Como máximo;Cliente;A;Electrónica
-P-106;P-106-R14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;C;Electrónica
-P-106;P-106-R15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;B;Electrónica
-P-106;P-106-R16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;A;Electrónica
+P-106;P-106-R12;Térmica;El equipo llega a régimen antes de 120 s;120;s;Como máximo;Cliente;B;Diseño mecánico
+P-106;P-106-R13;Electrónica;El consumo no pasa de 45 W;45;W;Como máximo;Cliente;A;Electrónica
+P-106;P-106-R14;Electrónica;El consumo en reposo no pasa de 0,5 W;0,5;W;Como máximo;Cliente;A;Electrónica
+P-106;P-106-R15;Electrónica;La resistencia de aislamiento llega a 7 MΩ;7;MΩ;Como mínimo;Seguridad;A;Electrónica
+P-106;P-106-R16;Electrónica;La continuidad de tierra no pasa de 0,1 Ω;0,1;Ω;Como máximo;Seguridad;B;Electrónica
 P-106;P-106-R17;Electrónica;La tensión de la alimentación de control se queda por encima de 4,75 V;4,75;V;Como mínimo;Diseño;A;Electrónica
 P-106;P-106-R18;Electrónica;El rizado de la alimentación no pasa de 50 mV;50;mV;Como máximo;Diseño;A;Electrónica
-P-106;P-106-R19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;B;Electrónica
+P-106;P-106-R19;Electrónica;Las pistas de potencia no se calientan más de 20 °C sobre el ambiente;20;°C;Como máximo;Diseño;C;Electrónica
 P-106;P-106-R20;Electrónica;El equipo arranca con la red al 90 % de su valor;90;%;Como máximo;Diseño;B;Electrónica
-P-106;P-106-R21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;B;Software
+P-106;P-106-R21;Software;El equipo responde a una pulsación antes de 150 ms;150;ms;Como máximo;Cliente;A;Software
 P-106;P-106-R22;Software;Tras un bloqueo, el control se reinicia antes de 500 ms;500;ms;Como máximo;Seguridad;A;Software
 P-106;P-106-R23;Software;El registro guarda al menos 1000 eventos;1000;eventos;Como mínimo;Cliente;A;Software
-P-106;P-106-R24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;B;Software
+P-106;P-106-R24;Software;El error de la medida de temperatura no pasa de 1,5 °C;1,5;°C;Como máximo;Cliente;C;Software
 P-106;P-106-R25;Software;Las pruebas automáticas cubren al menos el 80 % del código de control;80;%;Como mínimo;Calidad;A;Software
-P-106;P-106-R26;Ambiente;El ruido a un metro no pasa de 70 dB;70;dB;Como máximo;Cliente;A;Calidad
-P-106;P-106-R27;Ambiente;El equipo aguanta 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;A;Calidad
-P-106;P-106-R28;Ambiente;La caja aguanta 1 min bajo chorro de agua sin que entre;1;min;Como mínimo;Cliente;A;Calidad
-P-106;P-106-R29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;B;Calidad
-P-106;P-106-R30;Fabricación;El montaje de una unidad no pasa de 90 min;90;min;Como máximo;Fabricación;B;Compras
-P-106;P-106-R31;Fabricación;El coste de materiales no pasa de 980 €;980;€;Como máximo;Cliente;A;Compras
+P-106;P-106-R26;Ambiente;El ruido a un metro no pasa de 48 dB;48;dB;Como máximo;Cliente;C;Calidad
+P-106;P-106-R27;Ambiente;Las piezas metálicas aguantan 24 h en cámara de niebla salina;24;h;Como mínimo;Cliente;C;Calidad
+P-106;P-106-R28;Ambiente;El equipo aguanta 10 min de goteo vertical sin que entre agua;10;min;Como mínimo;Cliente;A;Calidad
+P-106;P-106-R29;Ambiente;El equipo aguanta 30 min de vibración por eje;30;min;Como mínimo;Cliente;A;Calidad
+P-106;P-106-R30;Fabricación;El montaje de una unidad no pasa de 90 min;90;min;Como máximo;Fabricación;A;Compras
+P-106;P-106-R31;Fabricación;El coste de materiales no pasa de 85 €;85;€;Como máximo;Cliente;A;Compras
 P-106;P-106-R32;Fabricación;El número de referencias distintas de tornillo no pasa de 4;4;ref.;Como máximo;Fabricación;A;Compras
-P-106;P-106-R33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;A;Calidad
-P-106;P-106-R34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;A;Calidad
+P-106;P-106-R33;Calidad;La repetibilidad de la medida principal no pasa del 5 %;5;%;Como máximo;Calidad;B;Calidad
+P-106;P-106-R34;Calidad;El marcado se lee después de 50 pasadas con un paño húmedo;50;pasadas;Como mínimo;Calidad;B;Calidad
 P-106;P-106-R35;Calidad;Cada unidad guarda su número de serie durante 10 años;10;años;Como mínimo;Calidad;A;Calidad

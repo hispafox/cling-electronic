@@ -17,39 +17,39 @@ NC-015;P-102;P-102-C08;Recepción;Equipo de medida sin calibrar;33;272,14;21/06/
 NC-016;P-102;P-102-C04;Montaje;Pieza recibida fuera de tolerancia;21;322,93;25/08/2026;Cerrada
 NC-017;P-102;P-102-C28;Montaje;Montaje sin seguir la instrucción;36;587,08;28/06/2026;Abierta
 NC-018;P-102;P-102-C02;Montaje;Pieza recibida fuera de tolerancia;27;583,49;07/12/2026;Abierta
-NC-019;P-103;P-103-C24;Montaje;Pieza recibida fuera de tolerancia;6;43,93;07/10/2026;Abierta
-NC-020;P-103;P-103-C01;Montaje;Cambio sin avisar a compras;40;221,59;03/04/2026;Cerrada
-NC-021;P-103;P-103-C08;Cliente;Error de cálculo;39;331,82;10/03/2026;Cerrada
-NC-022;P-103;P-103-C27;Montaje;Plano con una cota antigua;2;338,69;18/06/2026;Abierta
-NC-023;P-103;P-103-C25;Cliente;Documento con dos versiones;31;214,05;16/04/2026;Cerrada
-NC-024;P-103;P-103-C11;Cliente;Documento con dos versiones;35;244,83;24/12/2025;Abierta
-NC-025;P-103;P-103-C25;Ensayo;Documento con dos versiones;23;271,42;08/05/2026;Cerrada
-NC-026;P-103;P-103-C30;Ensayo;Cambio sin avisar a compras;9;488,32;02/06/2026;Cerrada
-NC-027;P-103;P-103-C18;Ensayo;Plano con una cota antigua;26;572,43;07/11/2026;En curso
-NC-028;P-104;P-104-C03;Cliente;Proveedor cambió el material;36;420,02;06/12/2026;Cerrada
-NC-029;P-104;P-104-C21;Cliente;Equipo de medida sin calibrar;5;22,35;31/07/2026;En curso
-NC-030;P-104;P-104-C11;Montaje;Cambio sin avisar a compras;22;275,86;18/07/2026;En curso
-NC-031;P-104;P-104-C27;Cliente;Pieza recibida fuera de tolerancia;11;292,39;05/06/2026;Cerrada
-NC-032;P-104;P-104-C22;Recepción;Equipo de medida sin calibrar;28;104,72;21/09/2026;Cerrada
-NC-033;P-104;P-104-C23;Cliente;Proveedor cambió el material;34;167,83;18/07/2026;En curso
-NC-034;P-104;P-104-C20;Cliente;Equipo de medida sin calibrar;1;241,78;16/07/2026;En curso
-NC-035;P-104;P-104-C13;Cliente;Cambio sin avisar a compras;30;474,6;29/11/2026;Cerrada
-NC-036;P-104;P-104-C07;Cliente;Documento con dos versiones;4;237,16;28/07/2026;Abierta
-NC-037;P-105;P-105-C07;Cliente;Plano con una cota antigua;37;294,09;07/10/2026;En curso
-NC-038;P-105;P-105-C08;Ensayo;Plano con una cota antigua;22;303,82;30/07/2026;Cerrada
-NC-039;P-105;P-105-C05;Montaje;Montaje sin seguir la instrucción;5;545,23;09/02/2026;En curso
-NC-040;P-105;P-105-C10;Recepción;Proveedor cambió el material;11;272,89;11/11/2026;Abierta
-NC-041;P-105;P-105-C19;Montaje;Cambio sin avisar a compras;11;62,09;29/04/2026;Cerrada
-NC-042;P-105;P-105-C30;Montaje;Montaje sin seguir la instrucción;34;567,71;30/01/2026;En curso
-NC-043;P-105;P-105-C20;Ensayo;Proveedor cambió el material;40;82,27;16/11/2026;En curso
-NC-044;P-105;P-105-C02;Ensayo;Pieza recibida fuera de tolerancia;4;278,47;09/07/2026;Cerrada
-NC-045;P-105;P-105-C25;Ensayo;Montaje sin seguir la instrucción;16;259,04;09/11/2026;Abierta
-NC-046;P-106;P-106-C10;Recepción;Plano con una cota antigua;40;105,29;22/10/2026;En curso
-NC-047;P-106;P-106-C14;Montaje;Cambio sin avisar a compras;18;221,53;14/02/2026;En curso
-NC-048;P-106;P-106-C29;Ensayo;Pieza recibida fuera de tolerancia;7;600,22;20/05/2026;Cerrada
-NC-049;P-106;P-106-C03;Ensayo;Proveedor cambió el material;2;315,61;14/10/2026;En curso
-NC-050;P-106;P-106-C29;Ensayo;Pieza recibida fuera de tolerancia;34;481,45;29/11/2026;En curso
-NC-051;P-106;P-106-C29;Ensayo;Cambio sin avisar a compras;34;74,74;18/11/2026;Cerrada
-NC-052;P-106;P-106-C19;Cliente;Pieza recibida fuera de tolerancia;23;617,17;17/11/2026;Abierta
-NC-053;P-106;P-106-C02;Recepción;Cambio sin avisar a compras;15;27,4;11/07/2026;Abierta
-NC-054;P-106;P-106-C23;Montaje;Cambio sin avisar a compras;32;232,64;05/11/2026;Cerrada
+NC-019;P-103;P-103-C26;Montaje;Plano con una cota antigua;9;124,95;17/01/2026;Cerrada
+NC-020;P-103;P-103-C12;Montaje;Cambio sin avisar a compras;35;366,39;29/04/2026;Cerrada
+NC-021;P-103;P-103-C17;Recepción;Error de cálculo;23;508,73;18/10/2026;Cerrada
+NC-022;P-103;P-103-C18;Cliente;Cambio sin avisar a compras;38;373,74;31/12/2025;Abierta
+NC-023;P-103;P-103-C16;Ensayo;Documento con dos versiones;1;202,9;23/06/2026;Cerrada
+NC-024;P-103;P-103-C13;Ensayo;Equipo de medida sin calibrar;22;224,59;21/09/2026;Cerrada
+NC-025;P-103;P-103-C30;Ensayo;Cambio sin avisar a compras;9;488,32;02/06/2026;Cerrada
+NC-026;P-103;P-103-C18;Ensayo;Plano con una cota antigua;26;572,43;07/11/2026;En curso
+NC-027;P-103;P-103-C03;Cliente;Plano con una cota antigua;39;39,84;21/07/2026;En curso
+NC-028;P-104;P-104-C17;Cliente;Error de cálculo;8;442;26/11/2026;Cerrada
+NC-029;P-104;P-104-C04;Cliente;Pieza recibida fuera de tolerancia;32;391,71;29/09/2026;En curso
+NC-030;P-104;P-104-C12;Montaje;Proveedor cambió el material;10;149,27;26/08/2026;Abierta
+NC-031;P-104;P-104-C17;Montaje;Pieza recibida fuera de tolerancia;36;391,23;23/07/2026;En curso
+NC-032;P-104;P-104-C28;Montaje;Cambio sin avisar a compras;39;330,54;24/09/2026;Cerrada
+NC-033;P-104;P-104-C23;Recepción;Plano con una cota antigua;14;297,12;15/11/2026;En curso
+NC-034;P-104;P-104-C19;Recepción;Cambio sin avisar a compras;9;567,04;02/12/2026;Cerrada
+NC-035;P-104;P-104-C14;Recepción;Pieza recibida fuera de tolerancia;7;83,11;30/07/2026;En curso
+NC-036;P-104;P-104-C25;Cliente;Plano con una cota antigua;13;162,35;27/11/2026;Cerrada
+NC-037;P-105;P-105-C04;Montaje;Documento con dos versiones;3;211,29;04/12/2026;En curso
+NC-038;P-105;P-105-C05;Recepción;Pieza recibida fuera de tolerancia;40;478,06;21/10/2026;Abierta
+NC-039;P-105;P-105-C14;Ensayo;Cambio sin avisar a compras;16;336,68;29/08/2026;Abierta
+NC-040;P-105;P-105-C02;Montaje;Pieza recibida fuera de tolerancia;28;365,92;19/08/2026;Abierta
+NC-041;P-105;P-105-C17;Montaje;Documento con dos versiones;21;127,04;10/09/2026;Cerrada
+NC-042;P-105;P-105-C08;Cliente;Equipo de medida sin calibrar;17;326,07;06/09/2026;Cerrada
+NC-043;P-105;P-105-C13;Montaje;Proveedor cambió el material;33;142,68;28/11/2026;Abierta
+NC-044;P-105;P-105-C20;Recepción;Plano con una cota antigua;36;567,7;11/10/2026;Cerrada
+NC-045;P-105;P-105-C19;Recepción;Cambio sin avisar a compras;25;158,55;04/07/2026;Abierta
+NC-046;P-106;P-106-C18;Cliente;Proveedor cambió el material;10;73,21;26/01/2026;Cerrada
+NC-047;P-106;P-106-C30;Cliente;Plano con una cota antigua;27;328,37;20/08/2026;En curso
+NC-048;P-106;P-106-C12;Recepción;Montaje sin seguir la instrucción;23;265,69;23/01/2026;Cerrada
+NC-049;P-106;P-106-C11;Ensayo;Equipo de medida sin calibrar;31;67,94;30/03/2026;Cerrada
+NC-050;P-106;P-106-C13;Ensayo;Documento con dos versiones;39;229,13;08/07/2026;Abierta
+NC-051;P-106;P-106-C30;Montaje;Cambio sin avisar a compras;24;325,07;02/04/2026;En curso
+NC-052;P-106;P-106-C21;Recepción;Proveedor cambió el material;1;282,55;04/04/2026;Cerrada
+NC-053;P-106;P-106-C29;Recepción;Proveedor cambió el material;2;606,5;26/03/2026;Cerrada
+NC-054;P-106;P-106-C23;Cliente;Proveedor cambió el material;11;9,92;08/03/2026;Cerrada

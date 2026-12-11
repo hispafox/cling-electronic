@@ -143,9 +143,9 @@ E-0141;P-102-R26;Sonómetro a un metro;P-102-M03;09/07/2026;59,97;dB;Cumple;Elec
 E-0142;P-102-R27;Niebla salina;P-102-M01;08/12/2026;26,95;h;Cumple;Calidad
 E-0143;P-102-R27;Niebla salina;P-102-M02;;;h;Pendiente;Calidad
 E-0144;P-102-R27;Niebla salina;P-102-M03;;;h;Pendiente;Electrónica
-E-0145;P-102-R28;Chorro de agua con boquilla;P-102-M01;;;min;Pendiente;Calidad
-E-0146;P-102-R28;Chorro de agua con boquilla;P-102-M02;20/08/2026;1,23;min;Cumple;Electrónica
-E-0147;P-102-R28;Chorro de agua con boquilla;P-102-M03;31/10/2026;1,18;min;Cumple;Calidad
+E-0145;P-102-R28;Goteo sobre el equipo en reposo;P-102-M01;;;min;Pendiente;Calidad
+E-0146;P-102-R28;Goteo sobre el equipo en reposo;P-102-M02;20/08/2026;12,29;min;Cumple;Electrónica
+E-0147;P-102-R28;Goteo sobre el equipo en reposo;P-102-M03;31/10/2026;11,77;min;Cumple;Calidad
 E-0148;P-102-R29;Mesa de vibración, tres ejes;P-102-M01;14/06/2026;30,85;min;Cumple;Calidad
 E-0149;P-102-R29;Mesa de vibración, tres ejes;P-102-M02;;;min;Pendiente;Electrónica
 E-0150;P-102-R29;Mesa de vibración, tres ejes;P-102-M03;;;min;Pendiente;Electrónica
@@ -167,9 +167,9 @@ E-0165;P-102-R34;Frotado manual;P-102-M03;18/07/2026;54;pasadas;Cumple;Calidad
 E-0166;P-102-R35;Revisión del registro;P-102-M01;07/09/2026;11;años;Cumple;Calidad
 E-0167;P-102-R35;Revisión del registro;P-102-M02;11/10/2026;11;años;Cumple;Laboratorio externo
 E-0168;P-102-R35;Revisión del registro;P-102-M03;05/11/2026;11;años;Cumple;Calidad
-E-0169;P-103-R01;Pesada en báscula calibrada;P-103-M01;23/11/2026;1,72;kg;Cumple;Electrónica
-E-0170;P-103-R01;Pesada en báscula calibrada;P-103-M02;04/12/2026;2,15;kg;Cumple;Calidad
-E-0171;P-103-R01;Pesada en báscula calibrada;P-103-M03;15/06/2026;1,82;kg;Cumple;Calidad
+E-0169;P-103-R01;Pesada en báscula calibrada;P-103-M01;23/11/2026;2,82;kg;Cumple;Electrónica
+E-0170;P-103-R01;Pesada en báscula calibrada;P-103-M02;04/12/2026;3,51;kg;Cumple;Calidad
+E-0171;P-103-R01;Pesada en báscula calibrada;P-103-M03;15/06/2026;2,97;kg;Cumple;Calidad
 E-0172;P-103-R03;Fuerza con punzón y dinamómetro;P-103-M01;;;N;Pendiente;Laboratorio externo
 E-0173;P-103-R03;Fuerza con punzón y dinamómetro;P-103-M02;09/08/2026;298,64;N;Cumple;Calidad
 E-0174;P-103-R03;Fuerza con punzón y dinamómetro;P-103-M03;24/10/2026;300,3;N;Cumple;Laboratorio externo
@@ -179,24 +179,24 @@ E-0177;P-103-R05;Galgas de espesores;P-103-M03;29/12/2025;0,33;mm;Cumple;Electr�
 E-0178;P-103-R06;Llave dinamométrica;P-103-M01;25/02/2026;0,9;N·m;No cumple;Calidad
 E-0179;P-103-R06;Llave dinamométrica;P-103-M02;05/08/2026;1,28;N·m;Cumple;Calidad
 E-0180;P-103-R06;Llave dinamométrica;P-103-M03;26/11/2026;1,35;N·m;Cumple;Electrónica
-E-0181;P-103-R07;Banco de ciclos;P-103-M01;11/08/2026;55991;ciclos;Cumple;Electrónica
-E-0182;P-103-R07;Banco de ciclos;P-103-M02;18/09/2026;59666;ciclos;Cumple;Electrónica
+E-0181;P-103-R07;Banco de ciclos;P-103-M01;11/08/2026;16797;ciclos;Cumple;Electrónica
+E-0182;P-103-R07;Banco de ciclos;P-103-M02;18/09/2026;17900;ciclos;Cumple;Electrónica
 E-0183;P-103-R07;Banco de ciclos;P-103-M03;;;ciclos;Pendiente;Electrónica
 E-0184;P-103-R09;Termopares con el equipo a régimen;P-103-M01;27/11/2026;56,11;°C;Cumple;Laboratorio externo
 E-0185;P-103-R09;Termopares con el equipo a régimen;P-103-M02;23/10/2026;55,42;°C;Cumple;Calidad
 E-0186;P-103-R09;Termopares con el equipo a régimen;P-103-M03;;;°C;Pendiente;Calidad
-E-0187;P-103-R10;Cámara climática, calor;P-103-M01;03/11/2026;43,84;°C;No cumple;Calidad
-E-0188;P-103-R10;Cámara climática, calor;P-103-M02;30/08/2026;62,48;°C;Cumple;Electrónica
-E-0189;P-103-R10;Cámara climática, calor;P-103-M03;12/05/2026;65,83;°C;Cumple;Electrónica
+E-0187;P-103-R10;Cámara climática, calor;P-103-M01;03/11/2026;31,89;°C;No cumple;Calidad
+E-0188;P-103-R10;Cámara climática, calor;P-103-M02;30/08/2026;45,44;°C;Cumple;Electrónica
+E-0189;P-103-R10;Cámara climática, calor;P-103-M03;12/05/2026;47,88;°C;Cumple;Electrónica
 E-0190;P-103-R11;Termopares en la placa;P-103-M01;10/07/2026;78,53;°C;No cumple;Laboratorio externo
 E-0191;P-103-R11;Termopares en la placa;P-103-M02;13/11/2026;57,88;°C;Cumple;Laboratorio externo
 E-0192;P-103-R11;Termopares en la placa;P-103-M03;05/03/2026;66,46;°C;Cumple;Laboratorio externo
 E-0193;P-103-R12;Cronómetro y termopar;P-103-M01;03/07/2026;109;s;Cumple;Laboratorio externo
 E-0194;P-103-R12;Cronómetro y termopar;P-103-M02;;;s;Pendiente;Calidad
 E-0195;P-103-R12;Cronómetro y termopar;P-103-M03;;;s;Pendiente;Laboratorio externo
-E-0196;P-103-R13;Analizador de potencia;P-103-M01;02/09/2026;4,61;W;Cumple;Electrónica
-E-0197;P-103-R13;Analizador de potencia;P-103-M02;23/08/2026;5,46;W;Cumple;Calidad
-E-0198;P-103-R13;Analizador de potencia;P-103-M03;19/10/2026;5,67;W;Cumple;Calidad
+E-0196;P-103-R13;Analizador de potencia;P-103-M01;02/09/2026;922,39;W;Cumple;Electrónica
+E-0197;P-103-R13;Analizador de potencia;P-103-M02;23/08/2026;1092,15;W;Cumple;Calidad
+E-0198;P-103-R13;Analizador de potencia;P-103-M03;19/10/2026;1134,66;W;Cumple;Calidad
 E-0199;P-103-R15;Medidor de aislamiento a 500 V;P-103-M01;27/02/2026;7,39;MΩ;Cumple;Electrónica
 E-0200;P-103-R15;Medidor de aislamiento a 500 V;P-103-M02;14/09/2026;7,52;MΩ;Cumple;Laboratorio externo
 E-0201;P-103-R15;Medidor de aislamiento a 500 V;P-103-M03;;;MΩ;Pendiente;Electrónica
@@ -225,17 +225,17 @@ E-0223;P-103-R25;Informe de cobertura;P-103-M01;;;%;Pendiente;Calidad
 E-0224;P-103-R25;Informe de cobertura;P-103-M02;22/08/2026;77,43;%;No cumple;Laboratorio externo
 E-0225;P-103-R25;Informe de cobertura;P-103-M03;02/02/2026;88,02;%;Cumple;Calidad
 E-0226;P-103-R27;Niebla salina;P-103-M01;;;h;Pendiente;Electrónica
-E-0227;P-103-R27;Niebla salina;P-103-M02;08/07/2026;105,45;h;Cumple;Electrónica
-E-0228;P-103-R27;Niebla salina;P-103-M03;11/07/2026;74,88;h;No cumple;Laboratorio externo
-E-0229;P-103-R28;Chorro de agua con boquilla;P-103-M01;26/04/2026;2,78;min;No cumple;Calidad
-E-0230;P-103-R28;Chorro de agua con boquilla;P-103-M02;30/10/2026;3,54;min;Cumple;Laboratorio externo
-E-0231;P-103-R28;Chorro de agua con boquilla;P-103-M03;;;min;Pendiente;Electrónica
+E-0227;P-103-R27;Niebla salina;P-103-M02;08/07/2026;26,36;h;Cumple;Electrónica
+E-0228;P-103-R27;Niebla salina;P-103-M03;11/07/2026;18,72;h;No cumple;Laboratorio externo
+E-0229;P-103-R28;Goteo sobre el equipo en reposo;P-103-M01;26/04/2026;9,27;min;No cumple;Calidad
+E-0230;P-103-R28;Goteo sobre el equipo en reposo;P-103-M02;30/10/2026;11,79;min;Cumple;Laboratorio externo
+E-0231;P-103-R28;Goteo sobre el equipo en reposo;P-103-M03;;;min;Pendiente;Electrónica
 E-0232;P-103-R30;Cronometraje de cinco unidades;P-103-M01;16/01/2026;11,06;min;Cumple;Calidad
 E-0233;P-103-R30;Cronometraje de cinco unidades;P-103-M02;20/01/2026;11,08;min;Cumple;Calidad
 E-0234;P-103-R30;Cronometraje de cinco unidades;P-103-M03;16/03/2026;9,04;min;Cumple;Electrónica
-E-0235;P-103-R31;Suma del escandallo;P-103-M01;07/09/2026;93,13;€;Cumple;Calidad
-E-0236;P-103-R31;Suma del escandallo;P-103-M02;06/06/2026;116,33;€;Cumple;Electrónica
-E-0237;P-103-R31;Suma del escandallo;P-103-M03;08/11/2026;92,76;€;Cumple;Calidad
+E-0235;P-103-R31;Suma del escandallo;P-103-M01;07/09/2026;29,49;€;Cumple;Calidad
+E-0236;P-103-R31;Suma del escandallo;P-103-M02;06/06/2026;36,84;€;Cumple;Electrónica
+E-0237;P-103-R31;Suma del escandallo;P-103-M03;08/11/2026;29,37;€;Cumple;Calidad
 E-0238;P-103-R32;Recuento en la lista de materiales;P-103-M01;14/03/2026;4;ref.;Cumple;Calidad
 E-0239;P-103-R32;Recuento en la lista de materiales;P-103-M02;;;ref.;Pendiente;Calidad
 E-0240;P-103-R32;Recuento en la lista de materiales;P-103-M03;19/10/2026;3;ref.;Cumple;Electrónica
@@ -245,261 +245,264 @@ E-0243;P-103-R34;Frotado manual;P-103-M03;27/02/2026;55;pasadas;Cumple;Laborator
 E-0244;P-103-R35;Revisión del registro;P-103-M01;07/09/2026;11;años;Cumple;Calidad
 E-0245;P-103-R35;Revisión del registro;P-103-M02;02/07/2026;12;años;Cumple;Laboratorio externo
 E-0246;P-103-R35;Revisión del registro;P-103-M03;20/09/2026;10;años;Cumple;Electrónica
-E-0247;P-104-R02;Caída sobre placa de acero;P-104-M01;09/06/2026;942,64;mm;Cumple;Calidad
-E-0248;P-104-R02;Caída sobre placa de acero;P-104-M02;11/08/2026;835,76;mm;Cumple;Electrónica
-E-0249;P-104-R02;Caída sobre placa de acero;P-104-M03;28/05/2026;826,67;mm;Cumple;Electrónica
-E-0250;P-104-R03;Fuerza con punzón y dinamómetro;P-104-M01;10/09/2026;296,81;N;Cumple;Calidad
-E-0251;P-104-R03;Fuerza con punzón y dinamómetro;P-104-M02;02/06/2026;287,87;N;Cumple;Calidad
-E-0252;P-104-R03;Fuerza con punzón y dinamómetro;P-104-M03;21/07/2026;280,44;N;Cumple;Calidad
-E-0253;P-104-R05;Galgas de espesores;P-104-M01;03/08/2026;0,32;mm;Cumple;Electrónica
-E-0254;P-104-R05;Galgas de espesores;P-104-M02;23/10/2026;0,33;mm;Cumple;Calidad
-E-0255;P-104-R05;Galgas de espesores;P-104-M03;24/08/2026;0,31;mm;Cumple;Calidad
-E-0256;P-104-R06;Llave dinamométrica;P-104-M01;27/11/2026;1,28;N·m;Cumple;Electrónica
-E-0257;P-104-R06;Llave dinamométrica;P-104-M02;06/05/2026;1,4;N·m;Cumple;Laboratorio externo
-E-0258;P-104-R06;Llave dinamométrica;P-104-M03;07/06/2026;0,98;N·m;No cumple;Laboratorio externo
-E-0259;P-104-R07;Banco de ciclos;P-104-M01;15/10/2026;108187;ciclos;Cumple;Calidad
-E-0260;P-104-R07;Banco de ciclos;P-104-M02;10/12/2026;113778;ciclos;Cumple;Calidad
-E-0261;P-104-R07;Banco de ciclos;P-104-M03;10/07/2026;76126;ciclos;No cumple;Calidad
-E-0262;P-104-R08;Dinamómetro en el mando;P-104-M01;18/11/2026;18,01;N;Cumple;Laboratorio externo
-E-0263;P-104-R08;Dinamómetro en el mando;P-104-M02;09/09/2026;15,24;N;Cumple;Calidad
-E-0264;P-104-R08;Dinamómetro en el mando;P-104-M03;15/07/2026;17,49;N;Cumple;Electrónica
-E-0265;P-104-R09;Termopares con el equipo a régimen;P-104-M01;04/10/2026;57,26;°C;Cumple;Electrónica
-E-0266;P-104-R09;Termopares con el equipo a régimen;P-104-M02;07/07/2026;48,91;°C;Cumple;Laboratorio externo
-E-0267;P-104-R09;Termopares con el equipo a régimen;P-104-M03;16/05/2026;58,66;°C;Cumple;Laboratorio externo
-E-0268;P-104-R10;Cámara climática, calor;P-104-M01;15/05/2026;51,9;°C;Cumple;Calidad
-E-0269;P-104-R10;Cámara climática, calor;P-104-M02;31/05/2026;54,69;°C;Cumple;Calidad
-E-0270;P-104-R10;Cámara climática, calor;P-104-M03;08/05/2026;55,23;°C;Cumple;Laboratorio externo
-E-0271;P-104-R11;Termopares en la placa;P-104-M01;01/09/2026;59,7;°C;Cumple;Electrónica
-E-0272;P-104-R11;Termopares en la placa;P-104-M02;28/06/2026;59,78;°C;Cumple;Calidad
-E-0273;P-104-R11;Termopares en la placa;P-104-M03;13/05/2026;67,81;°C;Cumple;Laboratorio externo
-E-0274;P-104-R12;Cronómetro y termopar;P-104-M01;02/10/2026;101,81;s;Cumple;Calidad
-E-0275;P-104-R12;Cronómetro y termopar;P-104-M02;29/05/2026;117,24;s;Cumple;Calidad
-E-0276;P-104-R12;Cronómetro y termopar;P-104-M03;22/11/2026;111,86;s;Cumple;Laboratorio externo
-E-0277;P-104-R13;Analizador de potencia;P-104-M01;13/11/2026;11,76;W;Cumple;Calidad
-E-0278;P-104-R13;Analizador de potencia;P-104-M02;07/09/2026;12,22;W;Cumple;Calidad
-E-0279;P-104-R13;Analizador de potencia;P-104-M03;21/07/2026;13,5;W;Cumple;Laboratorio externo
-E-0280;P-104-R14;Analizador de potencia, 30 min en reposo;P-104-M01;31/08/2026;0,49;W;Cumple;Calidad
-E-0281;P-104-R14;Analizador de potencia, 30 min en reposo;P-104-M02;16/06/2026;0,45;W;Cumple;Calidad
-E-0282;P-104-R14;Analizador de potencia, 30 min en reposo;P-104-M03;21/07/2026;0,49;W;Cumple;Calidad
-E-0283;P-104-R15;Medidor de aislamiento a 500 V;P-104-M01;17/05/2026;7,39;MΩ;Cumple;Calidad
-E-0284;P-104-R15;Medidor de aislamiento a 500 V;P-104-M02;08/08/2026;7,31;MΩ;Cumple;Laboratorio externo
-E-0285;P-104-R15;Medidor de aislamiento a 500 V;P-104-M03;13/09/2026;8,56;MΩ;Cumple;Electrónica
-E-0286;P-104-R17;Osciloscopio, carga máxima;P-104-M01;16/09/2026;5,35;V;Cumple;Calidad
-E-0287;P-104-R17;Osciloscopio, carga máxima;P-104-M02;04/11/2026;3,94;V;No cumple;Laboratorio externo
-E-0288;P-104-R17;Osciloscopio, carga máxima;P-104-M03;17/07/2026;5,39;V;Cumple;Calidad
-E-0289;P-104-R18;Osciloscopio, 20 MHz;P-104-M01;16/10/2026;46,18;mV;Cumple;Electrónica
-E-0290;P-104-R18;Osciloscopio, 20 MHz;P-104-M02;12/05/2026;37,75;mV;Cumple;Electrónica
-E-0291;P-104-R18;Osciloscopio, 20 MHz;P-104-M03;07/07/2026;53,66;mV;No cumple;Laboratorio externo
-E-0292;P-104-R19;Cámara termográfica;P-104-M01;21/11/2026;16,52;°C;Cumple;Electrónica
-E-0293;P-104-R19;Cámara termográfica;P-104-M02;24/10/2026;18,18;°C;Cumple;Laboratorio externo
-E-0294;P-104-R19;Cámara termográfica;P-104-M03;07/06/2026;18,89;°C;Cumple;Laboratorio externo
-E-0295;P-104-R20;Fuente regulable;P-104-M01;16/11/2026;74,03;%;Cumple;Calidad
-E-0296;P-104-R20;Fuente regulable;P-104-M02;21/05/2026;70,64;%;Cumple;Electrónica
-E-0297;P-104-R20;Fuente regulable;P-104-M03;05/11/2026;73,18;%;Cumple;Laboratorio externo
-E-0298;P-104-R22;Bloqueo provocado por depurador;P-104-M01;27/10/2026;546,9;ms;No cumple;Calidad
-E-0299;P-104-R22;Bloqueo provocado por depurador;P-104-M02;11/10/2026;407,33;ms;Cumple;Laboratorio externo
-E-0300;P-104-R22;Bloqueo provocado por depurador;P-104-M03;22/08/2026;460,48;ms;Cumple;Laboratorio externo
-E-0301;P-104-R26;Sonómetro a un metro;P-104-M01;21/11/2026;25,04;dB;Cumple;Calidad
-E-0302;P-104-R26;Sonómetro a un metro;P-104-M02;15/08/2026;25,89;dB;Cumple;Calidad
-E-0303;P-104-R26;Sonómetro a un metro;P-104-M03;12/09/2026;27,96;dB;Cumple;Laboratorio externo
-E-0304;P-104-R28;Chorro de agua con boquilla;P-104-M01;10/06/2026;2,29;min;No cumple;Electrónica
-E-0305;P-104-R28;Chorro de agua con boquilla;P-104-M02;09/07/2026;3,59;min;Cumple;Calidad
-E-0306;P-104-R28;Chorro de agua con boquilla;P-104-M03;12/10/2026;3,09;min;Cumple;Calidad
-E-0307;P-104-R30;Cronometraje de cinco unidades;P-104-M01;28/11/2026;9,32;min;Cumple;Laboratorio externo
-E-0308;P-104-R30;Cronometraje de cinco unidades;P-104-M02;05/06/2026;10;min;Cumple;Calidad
-E-0309;P-104-R30;Cronometraje de cinco unidades;P-104-M03;04/11/2026;9,35;min;Cumple;Calidad
-E-0310;P-104-R32;Recuento en la lista de materiales;P-104-M01;19/11/2026;3;ref.;Cumple;Calidad
-E-0311;P-104-R32;Recuento en la lista de materiales;P-104-M02;11/05/2026;3;ref.;Cumple;Electrónica
-E-0312;P-104-R32;Recuento en la lista de materiales;P-104-M03;16/08/2026;3;ref.;Cumple;Laboratorio externo
-E-0313;P-104-R33;Diez medidas con dos operarios;P-104-M01;13/09/2026;4,23;%;Cumple;Calidad
-E-0314;P-104-R33;Diez medidas con dos operarios;P-104-M02;22/08/2026;4,25;%;Cumple;Electrónica
-E-0315;P-104-R33;Diez medidas con dos operarios;P-104-M03;15/09/2026;4,87;%;Cumple;Laboratorio externo
-E-0316;P-104-R34;Frotado manual;P-104-M01;04/11/2026;56;pasadas;Cumple;Electrónica
-E-0317;P-104-R34;Frotado manual;P-104-M02;26/07/2026;51;pasadas;Cumple;Calidad
-E-0318;P-104-R34;Frotado manual;P-104-M03;12/09/2026;52;pasadas;Cumple;Calidad
-E-0319;P-104-R35;Revisión del registro;P-104-M01;18/05/2026;12;años;Cumple;Laboratorio externo
-E-0320;P-104-R35;Revisión del registro;P-104-M02;16/05/2026;12;años;Cumple;Calidad
-E-0321;P-104-R35;Revisión del registro;P-104-M03;28/05/2026;8;años;No cumple;Electrónica
-E-0322;P-105-R01;Pesada en báscula calibrada;P-105-M01;;;kg;Pendiente;Electrónica
-E-0323;P-105-R01;Pesada en báscula calibrada;P-105-M02;;;kg;Pendiente;Laboratorio externo
-E-0324;P-105-R01;Pesada en báscula calibrada;P-105-M03;;;kg;Pendiente;Laboratorio externo
-E-0325;P-105-R02;Caída sobre placa de acero;P-105-M01;;;mm;Pendiente;Calidad
-E-0326;P-105-R02;Caída sobre placa de acero;P-105-M02;21/01/2026;855,4;mm;Cumple;Calidad
-E-0327;P-105-R02;Caída sobre placa de acero;P-105-M03;;;mm;Pendiente;Calidad
-E-0328;P-105-R03;Fuerza con punzón y dinamómetro;P-105-M01;;;N;Pendiente;Calidad
-E-0329;P-105-R03;Fuerza con punzón y dinamómetro;P-105-M02;;;N;Pendiente;Calidad
-E-0330;P-105-R03;Fuerza con punzón y dinamómetro;P-105-M03;;;N;Pendiente;Calidad
-E-0331;P-105-R04;Flecha con reloj comparador;P-105-M01;07/10/2026;1,2;mm;Cumple;Calidad
-E-0332;P-105-R04;Flecha con reloj comparador;P-105-M02;;;mm;Pendiente;Electrónica
-E-0333;P-105-R04;Flecha con reloj comparador;P-105-M03;05/11/2026;1,23;mm;Cumple;Calidad
-E-0334;P-105-R05;Galgas de espesores;P-105-M01;;;mm;Pendiente;Calidad
-E-0335;P-105-R05;Galgas de espesores;P-105-M02;11/08/2026;0,38;mm;Cumple;Calidad
-E-0336;P-105-R05;Galgas de espesores;P-105-M03;24/11/2026;0,38;mm;Cumple;Laboratorio externo
-E-0337;P-105-R06;Llave dinamométrica;P-105-M01;04/04/2026;1,27;N·m;Cumple;Laboratorio externo
-E-0338;P-105-R06;Llave dinamométrica;P-105-M02;;;N·m;Pendiente;Electrónica
-E-0339;P-105-R06;Llave dinamométrica;P-105-M03;21/11/2026;1,33;N·m;Cumple;Calidad
-E-0340;P-105-R07;Banco de ciclos;P-105-M01;;;ciclos;Pendiente;Calidad
-E-0341;P-105-R07;Banco de ciclos;P-105-M02;17/11/2026;72476;ciclos;Cumple;Calidad
-E-0342;P-105-R07;Banco de ciclos;P-105-M03;23/07/2026;72721;ciclos;Cumple;Calidad
-E-0343;P-105-R08;Dinamómetro en el mando;P-105-M01;;;N;Pendiente;Laboratorio externo
-E-0344;P-105-R08;Dinamómetro en el mando;P-105-M02;;;N;Pendiente;Calidad
-E-0345;P-105-R08;Dinamómetro en el mando;P-105-M03;09/09/2026;24,82;N;No cumple;Calidad
-E-0346;P-105-R09;Termopares con el equipo a régimen;P-105-M01;;;°C;Pendiente;Laboratorio externo
-E-0347;P-105-R09;Termopares con el equipo a régimen;P-105-M02;;;°C;Pendiente;Laboratorio externo
-E-0348;P-105-R09;Termopares con el equipo a régimen;P-105-M03;08/02/2026;53,77;°C;Cumple;Calidad
-E-0349;P-105-R10;Cámara climática, calor;P-105-M01;;;°C;Pendiente;Calidad
-E-0350;P-105-R10;Cámara climática, calor;P-105-M02;;;°C;Pendiente;Laboratorio externo
-E-0351;P-105-R10;Cámara climática, calor;P-105-M03;;;°C;Pendiente;Calidad
-E-0352;P-105-R11;Termopares en la placa;P-105-M01;;;°C;Pendiente;Calidad
-E-0353;P-105-R11;Termopares en la placa;P-105-M02;;;°C;Pendiente;Electrónica
-E-0354;P-105-R11;Termopares en la placa;P-105-M03;;;°C;Pendiente;Calidad
-E-0355;P-105-R12;Cronómetro y termopar;P-105-M01;;;s;Pendiente;Calidad
-E-0356;P-105-R12;Cronómetro y termopar;P-105-M02;21/02/2026;107,47;s;Cumple;Electrónica
-E-0357;P-105-R12;Cronómetro y termopar;P-105-M03;;;s;Pendiente;Laboratorio externo
-E-0358;P-105-R13;Analizador de potencia;P-105-M01;;;W;Pendiente;Laboratorio externo
-E-0359;P-105-R13;Analizador de potencia;P-105-M02;;;W;Pendiente;Calidad
-E-0360;P-105-R13;Analizador de potencia;P-105-M03;27/04/2026;36,09;W;Cumple;Laboratorio externo
-E-0361;P-105-R14;Analizador de potencia, 30 min en reposo;P-105-M01;;;W;Pendiente;Electrónica
-E-0362;P-105-R14;Analizador de potencia, 30 min en reposo;P-105-M02;;;W;Pendiente;Laboratorio externo
-E-0363;P-105-R14;Analizador de potencia, 30 min en reposo;P-105-M03;;;W;Pendiente;Calidad
-E-0364;P-105-R15;Medidor de aislamiento a 500 V;P-105-M01;;;MΩ;Pendiente;Laboratorio externo
-E-0365;P-105-R15;Medidor de aislamiento a 500 V;P-105-M02;;;MΩ;Pendiente;Electrónica
-E-0366;P-105-R15;Medidor de aislamiento a 500 V;P-105-M03;10/07/2026;8,05;MΩ;Cumple;Electrónica
+E-0247;P-104-R01;Pesada en báscula calibrada;P-104-M01;08/08/2026;3,42;kg;No cumple;Laboratorio externo
+E-0248;P-104-R01;Pesada en báscula calibrada;P-104-M02;12/08/2026;2,5;kg;Cumple;Electrónica
+E-0249;P-104-R01;Pesada en báscula calibrada;P-104-M03;22/07/2026;3,5;kg;No cumple;Calidad
+E-0250;P-104-R02;Caída sobre placa de acero;P-104-M01;18/08/2026;923,38;mm;Cumple;Electrónica
+E-0251;P-104-R02;Caída sobre placa de acero;P-104-M02;05/08/2026;819,14;mm;Cumple;Electrónica
+E-0252;P-104-R02;Caída sobre placa de acero;P-104-M03;24/08/2026;980,77;mm;Cumple;Electrónica
+E-0253;P-104-R03;Fuerza con punzón y dinamómetro;P-104-M01;23/08/2026;289,3;N;Cumple;Calidad
+E-0254;P-104-R03;Fuerza con punzón y dinamómetro;P-104-M02;02/09/2026;280,12;N;Cumple;Calidad
+E-0255;P-104-R03;Fuerza con punzón y dinamómetro;P-104-M03;11/09/2026;300,16;N;Cumple;Electrónica
+E-0256;P-104-R04;Flecha con reloj comparador;P-104-M01;12/11/2026;1,19;mm;Cumple;Calidad
+E-0257;P-104-R04;Flecha con reloj comparador;P-104-M02;24/10/2026;1,72;mm;No cumple;Laboratorio externo
+E-0258;P-104-R04;Flecha con reloj comparador;P-104-M03;26/07/2026;1,38;mm;Cumple;Electrónica
+E-0259;P-104-R05;Galgas de espesores;P-104-M01;20/07/2026;0,37;mm;Cumple;Laboratorio externo
+E-0260;P-104-R05;Galgas de espesores;P-104-M02;24/09/2026;0,34;mm;Cumple;Laboratorio externo
+E-0261;P-104-R05;Galgas de espesores;P-104-M03;13/10/2026;0,32;mm;Cumple;Calidad
+E-0262;P-104-R06;Llave dinamométrica;P-104-M01;14/11/2026;1,35;N·m;Cumple;Electrónica
+E-0263;P-104-R06;Llave dinamométrica;P-104-M02;24/11/2026;1,4;N·m;Cumple;Calidad
+E-0264;P-104-R06;Llave dinamométrica;P-104-M03;15/09/2026;1,38;N·m;Cumple;Laboratorio externo
+E-0265;P-104-R07;Banco de ciclos;P-104-M01;23/07/2026;14854;ciclos;Cumple;Calidad
+E-0266;P-104-R07;Banco de ciclos;P-104-M02;23/11/2026;14144;ciclos;Cumple;Calidad
+E-0267;P-104-R07;Banco de ciclos;P-104-M03;29/08/2026;14989;ciclos;Cumple;Calidad
+E-0268;P-104-R09;Termopares con el equipo a régimen;P-104-M01;13/09/2026;52,79;°C;Cumple;Electrónica
+E-0269;P-104-R09;Termopares con el equipo a régimen;P-104-M02;05/09/2026;53,55;°C;Cumple;Calidad
+E-0270;P-104-R09;Termopares con el equipo a régimen;P-104-M03;16/11/2026;47,76;°C;Cumple;Electrónica
+E-0271;P-104-R10;Cámara climática, calor;P-104-M01;25/07/2026;42,74;°C;Cumple;Calidad
+E-0272;P-104-R10;Cámara climática, calor;P-104-M02;28/07/2026;33,54;°C;No cumple;Electrónica
+E-0273;P-104-R10;Cámara climática, calor;P-104-M03;30/07/2026;46,06;°C;Cumple;Electrónica
+E-0274;P-104-R11;Termopares en la placa;P-104-M01;03/09/2026;61,61;°C;Cumple;Calidad
+E-0275;P-104-R11;Termopares en la placa;P-104-M02;07/09/2026;66,23;°C;Cumple;Electrónica
+E-0276;P-104-R11;Termopares en la placa;P-104-M03;18/08/2026;61,94;°C;Cumple;Laboratorio externo
+E-0277;P-104-R12;Cronómetro y termopar;P-104-M01;29/10/2026;135,81;s;No cumple;Electrónica
+E-0278;P-104-R12;Cronómetro y termopar;P-104-M02;15/11/2026;117,09;s;Cumple;Calidad
+E-0279;P-104-R12;Cronómetro y termopar;P-104-M03;31/08/2026;109,12;s;Cumple;Calidad
+E-0280;P-104-R13;Analizador de potencia;P-104-M01;29/10/2026;1289,84;W;Cumple;Electrónica
+E-0281;P-104-R13;Analizador de potencia;P-104-M02;02/09/2026;1018,66;W;Cumple;Calidad
+E-0282;P-104-R13;Analizador de potencia;P-104-M03;14/11/2026;1238,03;W;Cumple;Electrónica
+E-0283;P-104-R15;Medidor de aislamiento a 500 V;P-104-M01;01/12/2026;7,88;MΩ;Cumple;Calidad
+E-0284;P-104-R15;Medidor de aislamiento a 500 V;P-104-M02;30/10/2026;5,81;MΩ;No cumple;Laboratorio externo
+E-0285;P-104-R15;Medidor de aislamiento a 500 V;P-104-M03;09/08/2026;7,67;MΩ;Cumple;Calidad
+E-0286;P-104-R16;Micróhmetro entre borne y chasis;P-104-M01;04/10/2026;0,09;Ω;Cumple;Electrónica
+E-0287;P-104-R16;Micróhmetro entre borne y chasis;P-104-M02;17/09/2026;0,09;Ω;Cumple;Calidad
+E-0288;P-104-R16;Micróhmetro entre borne y chasis;P-104-M03;27/10/2026;0,08;Ω;Cumple;Laboratorio externo
+E-0289;P-104-R17;Osciloscopio, carga máxima;P-104-M01;28/09/2026;5,89;V;Cumple;Calidad
+E-0290;P-104-R17;Osciloscopio, carga máxima;P-104-M02;13/08/2026;5,37;V;Cumple;Calidad
+E-0291;P-104-R17;Osciloscopio, carga máxima;P-104-M03;08/12/2026;5,63;V;Cumple;Laboratorio externo
+E-0292;P-104-R18;Osciloscopio, 20 MHz;P-104-M01;24/07/2026;41,13;mV;Cumple;Electrónica
+E-0293;P-104-R18;Osciloscopio, 20 MHz;P-104-M02;02/11/2026;48,28;mV;Cumple;Laboratorio externo
+E-0294;P-104-R18;Osciloscopio, 20 MHz;P-104-M03;27/11/2026;46,09;mV;Cumple;Calidad
+E-0295;P-104-R19;Cámara termográfica;P-104-M01;05/08/2026;21,76;°C;No cumple;Calidad
+E-0296;P-104-R19;Cámara termográfica;P-104-M02;16/11/2026;15,43;°C;Cumple;Electrónica
+E-0297;P-104-R19;Cámara termográfica;P-104-M03;06/08/2026;19,44;°C;Cumple;Calidad
+E-0298;P-104-R20;Fuente regulable;P-104-M01;18/09/2026;67,85;%;Cumple;Electrónica
+E-0299;P-104-R20;Fuente regulable;P-104-M02;10/08/2026;85,24;%;Cumple;Laboratorio externo
+E-0300;P-104-R20;Fuente regulable;P-104-M03;24/11/2026;78,94;%;Cumple;Calidad
+E-0301;P-104-R23;Lectura del registro;P-104-M01;25/08/2026;763;eventos;No cumple;Electrónica
+E-0302;P-104-R23;Lectura del registro;P-104-M02;23/09/2026;1197;eventos;Cumple;Calidad
+E-0303;P-104-R23;Lectura del registro;P-104-M03;14/08/2026;1030;eventos;Cumple;Calidad
+E-0304;P-104-R25;Informe de cobertura;P-104-M01;09/11/2026;90,38;%;Cumple;Calidad
+E-0305;P-104-R25;Informe de cobertura;P-104-M02;19/08/2026;83,86;%;Cumple;Calidad
+E-0306;P-104-R25;Informe de cobertura;P-104-M03;12/08/2026;91,65;%;Cumple;Electrónica
+E-0307;P-104-R26;Sonómetro a un metro;P-104-M01;30/11/2026;53,14;dB;Cumple;Calidad
+E-0308;P-104-R26;Sonómetro a un metro;P-104-M02;26/07/2026;45,28;dB;Cumple;Electrónica
+E-0309;P-104-R26;Sonómetro a un metro;P-104-M03;31/10/2026;48,36;dB;Cumple;Laboratorio externo
+E-0310;P-104-R27;Niebla salina;P-104-M01;28/11/2026;27,7;h;Cumple;Calidad
+E-0311;P-104-R27;Niebla salina;P-104-M02;06/11/2026;27,58;h;Cumple;Electrónica
+E-0312;P-104-R27;Niebla salina;P-104-M03;30/11/2026;24,63;h;Cumple;Laboratorio externo
+E-0313;P-104-R28;Goteo sobre el equipo en reposo;P-104-M01;06/10/2026;11,22;min;Cumple;Electrónica
+E-0314;P-104-R28;Goteo sobre el equipo en reposo;P-104-M02;08/12/2026;11,18;min;Cumple;Calidad
+E-0315;P-104-R28;Goteo sobre el equipo en reposo;P-104-M03;27/11/2026;10,48;min;Cumple;Calidad
+E-0316;P-104-R29;Mesa de vibración, tres ejes;P-104-M01;02/08/2026;37,07;min;Cumple;Laboratorio externo
+E-0317;P-104-R29;Mesa de vibración, tres ejes;P-104-M02;31/07/2026;36,98;min;Cumple;Calidad
+E-0318;P-104-R29;Mesa de vibración, tres ejes;P-104-M03;12/08/2026;24,85;min;No cumple;Electrónica
+E-0319;P-104-R31;Suma del escandallo;P-104-M01;02/08/2026;50,2;€;Cumple;Calidad
+E-0320;P-104-R31;Suma del escandallo;P-104-M02;30/11/2026;44,42;€;Cumple;Laboratorio externo
+E-0321;P-104-R31;Suma del escandallo;P-104-M03;13/08/2026;45,99;€;Cumple;Electrónica
+E-0322;P-104-R32;Recuento en la lista de materiales;P-104-M01;14/10/2026;3;ref.;Cumple;Laboratorio externo
+E-0323;P-104-R32;Recuento en la lista de materiales;P-104-M02;14/09/2026;4;ref.;Cumple;Calidad
+E-0324;P-104-R32;Recuento en la lista de materiales;P-104-M03;22/07/2026;3;ref.;Cumple;Calidad
+E-0325;P-104-R33;Diez medidas con dos operarios;P-104-M01;15/08/2026;5,99;%;No cumple;Calidad
+E-0326;P-104-R33;Diez medidas con dos operarios;P-104-M02;21/11/2026;3,83;%;Cumple;Calidad
+E-0327;P-104-R33;Diez medidas con dos operarios;P-104-M03;10/12/2026;6,09;%;No cumple;Calidad
+E-0328;P-104-R34;Frotado manual;P-104-M01;27/09/2026;38;pasadas;No cumple;Electrónica
+E-0329;P-104-R34;Frotado manual;P-104-M02;22/11/2026;61;pasadas;Cumple;Calidad
+E-0330;P-104-R34;Frotado manual;P-104-M03;06/12/2026;54;pasadas;Cumple;Laboratorio externo
+E-0331;P-104-R35;Revisión del registro;P-104-M01;17/08/2026;10;años;Cumple;Calidad
+E-0332;P-104-R35;Revisión del registro;P-104-M02;17/11/2026;12;años;Cumple;Laboratorio externo
+E-0333;P-104-R35;Revisión del registro;P-104-M03;01/08/2026;12;años;Cumple;Laboratorio externo
+E-0334;P-105-R02;Caída sobre placa de acero;P-105-M01;;;mm;Pendiente;Electrónica
+E-0335;P-105-R02;Caída sobre placa de acero;P-105-M02;;;mm;Pendiente;Electrónica
+E-0336;P-105-R02;Caída sobre placa de acero;P-105-M03;;;mm;Pendiente;Laboratorio externo
+E-0337;P-105-R03;Fuerza con punzón y dinamómetro;P-105-M01;;;N;Pendiente;Electrónica
+E-0338;P-105-R03;Fuerza con punzón y dinamómetro;P-105-M02;;;N;Pendiente;Calidad
+E-0339;P-105-R03;Fuerza con punzón y dinamómetro;P-105-M03;05/11/2026;277,21;N;Cumple;Calidad
+E-0340;P-105-R04;Flecha con reloj comparador;P-105-M01;;;mm;Pendiente;Laboratorio externo
+E-0341;P-105-R04;Flecha con reloj comparador;P-105-M02;19/07/2026;1,34;mm;Cumple;Calidad
+E-0342;P-105-R04;Flecha con reloj comparador;P-105-M03;;;mm;Pendiente;Laboratorio externo
+E-0343;P-105-R07;Banco de ciclos;P-105-M01;;;ciclos;Pendiente;Electrónica
+E-0344;P-105-R07;Banco de ciclos;P-105-M02;;;ciclos;Pendiente;Calidad
+E-0345;P-105-R07;Banco de ciclos;P-105-M03;;;ciclos;Pendiente;Electrónica
+E-0346;P-105-R08;Dinamómetro en el mando;P-105-M01;;;N;Pendiente;Laboratorio externo
+E-0347;P-105-R08;Dinamómetro en el mando;P-105-M02;;;N;Pendiente;Calidad
+E-0348;P-105-R08;Dinamómetro en el mando;P-105-M03;26/07/2026;17,91;N;Cumple;Electrónica
+E-0349;P-105-R09;Termopares con el equipo a régimen;P-105-M01;23/10/2026;46,25;°C;Cumple;Calidad
+E-0350;P-105-R09;Termopares con el equipo a régimen;P-105-M02;01/07/2026;53,73;°C;Cumple;Calidad
+E-0351;P-105-R09;Termopares con el equipo a régimen;P-105-M03;27/08/2026;45,11;°C;Cumple;Laboratorio externo
+E-0352;P-105-R10;Cámara climática, calor;P-105-M01;;;°C;Pendiente;Electrónica
+E-0353;P-105-R10;Cámara climática, calor;P-105-M02;;;°C;Pendiente;Laboratorio externo
+E-0354;P-105-R10;Cámara climática, calor;P-105-M03;;;°C;Pendiente;Calidad
+E-0355;P-105-R11;Termopares en la placa;P-105-M01;;;°C;Pendiente;Laboratorio externo
+E-0356;P-105-R11;Termopares en la placa;P-105-M02;;;°C;Pendiente;Calidad
+E-0357;P-105-R11;Termopares en la placa;P-105-M03;03/10/2026;58,29;°C;Cumple;Electrónica
+E-0358;P-105-R12;Cronómetro y termopar;P-105-M01;;;s;Pendiente;Calidad
+E-0359;P-105-R12;Cronómetro y termopar;P-105-M02;;;s;Pendiente;Calidad
+E-0360;P-105-R12;Cronómetro y termopar;P-105-M03;;;s;Pendiente;Calidad
+E-0361;P-105-R13;Analizador de potencia;P-105-M01;;;W;Pendiente;Electrónica
+E-0362;P-105-R13;Analizador de potencia;P-105-M02;;;W;Pendiente;Calidad
+E-0363;P-105-R13;Analizador de potencia;P-105-M03;;;W;Pendiente;Calidad
+E-0364;P-105-R14;Analizador de potencia, 30 min en reposo;P-105-M01;17/08/2026;0,4;W;Cumple;Electrónica
+E-0365;P-105-R14;Analizador de potencia, 30 min en reposo;P-105-M02;;;W;Pendiente;Calidad
+E-0366;P-105-R14;Analizador de potencia, 30 min en reposo;P-105-M03;;;W;Pendiente;Electrónica
 E-0367;P-105-R16;Micróhmetro entre borne y chasis;P-105-M01;;;Ω;Pendiente;Calidad
-E-0368;P-105-R16;Micróhmetro entre borne y chasis;P-105-M02;;;Ω;Pendiente;Calidad
-E-0369;P-105-R16;Micróhmetro entre borne y chasis;P-105-M03;;;Ω;Pendiente;Calidad
-E-0370;P-105-R17;Osciloscopio, carga máxima;P-105-M01;;;V;Pendiente;Electrónica
-E-0371;P-105-R17;Osciloscopio, carga máxima;P-105-M02;;;V;Pendiente;Calidad
+E-0368;P-105-R16;Micróhmetro entre borne y chasis;P-105-M02;;;Ω;Pendiente;Laboratorio externo
+E-0369;P-105-R16;Micróhmetro entre borne y chasis;P-105-M03;;;Ω;Pendiente;Laboratorio externo
+E-0370;P-105-R17;Osciloscopio, carga máxima;P-105-M01;26/09/2026;5,35;V;Cumple;Calidad
+E-0371;P-105-R17;Osciloscopio, carga máxima;P-105-M02;;;V;Pendiente;Electrónica
 E-0372;P-105-R17;Osciloscopio, carga máxima;P-105-M03;;;V;Pendiente;Calidad
-E-0373;P-105-R18;Osciloscopio, 20 MHz;P-105-M01;06/04/2026;40,25;mV;Cumple;Electrónica
+E-0373;P-105-R18;Osciloscopio, 20 MHz;P-105-M01;04/10/2026;43,58;mV;Cumple;Electrónica
 E-0374;P-105-R18;Osciloscopio, 20 MHz;P-105-M02;;;mV;Pendiente;Calidad
-E-0375;P-105-R18;Osciloscopio, 20 MHz;P-105-M03;;;mV;Pendiente;Electrónica
-E-0376;P-105-R20;Fuente regulable;P-105-M01;;;%;Pendiente;Calidad
-E-0377;P-105-R20;Fuente regulable;P-105-M02;;;%;Pendiente;Laboratorio externo
-E-0378;P-105-R20;Fuente regulable;P-105-M03;;;%;Pendiente;Laboratorio externo
-E-0379;P-105-R21;Captura con analizador lógico;P-105-M01;26/06/2026;130,96;ms;Cumple;Calidad
-E-0380;P-105-R21;Captura con analizador lógico;P-105-M02;;;ms;Pendiente;Electrónica
-E-0381;P-105-R21;Captura con analizador lógico;P-105-M03;;;ms;Pendiente;Calidad
-E-0382;P-105-R22;Bloqueo provocado por depurador;P-105-M01;12/07/2026;435,8;ms;Cumple;Electrónica
-E-0383;P-105-R22;Bloqueo provocado por depurador;P-105-M02;;;ms;Pendiente;Calidad
-E-0384;P-105-R22;Bloqueo provocado por depurador;P-105-M03;;;ms;Pendiente;Laboratorio externo
-E-0385;P-105-R23;Lectura del registro;P-105-M01;28/05/2026;1098;eventos;Cumple;Electrónica
-E-0386;P-105-R23;Lectura del registro;P-105-M02;06/08/2026;1027;eventos;Cumple;Electrónica
-E-0387;P-105-R23;Lectura del registro;P-105-M03;;;eventos;Pendiente;Electrónica
-E-0388;P-105-R24;Comparación con sonda patrón;P-105-M01;14/03/2026;1,3;°C;Cumple;Calidad
-E-0389;P-105-R24;Comparación con sonda patrón;P-105-M02;17/01/2026;1,16;°C;Cumple;Calidad
-E-0390;P-105-R24;Comparación con sonda patrón;P-105-M03;30/05/2026;1,24;°C;Cumple;Electrónica
-E-0391;P-105-R25;Informe de cobertura;P-105-M01;17/05/2026;93,11;%;Cumple;Electrónica
-E-0392;P-105-R25;Informe de cobertura;P-105-M02;16/05/2026;86,35;%;Cumple;Laboratorio externo
-E-0393;P-105-R25;Informe de cobertura;P-105-M03;31/10/2026;89,06;%;Cumple;Calidad
-E-0394;P-105-R26;Sonómetro a un metro;P-105-M01;;;dB;Pendiente;Laboratorio externo
-E-0395;P-105-R26;Sonómetro a un metro;P-105-M02;;;dB;Pendiente;Calidad
-E-0396;P-105-R26;Sonómetro a un metro;P-105-M03;;;dB;Pendiente;Laboratorio externo
-E-0397;P-105-R27;Niebla salina;P-105-M01;16/08/2026;25,27;h;Cumple;Laboratorio externo
-E-0398;P-105-R27;Niebla salina;P-105-M02;;;h;Pendiente;Laboratorio externo
-E-0399;P-105-R27;Niebla salina;P-105-M03;12/09/2026;27,02;h;Cumple;Calidad
-E-0400;P-105-R28;Chorro de agua con boquilla;P-105-M01;;;min;Pendiente;Electrónica
-E-0401;P-105-R28;Chorro de agua con boquilla;P-105-M02;07/11/2026;1,02;min;Cumple;Calidad
-E-0402;P-105-R28;Chorro de agua con boquilla;P-105-M03;;;min;Pendiente;Calidad
-E-0403;P-105-R29;Mesa de vibración, tres ejes;P-105-M01;;;min;Pendiente;Electrónica
-E-0404;P-105-R29;Mesa de vibración, tres ejes;P-105-M02;;;min;Pendiente;Electrónica
-E-0405;P-105-R29;Mesa de vibración, tres ejes;P-105-M03;;;min;Pendiente;Laboratorio externo
-E-0406;P-105-R30;Cronometraje de cinco unidades;P-105-M01;09/06/2026;11,49;min;Cumple;Laboratorio externo
-E-0407;P-105-R30;Cronometraje de cinco unidades;P-105-M02;;;min;Pendiente;Electrónica
-E-0408;P-105-R30;Cronometraje de cinco unidades;P-105-M03;;;min;Pendiente;Calidad
-E-0409;P-105-R32;Recuento en la lista de materiales;P-105-M01;;;ref.;Pendiente;Electrónica
-E-0410;P-105-R32;Recuento en la lista de materiales;P-105-M02;;;ref.;Pendiente;Electrónica
-E-0411;P-105-R32;Recuento en la lista de materiales;P-105-M03;;;ref.;Pendiente;Laboratorio externo
-E-0412;P-105-R33;Diez medidas con dos operarios;P-105-M01;;;%;Pendiente;Calidad
-E-0413;P-105-R33;Diez medidas con dos operarios;P-105-M02;;;%;Pendiente;Laboratorio externo
-E-0414;P-105-R33;Diez medidas con dos operarios;P-105-M03;;;%;Pendiente;Calidad
+E-0375;P-105-R18;Osciloscopio, 20 MHz;P-105-M03;;;mV;Pendiente;Laboratorio externo
+E-0376;P-105-R19;Cámara termográfica;P-105-M01;12/09/2026;18,05;°C;Cumple;Electrónica
+E-0377;P-105-R19;Cámara termográfica;P-105-M02;17/10/2026;19,46;°C;Cumple;Electrónica
+E-0378;P-105-R19;Cámara termográfica;P-105-M03;;;°C;Pendiente;Electrónica
+E-0379;P-105-R20;Fuente regulable;P-105-M01;05/08/2026;77,72;%;Cumple;Calidad
+E-0380;P-105-R20;Fuente regulable;P-105-M02;08/07/2026;69,3;%;Cumple;Calidad
+E-0381;P-105-R20;Fuente regulable;P-105-M03;13/09/2026;74,1;%;Cumple;Electrónica
+E-0382;P-105-R21;Captura con analizador lógico;P-105-M01;06/09/2026;125,42;ms;Cumple;Electrónica
+E-0383;P-105-R21;Captura con analizador lógico;P-105-M02;06/09/2026;138,1;ms;Cumple;Laboratorio externo
+E-0384;P-105-R21;Captura con analizador lógico;P-105-M03;29/11/2026;133,01;ms;Cumple;Calidad
+E-0385;P-105-R22;Bloqueo provocado por depurador;P-105-M01;;;ms;Pendiente;Laboratorio externo
+E-0386;P-105-R22;Bloqueo provocado por depurador;P-105-M02;;;ms;Pendiente;Calidad
+E-0387;P-105-R22;Bloqueo provocado por depurador;P-105-M03;;;ms;Pendiente;Electrónica
+E-0388;P-105-R23;Lectura del registro;P-105-M01;30/10/2026;977;eventos;No cumple;Laboratorio externo
+E-0389;P-105-R23;Lectura del registro;P-105-M02;10/08/2026;1041;eventos;Cumple;Laboratorio externo
+E-0390;P-105-R23;Lectura del registro;P-105-M03;;;eventos;Pendiente;Calidad
+E-0391;P-105-R24;Comparación con sonda patrón;P-105-M01;07/08/2026;1,37;°C;Cumple;Electrónica
+E-0392;P-105-R24;Comparación con sonda patrón;P-105-M02;10/11/2026;1,2;°C;Cumple;Calidad
+E-0393;P-105-R24;Comparación con sonda patrón;P-105-M03;17/07/2026;1,47;°C;Cumple;Calidad
+E-0394;P-105-R25;Informe de cobertura;P-105-M01;;;%;Pendiente;Electrónica
+E-0395;P-105-R25;Informe de cobertura;P-105-M02;;;%;Pendiente;Laboratorio externo
+E-0396;P-105-R25;Informe de cobertura;P-105-M03;;;%;Pendiente;Laboratorio externo
+E-0397;P-105-R26;Sonómetro a un metro;P-105-M01;25/10/2026;43,2;dB;Cumple;Electrónica
+E-0398;P-105-R26;Sonómetro a un metro;P-105-M02;;;dB;Pendiente;Calidad
+E-0399;P-105-R26;Sonómetro a un metro;P-105-M03;11/09/2026;57,91;dB;No cumple;Calidad
+E-0400;P-105-R27;Niebla salina;P-105-M01;;;h;Pendiente;Calidad
+E-0401;P-105-R27;Niebla salina;P-105-M02;;;h;Pendiente;Laboratorio externo
+E-0402;P-105-R27;Niebla salina;P-105-M03;;;h;Pendiente;Calidad
+E-0403;P-105-R28;Goteo sobre el equipo en reposo;P-105-M01;;;min;Pendiente;Electrónica
+E-0404;P-105-R28;Goteo sobre el equipo en reposo;P-105-M02;10/09/2026;10,42;min;Cumple;Calidad
+E-0405;P-105-R28;Goteo sobre el equipo en reposo;P-105-M03;;;min;Pendiente;Electrónica
+E-0406;P-105-R30;Cronometraje de cinco unidades;P-105-M01;;;min;Pendiente;Laboratorio externo
+E-0407;P-105-R30;Cronometraje de cinco unidades;P-105-M02;;;min;Pendiente;Laboratorio externo
+E-0408;P-105-R30;Cronometraje de cinco unidades;P-105-M03;;;min;Pendiente;Laboratorio externo
+E-0409;P-105-R31;Suma del escandallo;P-105-M01;19/08/2026;55,42;€;Cumple;Calidad
+E-0410;P-105-R31;Suma del escandallo;P-105-M02;;;€;Pendiente;Laboratorio externo
+E-0411;P-105-R31;Suma del escandallo;P-105-M03;;;€;Pendiente;Calidad
+E-0412;P-105-R32;Recuento en la lista de materiales;P-105-M01;;;ref.;Pendiente;Laboratorio externo
+E-0413;P-105-R32;Recuento en la lista de materiales;P-105-M02;;;ref.;Pendiente;Electrónica
+E-0414;P-105-R32;Recuento en la lista de materiales;P-105-M03;;;ref.;Pendiente;Calidad
 E-0415;P-105-R34;Frotado manual;P-105-M01;;;pasadas;Pendiente;Electrónica
-E-0416;P-105-R34;Frotado manual;P-105-M02;12/11/2026;53;pasadas;Cumple;Calidad
-E-0417;P-105-R34;Frotado manual;P-105-M03;;;pasadas;Pendiente;Laboratorio externo
-E-0418;P-105-R35;Revisión del registro;P-105-M01;08/06/2026;12;años;Cumple;Laboratorio externo
-E-0419;P-105-R35;Revisión del registro;P-105-M02;;;años;Pendiente;Laboratorio externo
-E-0420;P-105-R35;Revisión del registro;P-105-M03;;;años;Pendiente;Calidad
-E-0421;P-106-R01;Pesada en báscula calibrada;P-106-M01;;;kg;Pendiente;Laboratorio externo
-E-0422;P-106-R01;Pesada en báscula calibrada;P-106-M02;23/08/2026;33,81;kg;Cumple;Calidad
-E-0423;P-106-R01;Pesada en báscula calibrada;P-106-M03;03/03/2026;31,99;kg;Cumple;Calidad
-E-0424;P-106-R02;Caída sobre placa de acero;P-106-M01;;;mm;Pendiente;Calidad
-E-0425;P-106-R02;Caída sobre placa de acero;P-106-M02;13/07/2026;106,86;mm;Cumple;Laboratorio externo
-E-0426;P-106-R02;Caída sobre placa de acero;P-106-M03;14/08/2026;116,06;mm;Cumple;Electrónica
-E-0427;P-106-R03;Fuerza con punzón y dinamómetro;P-106-M01;;;N;Pendiente;Calidad
-E-0428;P-106-R03;Fuerza con punzón y dinamómetro;P-106-M02;;;N;Pendiente;Calidad
-E-0429;P-106-R03;Fuerza con punzón y dinamómetro;P-106-M03;03/05/2026;929,36;N;Cumple;Calidad
-E-0430;P-106-R04;Flecha con reloj comparador;P-106-M01;04/11/2026;1,69;mm;No cumple;Laboratorio externo
-E-0431;P-106-R04;Flecha con reloj comparador;P-106-M02;;;mm;Pendiente;Electrónica
-E-0432;P-106-R04;Flecha con reloj comparador;P-106-M03;09/01/2026;1,78;mm;No cumple;Electrónica
-E-0433;P-106-R05;Galgas de espesores;P-106-M01;03/04/2026;0,32;mm;Cumple;Calidad
-E-0434;P-106-R05;Galgas de espesores;P-106-M02;23/07/2026;0,32;mm;Cumple;Electrónica
-E-0435;P-106-R05;Galgas de espesores;P-106-M03;;;mm;Pendiente;Calidad
-E-0436;P-106-R07;Banco de ciclos;P-106-M01;18/11/2026;19548;ciclos;No cumple;Calidad
-E-0437;P-106-R07;Banco de ciclos;P-106-M02;10/10/2026;21515;ciclos;Cumple;Electrónica
-E-0438;P-106-R07;Banco de ciclos;P-106-M03;13/10/2026;20707;ciclos;Cumple;Laboratorio externo
-E-0439;P-106-R08;Dinamómetro en el mando;P-106-M01;;;N;Pendiente;Electrónica
-E-0440;P-106-R08;Dinamómetro en el mando;P-106-M02;27/08/2026;23,96;N;No cumple;Electrónica
-E-0441;P-106-R08;Dinamómetro en el mando;P-106-M03;;;N;Pendiente;Laboratorio externo
-E-0442;P-106-R09;Termopares con el equipo a régimen;P-106-M01;04/07/2026;66,69;°C;No cumple;Electrónica
-E-0443;P-106-R09;Termopares con el equipo a régimen;P-106-M02;01/03/2026;45,96;°C;Cumple;Laboratorio externo
-E-0444;P-106-R09;Termopares con el equipo a régimen;P-106-M03;21/03/2026;57,73;°C;Cumple;Electrónica
-E-0445;P-106-R10;Cámara climática, calor;P-106-M01;24/09/2026;42,33;°C;Cumple;Calidad
-E-0446;P-106-R10;Cámara climática, calor;P-106-M02;18/05/2026;38,63;°C;Cumple;Electrónica
-E-0447;P-106-R10;Cámara climática, calor;P-106-M03;14/11/2026;36,98;°C;Cumple;Laboratorio externo
-E-0448;P-106-R11;Termopares en la placa;P-106-M01;16/02/2026;88,41;°C;No cumple;Electrónica
+E-0416;P-105-R34;Frotado manual;P-105-M02;;;pasadas;Pendiente;Laboratorio externo
+E-0417;P-105-R34;Frotado manual;P-105-M03;24/10/2026;61;pasadas;Cumple;Laboratorio externo
+E-0418;P-106-R01;Pesada en báscula calibrada;P-106-M01;06/05/2026;6,83;kg;No cumple;Calidad
+E-0419;P-106-R01;Pesada en báscula calibrada;P-106-M02;;;kg;Pendiente;Laboratorio externo
+E-0420;P-106-R01;Pesada en báscula calibrada;P-106-M03;29/06/2026;4,89;kg;Cumple;Laboratorio externo
+E-0421;P-106-R02;Caída sobre placa de acero;P-106-M01;06/07/2026;102,19;mm;Cumple;Laboratorio externo
+E-0422;P-106-R02;Caída sobre placa de acero;P-106-M02;;;mm;Pendiente;Calidad
+E-0423;P-106-R02;Caída sobre placa de acero;P-106-M03;13/11/2026;116,29;mm;Cumple;Laboratorio externo
+E-0424;P-106-R03;Fuerza con punzón y dinamómetro;P-106-M01;08/01/2026;1062,9;N;Cumple;Calidad
+E-0425;P-106-R03;Fuerza con punzón y dinamómetro;P-106-M02;;;N;Pendiente;Electrónica
+E-0426;P-106-R03;Fuerza con punzón y dinamómetro;P-106-M03;;;N;Pendiente;Calidad
+E-0427;P-106-R04;Flecha con reloj comparador;P-106-M01;05/10/2026;1,46;mm;Cumple;Calidad
+E-0428;P-106-R04;Flecha con reloj comparador;P-106-M02;23/07/2026;1,36;mm;Cumple;Calidad
+E-0429;P-106-R04;Flecha con reloj comparador;P-106-M03;13/06/2026;1,25;mm;Cumple;Calidad
+E-0430;P-106-R05;Galgas de espesores;P-106-M01;;;mm;Pendiente;Electrónica
+E-0431;P-106-R05;Galgas de espesores;P-106-M02;;;mm;Pendiente;Laboratorio externo
+E-0432;P-106-R05;Galgas de espesores;P-106-M03;01/02/2026;0,35;mm;Cumple;Laboratorio externo
+E-0433;P-106-R06;Llave dinamométrica;P-106-M01;23/06/2026;8,36;N·m;Cumple;Calidad
+E-0434;P-106-R06;Llave dinamométrica;P-106-M02;24/03/2026;8,86;N·m;Cumple;Electrónica
+E-0435;P-106-R06;Llave dinamométrica;P-106-M03;;;N·m;Pendiente;Electrónica
+E-0436;P-106-R07;Banco de ciclos;P-106-M01;19/08/2026;44858;ciclos;Cumple;Electrónica
+E-0437;P-106-R07;Banco de ciclos;P-106-M02;17/11/2026;37771;ciclos;No cumple;Laboratorio externo
+E-0438;P-106-R07;Banco de ciclos;P-106-M03;19/02/2026;48789;ciclos;Cumple;Electrónica
+E-0439;P-106-R08;Dinamómetro en el mando;P-106-M01;08/09/2026;16,29;N;Cumple;Calidad
+E-0440;P-106-R08;Dinamómetro en el mando;P-106-M02;06/03/2026;18,3;N;Cumple;Calidad
+E-0441;P-106-R08;Dinamómetro en el mando;P-106-M03;;;N;Pendiente;Calidad
+E-0442;P-106-R09;Termopares con el equipo a régimen;P-106-M01;;;°C;Pendiente;Calidad
+E-0443;P-106-R09;Termopares con el equipo a régimen;P-106-M02;;;°C;Pendiente;Electrónica
+E-0444;P-106-R09;Termopares con el equipo a régimen;P-106-M03;;;°C;Pendiente;Calidad
+E-0445;P-106-R10;Cámara climática, calor;P-106-M01;;;°C;Pendiente;Calidad
+E-0446;P-106-R10;Cámara climática, calor;P-106-M02;28/10/2026;47,8;°C;Cumple;Electrónica
+E-0447;P-106-R10;Cámara climática, calor;P-106-M03;18/02/2026;46,17;°C;Cumple;Calidad
+E-0448;P-106-R11;Termopares en la placa;P-106-M01;16/05/2026;68,74;°C;Cumple;Electrónica
 E-0449;P-106-R11;Termopares en la placa;P-106-M02;;;°C;Pendiente;Electrónica
 E-0450;P-106-R11;Termopares en la placa;P-106-M03;;;°C;Pendiente;Calidad
-E-0451;P-106-R12;Cronómetro y termopar;P-106-M01;;;s;Pendiente;Calidad
-E-0452;P-106-R12;Cronómetro y termopar;P-106-M02;;;s;Pendiente;Calidad
-E-0453;P-106-R12;Cronómetro y termopar;P-106-M03;21/08/2026;98,28;s;Cumple;Calidad
-E-0454;P-106-R14;Analizador de potencia, 30 min en reposo;P-106-M01;21/09/2026;0,47;W;Cumple;Calidad
-E-0455;P-106-R14;Analizador de potencia, 30 min en reposo;P-106-M02;;;W;Pendiente;Calidad
-E-0456;P-106-R14;Analizador de potencia, 30 min en reposo;P-106-M03;25/10/2026;0,4;W;Cumple;Electrónica
-E-0457;P-106-R15;Medidor de aislamiento a 500 V;P-106-M01;23/10/2026;6,73;MΩ;No cumple;Electrónica
-E-0458;P-106-R15;Medidor de aislamiento a 500 V;P-106-M02;13/05/2026;7,58;MΩ;Cumple;Electrónica
-E-0459;P-106-R15;Medidor de aislamiento a 500 V;P-106-M03;;;MΩ;Pendiente;Electrónica
-E-0460;P-106-R16;Micróhmetro entre borne y chasis;P-106-M01;;;Ω;Pendiente;Calidad
-E-0461;P-106-R16;Micróhmetro entre borne y chasis;P-106-M02;08/07/2026;0,09;Ω;Cumple;Calidad
-E-0462;P-106-R16;Micróhmetro entre borne y chasis;P-106-M03;27/04/2026;0,1;Ω;Cumple;Laboratorio externo
-E-0463;P-106-R18;Osciloscopio, 20 MHz;P-106-M01;;;mV;Pendiente;Electrónica
-E-0464;P-106-R18;Osciloscopio, 20 MHz;P-106-M02;;;mV;Pendiente;Calidad
-E-0465;P-106-R18;Osciloscopio, 20 MHz;P-106-M03;05/03/2026;45,18;mV;Cumple;Electrónica
-E-0466;P-106-R21;Captura con analizador lógico;P-106-M01;;;ms;Pendiente;Laboratorio externo
-E-0467;P-106-R21;Captura con analizador lógico;P-106-M02;;;ms;Pendiente;Laboratorio externo
-E-0468;P-106-R21;Captura con analizador lógico;P-106-M03;02/10/2026;125,19;ms;Cumple;Calidad
-E-0469;P-106-R22;Bloqueo provocado por depurador;P-106-M01;22/02/2026;441,4;ms;Cumple;Electrónica
-E-0470;P-106-R22;Bloqueo provocado por depurador;P-106-M02;;;ms;Pendiente;Electrónica
-E-0471;P-106-R22;Bloqueo provocado por depurador;P-106-M03;;;ms;Pendiente;Calidad
-E-0472;P-106-R24;Comparación con sonda patrón;P-106-M01;;;°C;Pendiente;Calidad
-E-0473;P-106-R24;Comparación con sonda patrón;P-106-M02;22/11/2026;1,29;°C;Cumple;Laboratorio externo
-E-0474;P-106-R24;Comparación con sonda patrón;P-106-M03;;;°C;Pendiente;Laboratorio externo
-E-0475;P-106-R25;Informe de cobertura;P-106-M01;;;%;Pendiente;Electrónica
-E-0476;P-106-R25;Informe de cobertura;P-106-M02;;;%;Pendiente;Laboratorio externo
-E-0477;P-106-R25;Informe de cobertura;P-106-M03;25/03/2026;89,02;%;Cumple;Laboratorio externo
-E-0478;P-106-R26;Sonómetro a un metro;P-106-M01;;;dB;Pendiente;Electrónica
-E-0479;P-106-R26;Sonómetro a un metro;P-106-M02;13/11/2026;53,01;dB;Cumple;Calidad
-E-0480;P-106-R26;Sonómetro a un metro;P-106-M03;;;dB;Pendiente;Calidad
-E-0481;P-106-R27;Niebla salina;P-106-M01;06/04/2026;26,6;h;Cumple;Laboratorio externo
-E-0482;P-106-R27;Niebla salina;P-106-M02;04/07/2026;29,28;h;Cumple;Laboratorio externo
-E-0483;P-106-R27;Niebla salina;P-106-M03;;;h;Pendiente;Calidad
-E-0484;P-106-R29;Mesa de vibración, tres ejes;P-106-M01;;;min;Pendiente;Electrónica
-E-0485;P-106-R29;Mesa de vibración, tres ejes;P-106-M02;22/09/2026;33,97;min;Cumple;Calidad
-E-0486;P-106-R29;Mesa de vibración, tres ejes;P-106-M03;;;min;Pendiente;Calidad
-E-0487;P-106-R30;Cronometraje de cinco unidades;P-106-M01;18/06/2026;72,22;min;Cumple;Laboratorio externo
-E-0488;P-106-R30;Cronometraje de cinco unidades;P-106-M02;08/11/2026;82,84;min;Cumple;Laboratorio externo
-E-0489;P-106-R30;Cronometraje de cinco unidades;P-106-M03;10/11/2026;74,25;min;Cumple;Laboratorio externo
-E-0490;P-106-R31;Suma del escandallo;P-106-M01;18/02/2026;904,8;€;Cumple;Calidad
-E-0491;P-106-R31;Suma del escandallo;P-106-M02;21/02/2026;957,92;€;Cumple;Electrónica
-E-0492;P-106-R31;Suma del escandallo;P-106-M03;28/03/2026;1104,68;€;No cumple;Calidad
-E-0493;P-106-R32;Recuento en la lista de materiales;P-106-M01;;;ref.;Pendiente;Electrónica
-E-0494;P-106-R32;Recuento en la lista de materiales;P-106-M02;22/06/2026;3;ref.;Cumple;Calidad
-E-0495;P-106-R32;Recuento en la lista de materiales;P-106-M03;06/10/2026;4;ref.;Cumple;Calidad
-E-0496;P-106-R33;Diez medidas con dos operarios;P-106-M01;03/03/2026;4,33;%;Cumple;Calidad
-E-0497;P-106-R33;Diez medidas con dos operarios;P-106-M02;;;%;Pendiente;Calidad
-E-0498;P-106-R33;Diez medidas con dos operarios;P-106-M03;;;%;Pendiente;Calidad
-E-0499;P-106-R34;Frotado manual;P-106-M01;16/08/2026;62;pasadas;Cumple;Calidad
-E-0500;P-106-R34;Frotado manual;P-106-M02;04/12/2026;57;pasadas;Cumple;Laboratorio externo
-E-0501;P-106-R34;Frotado manual;P-106-M03;;;pasadas;Pendiente;Calidad
-E-0502;P-106-R35;Revisión del registro;P-106-M01;;;años;Pendiente;Laboratorio externo
-E-0503;P-106-R35;Revisión del registro;P-106-M02;04/07/2026;12;años;Cumple;Calidad
-E-0504;P-106-R35;Revisión del registro;P-106-M03;26/07/2026;10;años;Cumple;Laboratorio externo
+E-0451;P-106-R12;Cronómetro y termopar;P-106-M01;11/07/2026;97,64;s;Cumple;Calidad
+E-0452;P-106-R12;Cronómetro y termopar;P-106-M02;30/04/2026;115,92;s;Cumple;Laboratorio externo
+E-0453;P-106-R12;Cronómetro y termopar;P-106-M03;08/08/2026;109,66;s;Cumple;Calidad
+E-0454;P-106-R13;Analizador de potencia;P-106-M01;;;W;Pendiente;Calidad
+E-0455;P-106-R13;Analizador de potencia;P-106-M02;08/03/2026;40,66;W;Cumple;Electrónica
+E-0456;P-106-R13;Analizador de potencia;P-106-M03;18/02/2026;41,19;W;Cumple;Laboratorio externo
+E-0457;P-106-R14;Analizador de potencia, 30 min en reposo;P-106-M01;;;W;Pendiente;Calidad
+E-0458;P-106-R14;Analizador de potencia, 30 min en reposo;P-106-M02;11/06/2026;0,43;W;Cumple;Calidad
+E-0459;P-106-R14;Analizador de potencia, 30 min en reposo;P-106-M03;;;W;Pendiente;Calidad
+E-0460;P-106-R15;Medidor de aislamiento a 500 V;P-106-M01;18/07/2026;7,77;MΩ;Cumple;Electrónica
+E-0461;P-106-R15;Medidor de aislamiento a 500 V;P-106-M02;;;MΩ;Pendiente;Calidad
+E-0462;P-106-R15;Medidor de aislamiento a 500 V;P-106-M03;27/07/2026;7,7;MΩ;Cumple;Electrónica
+E-0463;P-106-R17;Osciloscopio, carga máxima;P-106-M01;25/11/2026;5,42;V;Cumple;Laboratorio externo
+E-0464;P-106-R17;Osciloscopio, carga máxima;P-106-M02;;;V;Pendiente;Laboratorio externo
+E-0465;P-106-R17;Osciloscopio, carga máxima;P-106-M03;29/04/2026;5,36;V;Cumple;Electrónica
+E-0466;P-106-R18;Osciloscopio, 20 MHz;P-106-M01;;;mV;Pendiente;Laboratorio externo
+E-0467;P-106-R18;Osciloscopio, 20 MHz;P-106-M02;28/03/2026;44,37;mV;Cumple;Laboratorio externo
+E-0468;P-106-R18;Osciloscopio, 20 MHz;P-106-M03;21/08/2026;47,82;mV;Cumple;Electrónica
+E-0469;P-106-R19;Cámara termográfica;P-106-M01;25/11/2026;15,08;°C;Cumple;Calidad
+E-0470;P-106-R19;Cámara termográfica;P-106-M02;;;°C;Pendiente;Calidad
+E-0471;P-106-R19;Cámara termográfica;P-106-M03;24/08/2026;15,87;°C;Cumple;Laboratorio externo
+E-0472;P-106-R20;Fuente regulable;P-106-M01;07/07/2026;109,79;%;No cumple;Laboratorio externo
+E-0473;P-106-R20;Fuente regulable;P-106-M02;;;%;Pendiente;Calidad
+E-0474;P-106-R20;Fuente regulable;P-106-M03;03/10/2026;86,98;%;Cumple;Electrónica
+E-0475;P-106-R21;Captura con analizador lógico;P-106-M01;;;ms;Pendiente;Laboratorio externo
+E-0476;P-106-R21;Captura con analizador lógico;P-106-M02;;;ms;Pendiente;Calidad
+E-0477;P-106-R21;Captura con analizador lógico;P-106-M03;24/06/2026;128,82;ms;Cumple;Electrónica
+E-0478;P-106-R22;Bloqueo provocado por depurador;P-106-M01;;;ms;Pendiente;Laboratorio externo
+E-0479;P-106-R22;Bloqueo provocado por depurador;P-106-M02;13/11/2026;412,51;ms;Cumple;Laboratorio externo
+E-0480;P-106-R22;Bloqueo provocado por depurador;P-106-M03;14/05/2026;460,31;ms;Cumple;Calidad
+E-0481;P-106-R24;Comparación con sonda patrón;P-106-M01;05/11/2026;1,62;°C;No cumple;Calidad
+E-0482;P-106-R24;Comparación con sonda patrón;P-106-M02;;;°C;Pendiente;Laboratorio externo
+E-0483;P-106-R24;Comparación con sonda patrón;P-106-M03;;;°C;Pendiente;Calidad
+E-0484;P-106-R25;Informe de cobertura;P-106-M01;;;%;Pendiente;Electrónica
+E-0485;P-106-R25;Informe de cobertura;P-106-M02;09/10/2026;93,59;%;Cumple;Calidad
+E-0486;P-106-R25;Informe de cobertura;P-106-M03;;;%;Pendiente;Calidad
+E-0487;P-106-R26;Sonómetro a un metro;P-106-M01;19/01/2026;43,61;dB;Cumple;Calidad
+E-0488;P-106-R26;Sonómetro a un metro;P-106-M02;;;dB;Pendiente;Calidad
+E-0489;P-106-R26;Sonómetro a un metro;P-106-M03;;;dB;Pendiente;Laboratorio externo
+E-0490;P-106-R27;Niebla salina;P-106-M01;;;h;Pendiente;Laboratorio externo
+E-0491;P-106-R27;Niebla salina;P-106-M02;05/06/2026;27,86;h;Cumple;Calidad
+E-0492;P-106-R27;Niebla salina;P-106-M03;;;h;Pendiente;Calidad
+E-0493;P-106-R28;Goteo sobre el equipo en reposo;P-106-M01;;;min;Pendiente;Electrónica
+E-0494;P-106-R28;Goteo sobre el equipo en reposo;P-106-M02;24/11/2026;11,01;min;Cumple;Calidad
+E-0495;P-106-R28;Goteo sobre el equipo en reposo;P-106-M03;04/11/2026;11,2;min;Cumple;Electrónica
+E-0496;P-106-R29;Mesa de vibración, tres ejes;P-106-M01;;;min;Pendiente;Calidad
+E-0497;P-106-R29;Mesa de vibración, tres ejes;P-106-M02;;;min;Pendiente;Calidad
+E-0498;P-106-R29;Mesa de vibración, tres ejes;P-106-M03;12/07/2026;36,36;min;Cumple;Laboratorio externo
+E-0499;P-106-R30;Cronometraje de cinco unidades;P-106-M01;23/07/2026;99,35;min;No cumple;Laboratorio externo
+E-0500;P-106-R30;Cronometraje de cinco unidades;P-106-M02;25/08/2026;86,55;min;Cumple;Calidad
+E-0501;P-106-R30;Cronometraje de cinco unidades;P-106-M03;;;min;Pendiente;Laboratorio externo
+E-0502;P-106-R33;Diez medidas con dos operarios;P-106-M01;22/05/2026;3,94;%;Cumple;Laboratorio externo
+E-0503;P-106-R33;Diez medidas con dos operarios;P-106-M02;30/01/2026;4,65;%;Cumple;Laboratorio externo
+E-0504;P-106-R33;Diez medidas con dos operarios;P-106-M03;;;%;Pendiente;Electrónica
+E-0505;P-106-R35;Revisión del registro;P-106-M01;;;años;Pendiente;Calidad
+E-0506;P-106-R35;Revisión del registro;P-106-M02;;;años;Pendiente;Laboratorio externo
+E-0507;P-106-R35;Revisión del registro;P-106-M03;;;años;Pendiente;Electrónica

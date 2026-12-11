@@ -19,43 +19,43 @@ C-017;P-102;P-102-C20;Facilitar el montaje;16/10/2026;2,28;Aprobado;P-102-R19
 C-018;P-102;P-102-C03;Abaratar la pieza;25/07/2026;0,88;Rechazado;P-102-R18
 C-019;P-102;P-102-C13;Reducir referencias;09/11/2026;-0,29;Aprobado;P-102-R03
 C-020;P-102;P-102-C18;Lo pide el cliente;17/11/2026;0,14;Aprobado;P-102-R06
-C-021;P-103;P-103-C13;Reducir referencias;02/10/2026;2,35;En estudio;P-103-R05
-C-022;P-103;P-103-C22;Lo pide el cliente;30/06/2026;1,91;Aprobado;P-103-R23
-C-023;P-103;P-103-C24;El proveedor deja de fabricarla;13/03/2026;0,91;Aprobado;P-103-R09
-C-024;P-103;P-103-C14;Reducir referencias;30/01/2026;2,05;Rechazado;P-103-R26
-C-025;P-103;P-103-C29;Lo pide el cliente;24/03/2026;1,54;Aprobado;P-103-R09
-C-026;P-103;P-103-C30;Lo pide el cliente;08/11/2026;0,14;Aprobado;P-103-R23
-C-027;P-103;P-103-C22;No pasa el ensayo;29/05/2026;-0,98;En estudio;P-103-R18
-C-028;P-103;P-103-C12;Reducir referencias;21/11/2026;1,17;Aprobado;P-103-R23
-C-029;P-103;P-103-C25;Facilitar el montaje;04/01/2026;1,88;Rechazado;P-103-R25
-C-030;P-103;P-103-C15;Facilitar el montaje;04/01/2026;1,19;Aprobado;P-103-R03
-C-031;P-104;P-104-C16;Facilitar el montaje;06/07/2026;1,22;Rechazado;P-104-R34
-C-032;P-104;P-104-C30;El proveedor deja de fabricarla;18/05/2026;-1,32;Aprobado;P-104-R23
-C-033;P-104;P-104-C04;No pasa el ensayo;04/06/2026;0,79;En estudio;P-104-R26
-C-034;P-104;P-104-C08;Abaratar la pieza;30/05/2026;1,43;Rechazado;P-104-R10
-C-035;P-104;P-104-C28;Facilitar el montaje;27/06/2026;1,46;Rechazado;P-104-R10
-C-036;P-104;P-104-C19;Facilitar el montaje;14/06/2026;1,9;Aprobado;P-104-R15
-C-037;P-104;P-104-C02;Facilitar el montaje;15/07/2026;0,59;En estudio;P-104-R14
-C-038;P-104;P-104-C04;Facilitar el montaje;21/05/2026;-0,87;Aprobado;P-104-R26
-C-039;P-104;P-104-C16;Facilitar el montaje;13/05/2026;1,07;Aprobado;P-104-R33
-C-040;P-104;P-104-C06;Reducir referencias;25/10/2026;-0,03;Aprobado;P-104-R02
-C-041;P-105;P-105-C21;Reducir referencias;13/06/2026;-0,34;En estudio;P-105-R18
-C-042;P-105;P-105-C18;Reducir referencias;31/03/2026;0,34;En estudio;P-105-R09
-C-043;P-105;P-105-C16;Lo pide el cliente;06/11/2026;2,16;En estudio;P-105-R14
-C-044;P-105;P-105-C30;Facilitar el montaje;29/08/2026;0,81;Aprobado;P-105-R19
-C-045;P-105;P-105-C21;Lo pide el cliente;10/03/2026;1,76;Aprobado;P-105-R04
-C-046;P-105;P-105-C15;El proveedor deja de fabricarla;11/03/2026;0,12;En estudio;P-105-R32
-C-047;P-105;P-105-C14;Lo pide el cliente;24/08/2026;0,57;Rechazado;P-105-R32
-C-048;P-105;P-105-C26;Lo pide el cliente;05/11/2026;2,25;Aprobado;P-105-R07
-C-049;P-105;P-105-C16;Lo pide el cliente;23/06/2026;1,24;Aprobado;P-105-R09
-C-050;P-105;P-105-C13;Facilitar el montaje;20/06/2026;2,2;En estudio;P-105-R20
-C-051;P-106;P-106-C22;Lo pide el cliente;13/08/2026;1,15;Aprobado;P-106-R18
-C-052;P-106;P-106-C06;Facilitar el montaje;13/09/2026;2,15;Aprobado;P-106-R02
-C-053;P-106;P-106-C23;Abaratar la pieza;16/10/2026;0,19;Aprobado;P-106-R29
-C-054;P-106;P-106-C25;Reducir referencias;20/07/2026;-0,75;Aprobado;P-106-R01
-C-055;P-106;P-106-C07;Reducir referencias;27/10/2026;-0,51;Rechazado;P-106-R25
-C-056;P-106;P-106-C26;Lo pide el cliente;24/08/2026;1,88;Rechazado;P-106-R06
-C-057;P-106;P-106-C29;Lo pide el cliente;23/09/2026;0,82;Aprobado;P-106-R09
-C-058;P-106;P-106-C10;Facilitar el montaje;17/08/2026;2,31;En estudio;P-106-R10
-C-059;P-106;P-106-C29;No pasa el ensayo;17/04/2026;-1,18;Aprobado;P-106-R34
-C-060;P-106;P-106-C18;Facilitar el montaje;09/04/2026;0,52;Aprobado;P-106-R17
+C-021;P-103;P-103-C22;Lo pide el cliente;30/06/2026;1,91;Aprobado;P-103-R23
+C-022;P-103;P-103-C24;El proveedor deja de fabricarla;13/03/2026;0,91;Aprobado;P-103-R09
+C-023;P-103;P-103-C14;Reducir referencias;30/01/2026;2,05;Rechazado;P-103-R26
+C-024;P-103;P-103-C29;Lo pide el cliente;24/03/2026;1,54;Aprobado;P-103-R09
+C-025;P-103;P-103-C30;Lo pide el cliente;08/11/2026;0,14;Aprobado;P-103-R23
+C-026;P-103;P-103-C22;No pasa el ensayo;29/05/2026;-0,98;En estudio;P-103-R18
+C-027;P-103;P-103-C12;Reducir referencias;21/11/2026;1,17;Aprobado;P-103-R23
+C-028;P-103;P-103-C25;Facilitar el montaje;04/01/2026;1,88;Rechazado;P-103-R25
+C-029;P-103;P-103-C15;Facilitar el montaje;04/01/2026;1,19;Aprobado;P-103-R03
+C-030;P-103;P-103-C24;Lo pide el cliente;16/03/2026;-1,09;En estudio;P-103-R06
+C-031;P-104;P-104-C05;El proveedor deja de fabricarla;12/10/2026;-0,66;En estudio;P-104-R29
+C-032;P-104;P-104-C12;Abaratar la pieza;23/10/2026;0,98;Rechazado;P-104-R26
+C-033;P-104;P-104-C21;Abaratar la pieza;02/08/2026;0,5;Aprobado;P-104-R19
+C-034;P-104;P-104-C10;Facilitar el montaje;10/10/2026;-1,22;Rechazado;P-104-R20
+C-035;P-104;P-104-C11;Facilitar el montaje;24/09/2026;1,64;En estudio;P-104-R35
+C-036;P-104;P-104-C25;Facilitar el montaje;30/11/2026;-0,45;En estudio;P-104-R01
+C-037;P-104;P-104-C28;Abaratar la pieza;23/11/2026;0,2;Aprobado;P-104-R28
+C-038;P-104;P-104-C20;Reducir referencias;21/11/2026;-0,42;Rechazado;P-104-R14
+C-039;P-104;P-104-C29;Abaratar la pieza;10/12/2026;2,38;Rechazado;P-104-R01
+C-040;P-104;P-104-C11;Reducir referencias;12/09/2026;0,15;Rechazado;P-104-R15
+C-041;P-105;P-105-C30;Abaratar la pieza;16/09/2026;2,33;Aprobado;P-105-R22
+C-042;P-105;P-105-C22;No pasa el ensayo;27/09/2026;0,21;Rechazado;P-105-R26
+C-043;P-105;P-105-C11;Reducir referencias;14/09/2026;2,13;En estudio;P-105-R25
+C-044;P-105;P-105-C26;Lo pide el cliente;06/07/2026;0,75;Rechazado;P-105-R16
+C-045;P-105;P-105-C23;Facilitar el montaje;25/08/2026;-0,38;En estudio;P-105-R22
+C-046;P-105;P-105-C16;Facilitar el montaje;20/07/2026;-0,92;Aprobado;P-105-R11
+C-047;P-105;P-105-C03;Reducir referencias;04/12/2026;-0,26;Aprobado;P-105-R28
+C-048;P-105;P-105-C20;Abaratar la pieza;28/08/2026;0,83;Aprobado;P-105-R13
+C-049;P-105;P-105-C29;El proveedor deja de fabricarla;22/07/2026;1,6;Aprobado;P-105-R13
+C-050;P-105;P-105-C06;Lo pide el cliente;01/12/2026;1,76;En estudio;P-105-R30
+C-051;P-106;P-106-C24;Abaratar la pieza;21/11/2026;2,41;Aprobado;P-106-R34
+C-052;P-106;P-106-C04;Abaratar la pieza;12/02/2026;0,19;En estudio;P-106-R31
+C-053;P-106;P-106-C03;No pasa el ensayo;08/01/2026;2,47;Aprobado;P-106-R01
+C-054;P-106;P-106-C08;Reducir referencias;04/05/2026;-1,37;Rechazado;P-106-R34
+C-055;P-106;P-106-C17;El proveedor deja de fabricarla;27/04/2026;1,91;Aprobado;P-106-R23
+C-056;P-106;P-106-C18;Reducir referencias;07/10/2026;-1,06;En estudio;P-106-R35
+C-057;P-106;P-106-C15;Facilitar el montaje;27/03/2026;1,37;Aprobado;P-106-R33
+C-058;P-106;P-106-C20;El proveedor deja de fabricarla;27/03/2026;2,08;Aprobado;P-106-R20
+C-059;P-106;P-106-C14;Reducir referencias;23/05/2026;0,14;En estudio;P-106-R29
+C-060;P-106;P-106-C30;Abaratar la pieza;23/05/2026;1,46;Aprobado;P-106-R13
