@@ -19,6 +19,8 @@ Un requisito sin ensayo es una promesa. La matriz pone cada requisito al lado de
 | `CLING-diseno-base.docx`, sección 10 | Nueve ensayos de norma y cinco ensayos funcionales propios |
 | `CLING-datos-ejemplo.xlsx` | Nueve hojas con los datos de seis productos |
 
+El Word y el Excel están en la carpeta [`material/`](https://github.com/hispafox/cling-electronic/tree/main/material) del repositorio.
+
 | Sale | Qué lleva |
 |---|---|
 | `matriz-v1.xlsx` | Hoja «Trazabilidad», con nueve columnas y el recuento, y hoja «Propuestas» |
