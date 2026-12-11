@@ -47,10 +47,18 @@ Escucha en `https://localhost:5001`. La primera vez crea la base de datos, `cuad
 Los requisitos entran al importar la matriz. Desde otra terminal, en la carpeta del repositorio:
 
 ```
-curl.exe -k --data-binary "@datos/matriz.csv" https://localhost:5001/api/proyectos/P-101/importar
+curl.exe -k -H "Content-Type: text/csv" --data-binary "@datos/matriz.csv" https://localhost:5001/api/proyectos/P-101/importar
 ```
 
-Después, abre `https://localhost:5001/api/proyectos/P-101/requisitos` en el navegador.
+Después, pide los requisitos desde Scalar: abre `https://localhost:5001/scalar`, elige «Los requisitos, filtrados por cobertura y por origen» y escribe `P-101` como código.
+
+## Para trabajar con la API
+
+| Dirección o carpeta | Para qué |
+|---|---|
+| `https://localhost:5001/scalar` | Ver todas las peticiones de la API y probarlas desde el navegador. Solo en desarrollo |
+| `https://localhost:5001/health` | Saber si el servidor llega a la base de datos: contesta «Healthy» |
+| `src/Cuaderno.Api/logs/` | El registro de cada día: cada petición, lo que ha tardado y por qué no se ha guardado algo. Se guardan siete días. Qué se apunta se cambia en «Serilog», en `appsettings.json` |
 
 ## Cómo se lanzan las pruebas
 

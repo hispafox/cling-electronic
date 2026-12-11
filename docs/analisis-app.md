@@ -149,6 +149,8 @@ pruebas/Cuaderno.Pruebas/  pruebas del servidor con xUnit
 | SQLite con EF Core y migraciones | Es un fichero: se copia y se prueba sin instalar nada | Un servidor de base de datos, hasta que la usen varios equipos |
 | Las reglas, en las clases del dominio | Se prueban sin base de datos ni pantalla | Ponerlas en las rutas o en React |
 | CsvHelper para leer la matriz | Entiende las comillas y dice en qué línea está el error | Partir cada línea por el punto y coma |
+| Scalar para ver y probar la API | Lee la descripción que genera el propio .NET, así que está siempre al día | Escribir la documentación a mano |
+| Serilog para el registro | Escribe en la consola y en un fichero por día, y se configura sin tocar el código | El registro de .NET, que no guarda en fichero |
 | ClosedXML para el Excel y Open XML SDK para el Word | Funcionan en el servidor, sin tener Office instalado | Automatizar Word y Excel |
 | La pantalla no repite las reglas | El servidor contesta con el motivo y la pantalla lo enseña | Validar dos veces |
 
