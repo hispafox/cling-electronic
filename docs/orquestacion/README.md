@@ -7,6 +7,8 @@ Orquestar es decidir qué se hace, en qué orden y quién lo hace. Escribir un c
 | Este | Cuándo reparte un coordinador y cuándo trabaja un solo agente |
 | `rutas.md` | Por dónde va cada cambio, qué puertas cruza y quién las abre |
 | `encargos.md` | Qué tiene que llevar un encargo para que se entienda solo |
+| `../ARQUITECTURA-AGENTES.md` | Cómo está montado el equipo y el ciclo completo, paso a paso |
+| `../skills-orquestacion.md` | En qué orden van las habilidades y qué deja cada una |
 | `../equipo.md` | Quién es quién y qué puede tocar cada uno |
 | `../decisiones/` | Qué se decidió, con sus alternativas |
 | `../hoja-de-consumo.md` | Cuánto costó cada tarea y si sirvió |

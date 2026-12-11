@@ -1,0 +1,281 @@
+﻿Producto;Entrega;Fecha;Responsable;Estado
+P-201;Requisitos aprobados;29/09/2026;Calidad;Entregado
+P-201;Revisión de diseño;16/11/2026;Electrónica;Entregado
+P-201;Planos para prototipo;11/12/2026;Diseño mecánico;Pendiente
+P-201;Prototipo montado;26/12/2026;Compras;Pendiente
+P-201;Informe de ensayos;11/01/2027;Software;Pendiente
+P-201;Expediente técnico;07/02/2027;Calidad;Pendiente
+P-201;Primera serie;19/04/2027;Compras;Pendiente
+P-202;Requisitos aprobados;03/10/2026;Diseño mecánico;Retrasado
+P-202;Revisión de diseño;20/11/2026;Calidad;Entregado
+P-202;Planos para prototipo;15/12/2026;Calidad;Pendiente
+P-202;Prototipo montado;16/01/2027;Calidad;Pendiente
+P-202;Informe de ensayos;02/02/2027;Software;Pendiente
+P-202;Expediente técnico;09/02/2027;Electrónica;Pendiente
+P-202;Primera serie;31/03/2027;Compras;Pendiente
+P-203;Requisitos aprobados;19/09/2026;Diseño mecánico;Entregado
+P-203;Revisión de diseño;02/11/2026;Software;Entregado
+P-203;Planos para prototipo;12/12/2026;Electrónica;Pendiente
+P-203;Prototipo montado;18/01/2027;Diseño mecánico;Pendiente
+P-203;Informe de ensayos;05/02/2027;Compras;Pendiente
+P-203;Expediente técnico;09/03/2027;Software;Pendiente
+P-203;Primera serie;08/04/2027;Calidad;Pendiente
+P-204;Requisitos aprobados;05/10/2026;Software;Entregado
+P-204;Revisión de diseño;26/11/2026;Software;Entregado
+P-204;Planos para prototipo;26/12/2026;Electrónica;Pendiente
+P-204;Prototipo montado;18/12/2026;Electrónica;Pendiente
+P-204;Informe de ensayos;10/01/2027;Diseño mecánico;Pendiente
+P-204;Expediente técnico;02/03/2027;Compras;Pendiente
+P-204;Primera serie;01/04/2027;Calidad;Pendiente
+P-205;Requisitos aprobados;28/08/2026;Diseño mecánico;Retrasado
+P-205;Revisión de diseño;05/11/2026;Diseño mecánico;Retrasado
+P-205;Planos para prototipo;04/01/2027;Diseño mecánico;Pendiente
+P-205;Prototipo montado;25/12/2026;Diseño mecánico;Pendiente
+P-205;Informe de ensayos;14/01/2027;Calidad;Pendiente
+P-205;Expediente técnico;11/03/2027;Electrónica;Pendiente
+P-205;Primera serie;27/03/2027;Diseño mecánico;Pendiente
+P-206;Requisitos aprobados;25/09/2026;Software;Entregado
+P-206;Revisión de diseño;30/10/2026;Diseño mecánico;Retrasado
+P-206;Planos para prototipo;12/12/2026;Calidad;Pendiente
+P-206;Prototipo montado;11/01/2027;Diseño mecánico;Pendiente
+P-206;Informe de ensayos;05/02/2027;Calidad;Pendiente
+P-206;Expediente técnico;13/02/2027;Software;Pendiente
+P-206;Primera serie;27/04/2027;Diseño mecánico;Pendiente
+P-207;Requisitos aprobados;16/09/2026;Calidad;Entregado
+P-207;Revisión de diseño;30/10/2026;Electrónica;Entregado
+P-207;Planos para prototipo;29/12/2026;Calidad;Pendiente
+P-207;Prototipo montado;02/01/2027;Diseño mecánico;Pendiente
+P-207;Informe de ensayos;12/02/2027;Compras;Pendiente
+P-207;Expediente técnico;09/02/2027;Electrónica;Pendiente
+P-207;Primera serie;10/04/2027;Compras;Pendiente
+P-208;Requisitos aprobados;07/09/2026;Software;Entregado
+P-208;Revisión de diseño;21/11/2026;Calidad;Retrasado
+P-208;Planos para prototipo;07/01/2027;Calidad;Pendiente
+P-208;Prototipo montado;06/01/2027;Software;Pendiente
+P-208;Informe de ensayos;07/02/2027;Calidad;Pendiente
+P-208;Expediente técnico;07/03/2027;Compras;Pendiente
+P-208;Primera serie;18/04/2027;Calidad;Pendiente
+P-209;Requisitos aprobados;25/09/2026;Software;Retrasado
+P-209;Revisión de diseño;25/11/2026;Software;Entregado
+P-209;Planos para prototipo;16/12/2026;Calidad;Pendiente
+P-209;Prototipo montado;20/12/2026;Calidad;Pendiente
+P-209;Informe de ensayos;30/01/2027;Electrónica;Pendiente
+P-209;Expediente técnico;04/03/2027;Electrónica;Pendiente
+P-209;Primera serie;28/03/2027;Electrónica;Pendiente
+P-210;Requisitos aprobados;30/09/2026;Compras;Entregado
+P-210;Revisión de diseño;31/10/2026;Calidad;Entregado
+P-210;Planos para prototipo;05/01/2027;Software;Pendiente
+P-210;Prototipo montado;16/12/2026;Diseño mecánico;Pendiente
+P-210;Informe de ensayos;10/02/2027;Compras;Pendiente
+P-210;Expediente técnico;20/02/2027;Electrónica;Pendiente
+P-210;Primera serie;27/03/2027;Software;Pendiente
+P-211;Requisitos aprobados;12/09/2026;Calidad;Entregado
+P-211;Revisión de diseño;01/11/2026;Compras;Entregado
+P-211;Planos para prototipo;09/12/2026;Calidad;Entregado
+P-211;Prototipo montado;10/01/2027;Diseño mecánico;Pendiente
+P-211;Informe de ensayos;20/01/2027;Electrónica;Pendiente
+P-211;Expediente técnico;19/02/2027;Calidad;Pendiente
+P-211;Primera serie;18/04/2027;Diseño mecánico;Pendiente
+P-212;Requisitos aprobados;13/09/2026;Diseño mecánico;Entregado
+P-212;Revisión de diseño;23/10/2026;Electrónica;Retrasado
+P-212;Planos para prototipo;27/12/2026;Software;Pendiente
+P-212;Prototipo montado;19/12/2026;Software;Pendiente
+P-212;Informe de ensayos;16/01/2027;Electrónica;Pendiente
+P-212;Expediente técnico;09/03/2027;Calidad;Pendiente
+P-212;Primera serie;30/04/2027;Compras;Pendiente
+P-213;Requisitos aprobados;28/09/2026;Diseño mecánico;Entregado
+P-213;Revisión de diseño;24/10/2026;Electrónica;Entregado
+P-213;Planos para prototipo;04/01/2027;Software;Pendiente
+P-213;Prototipo montado;21/01/2027;Calidad;Pendiente
+P-213;Informe de ensayos;23/01/2027;Calidad;Pendiente
+P-213;Expediente técnico;15/02/2027;Calidad;Pendiente
+P-213;Primera serie;08/04/2027;Diseño mecánico;Pendiente
+P-214;Requisitos aprobados;30/08/2026;Calidad;Entregado
+P-214;Revisión de diseño;26/10/2026;Electrónica;Entregado
+P-214;Planos para prototipo;09/01/2027;Calidad;Pendiente
+P-214;Prototipo montado;16/12/2026;Calidad;Pendiente
+P-214;Informe de ensayos;10/01/2027;Electrónica;Pendiente
+P-214;Expediente técnico;24/02/2027;Software;Pendiente
+P-214;Primera serie;04/04/2027;Software;Pendiente
+P-215;Requisitos aprobados;28/08/2026;Software;Entregado
+P-215;Revisión de diseño;20/10/2026;Diseño mecánico;Entregado
+P-215;Planos para prototipo;02/12/2026;Electrónica;Entregado
+P-215;Prototipo montado;10/01/2027;Compras;Pendiente
+P-215;Informe de ensayos;09/01/2027;Diseño mecánico;Pendiente
+P-215;Expediente técnico;03/03/2027;Software;Pendiente
+P-215;Primera serie;23/04/2027;Diseño mecánico;Pendiente
+P-216;Requisitos aprobados;06/09/2026;Diseño mecánico;Entregado
+P-216;Revisión de diseño;02/11/2026;Calidad;Entregado
+P-216;Planos para prototipo;06/01/2027;Electrónica;Pendiente
+P-216;Prototipo montado;20/01/2027;Electrónica;Pendiente
+P-216;Informe de ensayos;28/01/2027;Calidad;Pendiente
+P-216;Expediente técnico;01/03/2027;Software;Pendiente
+P-216;Primera serie;28/03/2027;Diseño mecánico;Pendiente
+P-217;Requisitos aprobados;06/09/2026;Diseño mecánico;Retrasado
+P-217;Revisión de diseño;26/11/2026;Software;Entregado
+P-217;Planos para prototipo;29/12/2026;Electrónica;Pendiente
+P-217;Prototipo montado;03/01/2027;Calidad;Pendiente
+P-217;Informe de ensayos;12/01/2027;Calidad;Pendiente
+P-217;Expediente técnico;10/02/2027;Compras;Pendiente
+P-217;Primera serie;16/04/2027;Electrónica;Pendiente
+P-218;Requisitos aprobados;22/09/2026;Calidad;Retrasado
+P-218;Revisión de diseño;28/10/2026;Diseño mecánico;Entregado
+P-218;Planos para prototipo;08/12/2026;Diseño mecánico;Entregado
+P-218;Prototipo montado;16/01/2027;Compras;Pendiente
+P-218;Informe de ensayos;22/01/2027;Calidad;Pendiente
+P-218;Expediente técnico;04/02/2027;Software;Pendiente
+P-218;Primera serie;01/05/2027;Software;Pendiente
+P-219;Requisitos aprobados;30/09/2026;Compras;Entregado
+P-219;Revisión de diseño;03/11/2026;Electrónica;Retrasado
+P-219;Planos para prototipo;05/12/2026;Electrónica;Entregado
+P-219;Prototipo montado;24/12/2026;Diseño mecánico;Pendiente
+P-219;Informe de ensayos;06/01/2027;Calidad;Pendiente
+P-219;Expediente técnico;13/03/2027;Diseño mecánico;Pendiente
+P-219;Primera serie;11/04/2027;Compras;Pendiente
+P-220;Requisitos aprobados;28/08/2026;Calidad;Entregado
+P-220;Revisión de diseño;27/10/2026;Electrónica;Entregado
+P-220;Planos para prototipo;03/12/2026;Compras;Entregado
+P-220;Prototipo montado;22/12/2026;Software;Pendiente
+P-220;Informe de ensayos;02/02/2027;Electrónica;Pendiente
+P-220;Expediente técnico;07/02/2027;Calidad;Pendiente
+P-220;Primera serie;24/04/2027;Electrónica;Pendiente
+P-221;Requisitos aprobados;02/10/2026;Electrónica;Entregado
+P-221;Revisión de diseño;19/11/2026;Electrónica;Entregado
+P-221;Planos para prototipo;29/12/2026;Software;Pendiente
+P-221;Prototipo montado;15/01/2027;Compras;Pendiente
+P-221;Informe de ensayos;26/01/2027;Electrónica;Pendiente
+P-221;Expediente técnico;09/02/2027;Software;Pendiente
+P-221;Primera serie;17/04/2027;Compras;Pendiente
+P-222;Requisitos aprobados;29/08/2026;Compras;Entregado
+P-222;Revisión de diseño;05/11/2026;Diseño mecánico;Entregado
+P-222;Planos para prototipo;11/12/2026;Software;Pendiente
+P-222;Prototipo montado;06/01/2027;Electrónica;Pendiente
+P-222;Informe de ensayos;09/01/2027;Diseño mecánico;Pendiente
+P-222;Expediente técnico;22/02/2027;Electrónica;Pendiente
+P-222;Primera serie;04/04/2027;Software;Pendiente
+P-223;Requisitos aprobados;02/09/2026;Calidad;Entregado
+P-223;Revisión de diseño;07/11/2026;Diseño mecánico;Entregado
+P-223;Planos para prototipo;04/12/2026;Software;Entregado
+P-223;Prototipo montado;02/01/2027;Calidad;Pendiente
+P-223;Informe de ensayos;25/01/2027;Calidad;Pendiente
+P-223;Expediente técnico;16/03/2027;Software;Pendiente
+P-223;Primera serie;09/04/2027;Calidad;Pendiente
+P-224;Requisitos aprobados;29/09/2026;Compras;Entregado
+P-224;Revisión de diseño;13/11/2026;Compras;Retrasado
+P-224;Planos para prototipo;01/01/2027;Diseño mecánico;Pendiente
+P-224;Prototipo montado;07/01/2027;Software;Pendiente
+P-224;Informe de ensayos;11/02/2027;Software;Pendiente
+P-224;Expediente técnico;06/03/2027;Diseño mecánico;Pendiente
+P-224;Primera serie;02/04/2027;Electrónica;Pendiente
+P-225;Requisitos aprobados;28/09/2026;Electrónica;Entregado
+P-225;Revisión de diseño;10/11/2026;Software;Entregado
+P-225;Planos para prototipo;25/12/2026;Electrónica;Pendiente
+P-225;Prototipo montado;22/01/2027;Compras;Pendiente
+P-225;Informe de ensayos;28/01/2027;Compras;Pendiente
+P-225;Expediente técnico;18/02/2027;Calidad;Pendiente
+P-225;Primera serie;15/04/2027;Electrónica;Pendiente
+P-226;Requisitos aprobados;05/10/2026;Calidad;Entregado
+P-226;Revisión de diseño;16/11/2026;Software;Entregado
+P-226;Planos para prototipo;31/12/2026;Software;Pendiente
+P-226;Prototipo montado;04/01/2027;Compras;Pendiente
+P-226;Informe de ensayos;21/01/2027;Diseño mecánico;Pendiente
+P-226;Expediente técnico;07/02/2027;Diseño mecánico;Pendiente
+P-226;Primera serie;19/04/2027;Electrónica;Pendiente
+P-227;Requisitos aprobados;17/09/2026;Calidad;Entregado
+P-227;Revisión de diseño;26/10/2026;Software;Retrasado
+P-227;Planos para prototipo;02/12/2026;Diseño mecánico;Entregado
+P-227;Prototipo montado;16/01/2027;Diseño mecánico;Pendiente
+P-227;Informe de ensayos;26/01/2027;Diseño mecánico;Pendiente
+P-227;Expediente técnico;06/02/2027;Diseño mecánico;Pendiente
+P-227;Primera serie;04/04/2027;Compras;Pendiente
+P-228;Requisitos aprobados;06/10/2026;Diseño mecánico;Entregado
+P-228;Revisión de diseño;17/11/2026;Diseño mecánico;Retrasado
+P-228;Planos para prototipo;12/12/2026;Compras;Pendiente
+P-228;Prototipo montado;20/12/2026;Compras;Pendiente
+P-228;Informe de ensayos;28/01/2027;Compras;Pendiente
+P-228;Expediente técnico;24/02/2027;Electrónica;Pendiente
+P-228;Primera serie;12/04/2027;Software;Pendiente
+P-229;Requisitos aprobados;20/09/2026;Compras;Entregado
+P-229;Revisión de diseño;19/11/2026;Software;Entregado
+P-229;Planos para prototipo;15/12/2026;Diseño mecánico;Pendiente
+P-229;Prototipo montado;18/12/2026;Software;Pendiente
+P-229;Informe de ensayos;13/02/2027;Electrónica;Pendiente
+P-229;Expediente técnico;28/02/2027;Diseño mecánico;Pendiente
+P-229;Primera serie;02/04/2027;Diseño mecánico;Pendiente
+P-230;Requisitos aprobados;22/09/2026;Software;Entregado
+P-230;Revisión de diseño;30/10/2026;Compras;Entregado
+P-230;Planos para prototipo;23/12/2026;Software;Pendiente
+P-230;Prototipo montado;09/01/2027;Electrónica;Pendiente
+P-230;Informe de ensayos;23/01/2027;Software;Pendiente
+P-230;Expediente técnico;11/02/2027;Electrónica;Pendiente
+P-230;Primera serie;20/04/2027;Diseño mecánico;Pendiente
+P-231;Requisitos aprobados;03/09/2026;Software;Entregado
+P-231;Revisión de diseño;03/11/2026;Diseño mecánico;Entregado
+P-231;Planos para prototipo;27/12/2026;Software;Pendiente
+P-231;Prototipo montado;06/01/2027;Software;Pendiente
+P-231;Informe de ensayos;11/02/2027;Calidad;Pendiente
+P-231;Expediente técnico;06/02/2027;Software;Pendiente
+P-231;Primera serie;26/03/2027;Diseño mecánico;Pendiente
+P-232;Requisitos aprobados;01/09/2026;Software;Entregado
+P-232;Revisión de diseño;30/10/2026;Diseño mecánico;Entregado
+P-232;Planos para prototipo;08/12/2026;Calidad;Entregado
+P-232;Prototipo montado;19/12/2026;Calidad;Pendiente
+P-232;Informe de ensayos;31/01/2027;Compras;Pendiente
+P-232;Expediente técnico;05/02/2027;Calidad;Pendiente
+P-232;Primera serie;08/04/2027;Compras;Pendiente
+P-233;Requisitos aprobados;18/09/2026;Electrónica;Entregado
+P-233;Revisión de diseño;26/10/2026;Compras;Entregado
+P-233;Planos para prototipo;19/12/2026;Calidad;Pendiente
+P-233;Prototipo montado;29/12/2026;Software;Pendiente
+P-233;Informe de ensayos;14/02/2027;Software;Pendiente
+P-233;Expediente técnico;06/02/2027;Software;Pendiente
+P-233;Primera serie;03/05/2027;Electrónica;Pendiente
+P-234;Requisitos aprobados;29/09/2026;Calidad;Entregado
+P-234;Revisión de diseño;17/11/2026;Calidad;Retrasado
+P-234;Planos para prototipo;11/12/2026;Electrónica;Pendiente
+P-234;Prototipo montado;07/01/2027;Software;Pendiente
+P-234;Informe de ensayos;28/01/2027;Electrónica;Pendiente
+P-234;Expediente técnico;03/03/2027;Electrónica;Pendiente
+P-234;Primera serie;28/03/2027;Electrónica;Pendiente
+P-235;Requisitos aprobados;13/09/2026;Electrónica;Entregado
+P-235;Revisión de diseño;28/10/2026;Diseño mecánico;Entregado
+P-235;Planos para prototipo;15/12/2026;Electrónica;Pendiente
+P-235;Prototipo montado;15/12/2026;Electrónica;Pendiente
+P-235;Informe de ensayos;20/01/2027;Calidad;Pendiente
+P-235;Expediente técnico;25/02/2027;Diseño mecánico;Pendiente
+P-235;Primera serie;02/04/2027;Electrónica;Pendiente
+P-236;Requisitos aprobados;25/09/2026;Electrónica;Entregado
+P-236;Revisión de diseño;10/11/2026;Electrónica;Entregado
+P-236;Planos para prototipo;06/12/2026;Electrónica;Entregado
+P-236;Prototipo montado;01/01/2027;Calidad;Pendiente
+P-236;Informe de ensayos;11/02/2027;Calidad;Pendiente
+P-236;Expediente técnico;21/02/2027;Calidad;Pendiente
+P-236;Primera serie;01/05/2027;Electrónica;Pendiente
+P-237;Requisitos aprobados;28/08/2026;Software;Entregado
+P-237;Revisión de diseño;01/11/2026;Software;Entregado
+P-237;Planos para prototipo;24/12/2026;Diseño mecánico;Pendiente
+P-237;Prototipo montado;26/12/2026;Diseño mecánico;Pendiente
+P-237;Informe de ensayos;12/02/2027;Diseño mecánico;Pendiente
+P-237;Expediente técnico;09/03/2027;Calidad;Pendiente
+P-237;Primera serie;26/04/2027;Compras;Pendiente
+P-238;Requisitos aprobados;08/09/2026;Calidad;Entregado
+P-238;Revisión de diseño;17/10/2026;Compras;Entregado
+P-238;Planos para prototipo;26/12/2026;Compras;Pendiente
+P-238;Prototipo montado;08/01/2027;Compras;Pendiente
+P-238;Informe de ensayos;03/02/2027;Calidad;Pendiente
+P-238;Expediente técnico;16/03/2027;Calidad;Pendiente
+P-238;Primera serie;21/04/2027;Software;Pendiente
+P-239;Requisitos aprobados;12/09/2026;Compras;Entregado
+P-239;Revisión de diseño;25/10/2026;Calidad;Entregado
+P-239;Planos para prototipo;18/12/2026;Software;Pendiente
+P-239;Prototipo montado;24/12/2026;Compras;Pendiente
+P-239;Informe de ensayos;22/01/2027;Electrónica;Pendiente
+P-239;Expediente técnico;09/03/2027;Diseño mecánico;Pendiente
+P-239;Primera serie;29/04/2027;Software;Pendiente
+P-240;Requisitos aprobados;01/10/2026;Diseño mecánico;Entregado
+P-240;Revisión de diseño;30/10/2026;Software;Retrasado
+P-240;Planos para prototipo;01/12/2026;Compras;Entregado
+P-240;Prototipo montado;19/01/2027;Compras;Pendiente
+P-240;Informe de ensayos;17/01/2027;Diseño mecánico;Pendiente
+P-240;Expediente técnico;03/03/2027;Diseño mecánico;Pendiente
+P-240;Primera serie;14/04/2027;Diseño mecánico;Pendiente
