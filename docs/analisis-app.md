@@ -150,6 +150,7 @@ pruebas/Cuaderno.Pruebas/  pruebas del servidor con xUnit
 | Las reglas, en las clases del dominio | Se prueban sin base de datos ni pantalla | Ponerlas en las rutas o en React |
 | CsvHelper para leer la matriz | Entiende las comillas y dice en qué línea está el error | Partir cada línea por el punto y coma |
 | ClosedXML para el Excel y Open XML SDK para el Word | Funcionan en el servidor, sin tener Office instalado | Automatizar Word y Excel |
+| React Router para ir de una pantalla a otra | Cada ficha tiene su dirección y se puede enlazar | Guardar la pantalla abierta en una variable |
 | La pantalla no repite las reglas | El servidor contesta con el motivo y la pantalla lo enseña | Validar dos veces |
 
 ## Qué se prueba

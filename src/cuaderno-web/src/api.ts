@@ -67,15 +67,18 @@ export interface Ficha {
 
 /** Si el servidor rechaza algo, el error lleva su motivo, tal cual. */
 async function pedir<T>(ruta: string, opciones?: RequestInit): Promise<T> {
-  const respuesta = await fetch(`/api${ruta}`, opciones);
-  if (!respuesta.ok) {
-    const problema = await respuesta.json().catch(() => null);
-    throw new Error(
-      problema?.detail ??
-        (respuesta.status === 404 ? 'No está en este proyecto.' : 'El servidor no contesta. Comprueba que está arrancado.'),
-    );
+  const respuesta = await fetch(`/api${ruta}`, opciones).catch(() => null);
+  if (!respuesta?.ok) {
+    const problema = await respuesta?.json().catch(() => null);
+    throw new Error(problema?.detail ?? sinMotivo(respuesta?.status));
   }
   return respuesta.json();
+}
+
+function sinMotivo(estado?: number) {
+  if (estado === 400) return 'El servidor no entiende alguno de los datos. Revísalos.';
+  if (estado === 404) return 'No está en este proyecto.';
+  return 'El servidor no contesta. Comprueba que está arrancado.';
 }
 
 const conCuerpo = (method: string, cuerpo: unknown): RequestInit => ({
