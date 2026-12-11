@@ -54,6 +54,14 @@ Abre `http://localhost:5173`. Sale la lista de productos: entra en cualquiera, y
 
 La primera vez, el servidor crea la base de datos, `cuaderno.db`, con el producto P-101, los hallazgos de su primera revisión y los cuarenta productos de `datos/cartera`. Si quieres solo el P-101, deja vacío `Cartera` en `appsettings.json` antes de arrancar. Para empezar de cero, detén el servidor y borra ese fichero.
 
+## Para trabajar con la API
+
+| Dirección o carpeta | Para qué |
+|---|---|
+| `https://localhost:5001/scalar` | Ver todas las peticiones de la API y probarlas desde el navegador. Solo en desarrollo |
+| `https://localhost:5001/health` | Saber si el servidor llega a la base de datos: contesta «Healthy» |
+| `src/Cuaderno.Api/logs/` | El registro de cada día: cada petición, lo que ha tardado y por qué no se ha guardado algo. Se guardan siete días. Qué se apunta se cambia en «Serilog», en `appsettings.json` |
+
 ## Cómo se lanzan las pruebas
 
 No hace falta arrancar nada. Las del servidor, en la carpeta del repositorio:

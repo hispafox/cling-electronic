@@ -6,6 +6,7 @@ using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.AspNetCore.TestHost;
 using Microsoft.Data.Sqlite;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Time.Testing;
 
@@ -15,14 +16,22 @@ namespace Cuaderno.Pruebas;
 public class FabricaApi : WebApplicationFactory<Program>
 {
     private readonly string fichero = Path.Combine(AppContext.BaseDirectory, $"prueba-{Guid.NewGuid():N}.db");
+    private readonly string registro = Path.Combine(AppContext.BaseDirectory, "logs", $"{Guid.NewGuid():N}-.log");
 
     public FakeTimeProvider Reloj { get; } = new(new DateTimeOffset(2026, 12, 11, 10, 0, 0, TimeSpan.Zero));
+
+    /// <summary>Lo que ha apuntado la aplicación en su fichero. Está completo después de cerrarla.</summary>
+    public string Registro =>
+        string.Concat(Directory.GetFiles(Path.GetDirectoryName(registro)!, $"{Path.GetFileNameWithoutExtension(registro)}*").Select(File.ReadAllText));
 
     protected override void ConfigureWebHost(IWebHostBuilder constructor)
     {
         constructor.UseSetting("ConnectionStrings:Cuaderno", $"Data Source={fichero}");
         constructor.UseSetting("Cartera", "");
         constructor.ConfigureTestServices(servicios => servicios.AddSingleton<TimeProvider>(Reloj));
+        // Con UseSetting no vale: deja vacías las secciones de en medio, y Serilog no encuentra el destino.
+        constructor.ConfigureAppConfiguration(configuracion =>
+            configuracion.AddInMemoryCollection([new("Serilog:WriteTo:1:Args:path", registro)]));
     }
 
     protected override void Dispose(bool disposing)

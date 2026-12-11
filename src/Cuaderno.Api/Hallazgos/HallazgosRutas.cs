@@ -27,7 +27,11 @@ public static class HallazgosRutas
         rutas.MapGet("/api/proyectos/{codigo}/hallazgos", async (string codigo, BaseDeDatos datos) =>
             await datos.Proyectos.AsNoTracking().Include(p => p.Hallazgos).SingleOrDefaultAsync(p => p.Codigo == codigo) is { } proyecto
                 ? Results.Ok(proyecto.Hallazgos.EnOrden().Select(HallazgoEnLista.De))
-                : Results.NotFound());
+                : Results.NotFound())
+            .WithTags("Hallazgos")
+            .WithSummary("Los hallazgos, de mayor a menor gravedad")
+            .Produces<IEnumerable<HallazgoEnLista>>()
+            .ProducesProblem(StatusCodes.Status404NotFound);
 
         rutas.MapPost("/api/proyectos/{codigo}/hallazgos", async (string codigo, HallazgoNuevo nuevo, BaseDeDatos datos) =>
         {
@@ -38,7 +42,12 @@ public static class HallazgosRutas
             var hallazgo = proyecto.ApuntarHallazgo(nuevo);
             await datos.SaveChangesAsync();
             return Results.Ok(HallazgoEnLista.De(hallazgo));
-        });
+        })
+            .WithTags("Hallazgos")
+            .WithSummary("Apuntar un hallazgo")
+            .Produces<HallazgoEnLista>()
+            .ProducesProblem(StatusCodes.Status400BadRequest)
+            .ProducesProblem(StatusCodes.Status404NotFound);
 
         rutas.MapPut("/api/hallazgos/{id:int}/decision", async (int id, DecisionNueva nueva, BaseDeDatos datos, TimeProvider reloj) =>
         {
@@ -47,6 +56,11 @@ public static class HallazgosRutas
             hallazgo.Decidir(nueva.Decision, nueva.Persona, reloj.GetLocalNow());
             await datos.SaveChangesAsync();
             return Results.Ok(HallazgoEnLista.De(hallazgo));
-        });
+        })
+            .WithTags("Hallazgos")
+            .WithSummary("Decidir un hallazgo: qué se hace, quién lo decide y cuándo")
+            .Produces<HallazgoEnLista>()
+            .ProducesProblem(StatusCodes.Status400BadRequest)
+            .ProducesProblem(StatusCodes.Status404NotFound);
     }
 }

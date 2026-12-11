@@ -23,7 +23,7 @@ public static class RequisitosRutas
 {
     public static void MapearRequisitos(this IEndpointRouteBuilder rutas)
     {
-        var grupo = rutas.MapGroup("/api/proyectos/{codigo}/requisitos");
+        var grupo = rutas.MapGroup("/api/proyectos/{codigo}/requisitos").WithTags("Requisitos");
 
         grupo.MapGet("", async (string codigo, Cobertura? cobertura, string? origen, BaseDeDatos datos) =>
         {
@@ -42,12 +42,18 @@ public static class RequisitosRutas
             // El recuento y los orígenes son de todo el proyecto, también con un filtro puesto.
             var origenes = proyecto.Requisitos.Select(r => r.Origen).Distinct().Order();
             return Results.Ok(new ListaDeRequisitos(Recuento.De(proyecto.Requisitos), origenes, requisitos));
-        });
+        })
+            .WithSummary("Los requisitos, filtrados por cobertura y por origen")
+            .Produces<ListaDeRequisitos>()
+            .ProducesProblem(StatusCodes.Status404NotFound);
 
         grupo.MapGet("{numero}", async (string codigo, string numero, BaseDeDatos datos) =>
             await Buscar(datos, codigo, numero) is { } requisito
                 ? Results.Ok(await Ficha(datos, requisito))
-                : Results.NotFound());
+                : Results.NotFound())
+            .WithSummary("La ficha de un requisito")
+            .Produces<FichaDeRequisito>()
+            .ProducesProblem(StatusCodes.Status404NotFound);
 
         grupo.MapPut("{numero}", async (string codigo, string numero, CambioDeCobertura cambio, BaseDeDatos datos) =>
         {
@@ -55,7 +61,11 @@ public static class RequisitosRutas
             requisito.CambiarCobertura(cambio.Cobertura, cambio.QueFalta);
             await datos.SaveChangesAsync();
             return Results.Ok(await Ficha(datos, requisito));
-        });
+        })
+            .WithSummary("Cambiar la cobertura de un requisito")
+            .Produces<FichaDeRequisito>()
+            .ProducesProblem(StatusCodes.Status400BadRequest)
+            .ProducesProblem(StatusCodes.Status404NotFound);
 
         grupo.MapPost("{numero}/ensayos", async (string codigo, string numero, EnsayoNuevo nuevo, BaseDeDatos datos) =>
         {
@@ -63,7 +73,11 @@ public static class RequisitosRutas
             requisito.AñadirEnsayo(nuevo.Metodo);
             await datos.SaveChangesAsync();
             return Results.Ok(await Ficha(datos, requisito));
-        });
+        })
+            .WithSummary("Añadir un ensayo a un requisito")
+            .Produces<FichaDeRequisito>()
+            .ProducesProblem(StatusCodes.Status400BadRequest)
+            .ProducesProblem(StatusCodes.Status404NotFound);
 
         // Devuelve la ficha entera: al anotar un ensayo cambia también el resultado del requisito.
         rutas.MapPut("/api/ensayos/{id:int}", async (int id, ResultadoDeEnsayo anotado, BaseDeDatos datos) =>
@@ -74,7 +88,12 @@ public static class RequisitosRutas
             requisito.Ensayos.Single(e => e.Id == id).Anotar(anotado.Resultado, anotado.Fecha, anotado.Evidencia);
             await datos.SaveChangesAsync();
             return Results.Ok(await Ficha(datos, requisito));
-        });
+        })
+            .WithTags("Requisitos")
+            .WithSummary("Anotar el resultado de un ensayo")
+            .Produces<FichaDeRequisito>()
+            .ProducesProblem(StatusCodes.Status400BadRequest)
+            .ProducesProblem(StatusCodes.Status404NotFound);
     }
 
     private static Task<Requisito?> Buscar(BaseDeDatos datos, string codigo, string numero) =>

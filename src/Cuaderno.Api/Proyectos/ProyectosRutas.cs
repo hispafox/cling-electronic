@@ -29,7 +29,9 @@ public static class ProyectosRutas
                     p.Requisitos.Count(r => r.Cobertura == Cobertura.Parcial),
                     p.Requisitos.Count(r => r.Cobertura == Cobertura.SinEnsayo)),
                 p.Requisitos.Count(r => r.Ensayos.Any(e => e.Resultado == Resultado.NoCumple)),
-                p.Hallazgos.Count(h => h.Gravedad == Gravedad.Bloquea && h.Decision == null))).ToListAsync());
+                p.Hallazgos.Count(h => h.Gravedad == Gravedad.Bloquea && h.Decision == null))).ToListAsync())
+            .WithTags("Proyectos")
+            .WithSummary("Los productos, con su recuento, lo que no cumple y lo que los bloquea");
 
         rutas.MapPost("/api/proyectos/{codigo}/importar", async (string codigo, HttpRequest peticion, BaseDeDatos datos) =>
         {
@@ -41,6 +43,12 @@ public static class ProyectosRutas
             proyecto.Requisitos.AddRange(ImportarMatriz.Leer(texto, proyecto.Requisitos.Select(r => r.Numero)));
             await datos.SaveChangesAsync();
             return Results.Ok(Recuento.De(proyecto.Requisitos));
-        });
+        })
+            .WithTags("Proyectos")
+            .WithSummary("Importar la matriz en CSV: entran todas las líneas o ninguna")
+            .Accepts<string>("text/csv")
+            .Produces<Recuento>()
+            .ProducesProblem(StatusCodes.Status400BadRequest)
+            .ProducesProblem(StatusCodes.Status404NotFound);
     }
 }
