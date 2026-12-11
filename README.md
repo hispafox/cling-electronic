@@ -2,6 +2,8 @@
 
 Repositorio de práctica para trabajar con Claude Code en un proyecto de ingeniería. Es una línea ficticia de pequeño electrodoméstico con seis productos, y el primero, una tostadora de 900 W, trae su diseño completo.
 
+**Para empezar:** [el proyecto en una hoja](RESUMEN.md) y [qué instalar y cómo descargarlo](INSTALACION.md).
+
 ## Qué hay aquí
 
 | Carpeta | Contenido |
