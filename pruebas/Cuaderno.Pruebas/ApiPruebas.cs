@@ -1,31 +1,11 @@
 using System.Net;
 using System.Net.Http.Json;
-using System.Text;
 using System.Text.Json;
 
 namespace Cuaderno.Pruebas;
 
 public class ApiPruebas : PruebaDeApi
 {
-    private const string P101 = "/api/proyectos/P-101";
-
-    private static string Matriz => File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "matriz.csv"));
-
-    private Task<HttpResponseMessage> Importar(string texto) =>
-        cliente.PostAsync($"{P101}/importar", new StringContent(texto, Encoding.UTF8, "text/csv"));
-
-    private Task<JsonElement> Leer(string ruta) => cliente.GetFromJsonAsync<JsonElement>(ruta);
-
-    private static async Task<string> MotivoDel400(HttpResponseMessage respuesta)
-    {
-        Assert.Equal(HttpStatusCode.BadRequest, respuesta.StatusCode);
-        Assert.Equal("application/problem+json", respuesta.Content.Headers.ContentType?.MediaType);
-        return (await respuesta.Content.ReadFromJsonAsync<JsonElement>()).GetProperty("detail").GetString()!;
-    }
-
-    private static int[] Cifras(JsonElement recuento) =>
-        [.. new[] { "total", "conEnsayo", "parcial", "sinEnsayo" }.Select(c => recuento.GetProperty(c).GetInt32())];
-
     private async Task<string[]> Numeros(string filtro = "") =>
         [.. (await Leer($"{P101}/requisitos{filtro}")).GetProperty("requisitos").EnumerateArray()
             .Select(r => r.GetProperty("numero").GetString()!)];

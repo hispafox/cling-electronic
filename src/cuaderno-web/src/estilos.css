@@ -170,7 +170,8 @@ main {
 
 /* Botones y campos */
 
-button {
+button,
+.boton {
   min-height: 44px;
   padding: 0 18px;
   border: 1px solid var(--principal);
@@ -182,7 +183,14 @@ button {
   cursor: pointer;
 }
 
-.principal {
+.boton {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.principal,
+.principal:hover {
   background: var(--principal);
   color: #fff;
 }

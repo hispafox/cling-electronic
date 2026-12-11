@@ -4,6 +4,7 @@ using Microsoft.EntityFrameworkCore;
 
 var constructor = WebApplication.CreateBuilder(args);
 
+constructor.Services.AddSingleton(TimeProvider.System);
 constructor.Services.AddProblemDetails();
 constructor.Services.AddExceptionHandler<ExplicarRegla>();
 // Un cuerpo que no se puede leer es un 400 también en desarrollo.
@@ -28,5 +29,6 @@ aplicacion.UseStatusCodePages();
 aplicacion.MapearProyectos();
 aplicacion.MapearRequisitos();
 aplicacion.MapearHallazgos();
+aplicacion.MapearDocumentos();
 
 aplicacion.Run();

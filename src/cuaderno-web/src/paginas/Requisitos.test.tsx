@@ -29,6 +29,16 @@ describe('la lista de requisitos', () => {
     expect(within(fila).getByText('Pendiente')).toBeInTheDocument();
   });
 
+  it('deja descargar la matriz en Excel', async () => {
+    responder({ [LISTA]: todos });
+    abrir('/requisitos');
+
+    expect(await screen.findByRole('link', { name: 'Descargar Excel' })).toHaveAttribute(
+      'href',
+      '/api/proyectos/P-101/matriz.xlsx',
+    );
+  });
+
   it('al pulsar «Sin ensayo» quedan R-05, R-06, R-11 y R-14', async () => {
     responder({ [LISTA]: todos, [`${LISTA}cobertura=SinEnsayo`]: listaDe(sinEnsayo) });
     abrir('/requisitos');
@@ -65,6 +75,7 @@ describe('sin requisitos', () => {
     expect(await screen.findByRole('heading', { name: 'Todavía no hay requisitos' })).toBeInTheDocument();
     expect(screen.getByText(/Pulsa «Importar matriz» y elige el fichero CSV/)).toBeInTheDocument();
     expect(screen.queryByRole('table')).not.toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: 'Descargar Excel' })).not.toBeInTheDocument();
   });
 
   it('al importar la matriz aparecen', async () => {

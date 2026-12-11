@@ -56,6 +56,11 @@ export default function Requisitos({ codigo }: { codigo: string }) {
           <button type="button" onClick={() => fichero.current?.click()}>
             Importar matriz
           </button>
+          {lista && lista.recuento.total > 0 && (
+            <a className="boton principal" href={`/api/proyectos/${codigo}/matriz.xlsx`} download>
+              Descargar Excel
+            </a>
+          )}
         </div>
       </div>
 
