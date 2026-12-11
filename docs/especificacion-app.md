@@ -12,6 +12,7 @@ Qué tiene que hacer la aplicación y cómo se sabe que lo hace. El porqué, las
 | F-04 | Apuntar hallazgos y decidirlos | RN-01, RN-05 | Un hallazgo decidido guarda la decisión, quién la tomó y cuándo |
 | F-05 | Descargar la matriz en Excel | RN-07 | El recuento de la hoja coincide con el de la pantalla |
 | F-06 | Descargar la revisión en Word | RN-07 | Los hallazgos salen de mayor a menor gravedad, con su decisión |
+| F-07 | Ver todos los productos | | Las cifras de cada producto coinciden con las que se ven al entrar en él |
 
 ## Cómo entra la matriz
 

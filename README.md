@@ -50,9 +50,9 @@ npm install
 npm run dev
 ```
 
-Abre `http://localhost:5173`, pulsa «Importar matriz» y elige `datos/matriz.csv`. El Excel se descarga desde «Requisitos», y el Word, desde «Revisión».
+Abre `http://localhost:5173`. Sale la lista de productos: entra en cualquiera, y verás sus requisitos, sus ensayos y sus hallazgos. El P-101 está sin requisitos a propósito: entra en él, pulsa «Importar matriz» y elige `datos/matriz.csv`. El Excel se descarga desde «Requisitos», y el Word, desde «Revisión».
 
-La primera vez, el servidor crea la base de datos, `cuaderno.db`, con el producto P-101 y los hallazgos de su primera revisión. Para empezar de cero, detén el servidor y borra ese fichero.
+La primera vez, el servidor crea la base de datos, `cuaderno.db`, con el producto P-101, los hallazgos de su primera revisión y los cuarenta productos de `datos/cartera`. Si quieres solo el P-101, deja vacío `Cartera` en `appsettings.json` antes de arrancar. Para empezar de cero, detén el servidor y borra ese fichero.
 
 ## Cómo se lanzan las pruebas
 

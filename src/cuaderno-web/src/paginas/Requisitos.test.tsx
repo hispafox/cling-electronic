@@ -119,7 +119,7 @@ describe('mientras carga y si falla', () => {
     responder({});
     abrir('/P-101/requisitos');
 
-    expect(screen.getByRole('status')).toHaveTextContent('Cargando el proyecto…');
+    expect(screen.getByRole('status')).toHaveTextContent('Cargando los productos…');
   });
 
   it('si el servidor está apagado, lo dice', async () => {

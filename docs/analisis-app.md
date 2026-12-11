@@ -175,4 +175,4 @@ pruebas/Cuaderno.Pruebas/  pruebas del servidor con xUnit
 2. **Segunda**: el Excel, los hallazgos y el Word (T-05 a T-07).
 3. **Después**, si sirve: cargar los seis productos de `datos/ejemplo`, el coste de las piezas, los cambios, las no conformidades y el aviso de entregas.
 
-La matriz de `datos/matriz.csv` y los datos de `datos/ejemplo` son dos cargas distintas y no se mezclan en la misma base de datos.
+La aplicación arranca con el P-101, sin requisitos, y con los cuarenta productos de `datos/cartera`. La matriz de `datos/matriz.csv` es la del P-101 y se importa desde la pantalla. Los datos de `datos/ejemplo` son para los laboratorios de Excel y no entran en la aplicación.

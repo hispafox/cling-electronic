@@ -13,3 +13,5 @@ El HTML enseña el aspecto y no hace nada: los filtros y los botones se programa
 La aplicación cambia dos cosas de la ficha: su pestaña solo sale con un requisito abierto, y la tabla de ensayos lleva una columna más, «Anotar», con el botón para apuntar el resultado.
 
 En la revisión, el número de cada hallazgo es un enlace que abre su detalle, y el detalle enseña también el tipo. Al decidirlo, la decisión ocupa el sitio del formulario.
+
+La lista de productos no está en el diseño. Usa las mismas tablas, filtros y colores que las otras tres.
