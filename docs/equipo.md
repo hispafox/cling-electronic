@@ -15,6 +15,7 @@
 | `/matriz-trazabilidad` | La matriz en Excel |
 | `/informe-revision` | La revisión en Word |
 | `/revision-en-equipo` | La revisión de los tres especialistas, en un solo Word |
+| `/issues-desde-prd` | Los issues de GitHub, desde la especificación |
 | `/construir-tarea` | Una tarea hecha, comprobada y documentada |
 
 ## Lo que decide una persona
