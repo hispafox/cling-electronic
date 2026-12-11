@@ -99,7 +99,7 @@ git switch paso-3-equipo
 | `paso-6-pantallas` | El laboratorio 8 |
 | `paso-7-documentos` | El laboratorio 9 |
 | `paso-8-cartera` | La aplicación terminada, con cuarenta productos |
-| `paso-9-mcp` | La aplicación, lista para usarla desde Claude |
+| `paso-9-mcp` | El laboratorio 12: la aplicación, lista para usarla desde Claude |
 
 Para traer los últimos cambios de la rama en la que estás:
 
