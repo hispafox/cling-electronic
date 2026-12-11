@@ -1,0 +1,16 @@
+﻿Requisito;Qué tiene que cumplir;De dónde sale;Sección del diseño;Componentes;Ensayo previsto (sección 10);Estado;Qué falta;Evidencia
+R-01;El usuario elige entre pan normal y pan grande;Lo pidió el grupo;2.2;S3, U3;Uniformidad de tostado con pan normal y grande;Con ensayo;;Pendiente
+R-02;El tiempo de tostado se elige en 7 niveles, entre 60 s y 240 s;Lo pidió el grupo;2.2 y 6.3;RV1, U3;Uniformidad de tostado en los 7 niveles;Parcial;Se mira el tostado, y falta medir los segundos de cada nivel;Pendiente
+R-03;El usuario elige tostar por una cara o por las dos;Lo pidió el grupo;2.2 y 6.1;S4, K1;En monocara, los elementos laterales no reciben corriente;Con ensayo;;Pendiente
+R-04;Al terminar suenan tres pitidos;Lo pidió el grupo;2.2 y 6.3;BZ1, U3;Los tres pitidos suenan completos, a 207 V y a 253 V;Con ensayo;;Pendiente
+R-05;Al terminar se enciende una luz;Lo pidió el grupo;2.2 y 6.3;H1, U3;;Sin ensayo;El ensayo del aviso solo habla de los pitidos;Pendiente
+R-06;El botón de cancelar suelta el carro de inmediato;Decisión de diseño;2.2 y 6.3;S2, U3, L1;;Sin ensayo;Ningún ensayo pulsa S2;Pendiente
+R-07;900 W con las dos caras y 450 W con una, a 230 V;Decisión de diseño;2.1 y 8.1;R1, R2, R3, K1;Potencia y corriente;Con ensayo;;Pendiente
+R-08;Ningún ciclo pasa de 240 s, se elija lo que se elija;Seguridad;7.2;U3;Funcionamiento anormal (fallo del temporizador);Parcial;Falta probar el nivel 7 con pan grande;Pendiente
+R-09;Con el pan atascado, la corriente se corta aunque el carro no suba;Seguridad;7.2;S1, L1;Con el carro bloqueado abajo, S1 abre al terminar el ciclo;Con ensayo;;Pendiente
+R-10;Si el microcontrolador se bloquea, el carro se suelta;Seguridad;6.3 y 7.2;U3, L1;Con el microcontrolador bloqueado, el carro se suelta;Con ensayo;;Pendiente
+R-11;Con el carro arriba quedan cortados la fase y el neutro;Seguridad;7.1;S1;;Sin ensayo;Ningún ensayo comprueba que S1 abra los dos polos;Pendiente
+R-12;La carcasa metálica está puesta a tierra;Seguridad;2.1 y 7.1;X1, chasis;Puesta a tierra;Con ensayo;;Pendiente
+R-13;Si falla todo lo demás, el fusible térmico corta la fase;Seguridad;7.2;F1;Funcionamiento anormal;Parcial;La temperatura de F1 sigue sin fijar (sección 11);Pendiente
+R-14;La bandeja recogemigas se puede sacar;Seguridad;7.4;No está en la lista de la sección 9;;Sin ensayo;Tampoco figura como componente;Pendiente
+R-15;Los mandos quedan aislados de la red;Seguridad;7.1;RV1, S2, S3, S4;Corriente de fuga y rigidez dieléctrica;Con ensayo;;Pendiente

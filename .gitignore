@@ -1,0 +1,10 @@
+bin/
+obj/
+node_modules/
+dist/
+__pycache__/
+*.db
+*.db-shm
+*.db-wal
+~$*
+.claude/settings.local.json

@@ -1,0 +1,24 @@
+# Una tostadora, de los requisitos a la aplicación
+
+Repositorio de práctica para trabajar con Claude Code en un proyecto de ingeniería. El producto es ficticio: una tostadora de dos ranuras, 230 V y 900 W.
+
+## Qué hay aquí
+
+| Carpeta | Contenido |
+|---|---|
+| `docs/` | El diseño base y el escandallo, en texto para que Claude los lea |
+| `datos/` | La matriz que une cada requisito con su ensayo |
+
+## Una rama por paso
+
+Cada rama trae hecho lo que se construye en ese paso. Si te quedas atrás, cambia de rama y sigue desde ahí.
+
+| Rama | Qué añade |
+|---|---|
+| `main` | El punto de partida: los documentos y los datos |
+| `paso-1-contexto` | `CLAUDE.md` y la lista de requisitos |
+| `paso-2-documentos` | Dos habilidades: la matriz en Excel y el informe en Word |
+| `paso-3-equipo` | Tres revisores y la habilidad que los coordina |
+| `paso-4-especificacion` | La especificación de la aplicación y sus tareas |
+
+El diseño es material de formación. Antes de fabricar nada lo revisa una persona cualificada y lo ensaya un laboratorio.
