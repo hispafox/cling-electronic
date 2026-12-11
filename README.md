@@ -46,7 +46,7 @@ npm install
 npm run dev
 ```
 
-Abre `http://localhost:5173`, pulsa «Importar matriz» y elige `datos/matriz.csv`.
+Abre `http://localhost:5173`, pulsa «Importar matriz» y elige `datos/matriz.csv`. El Excel se descarga desde «Requisitos», y el Word, desde «Revisión».
 
 La primera vez, el servidor crea la base de datos, `cuaderno.db`, con el producto P-101 y los hallazgos de su primera revisión. Para empezar de cero, detén el servidor y borra ese fichero.
 

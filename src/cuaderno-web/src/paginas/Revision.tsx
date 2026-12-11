@@ -48,6 +48,9 @@ export default function Revision({ codigo }: { codigo: string }) {
           <button type="button" onClick={() => setApuntando(true)}>
             Apuntar hallazgo
           </button>
+          <a className="boton principal" href={`/api/proyectos/${codigo}/revision.docx`} download>
+            Descargar Word
+          </a>
         </div>
       </div>
       <Aviso motivo={error} />

@@ -29,6 +29,16 @@ describe('la lista de hallazgos', () => {
     expect(segunda).toHaveAccessibleName(/H-08 .* Observación Se acepta · Compras · 11\/12\/2026/);
   });
 
+  it('deja descargar la revisión en Word', async () => {
+    responder({ [LISTA]: [] });
+    abrir('/revision');
+
+    expect(await screen.findByRole('link', { name: 'Descargar Word' })).toHaveAttribute(
+      'href',
+      '/api/proyectos/P-101/revision.docx',
+    );
+  });
+
   it('al elegir uno enseña su detalle, y si está decidido no deja decidirlo otra vez', async () => {
     responder({ [LISTA]: [h04, decidido] });
     abrir('/revision?hallazgo=H-04');

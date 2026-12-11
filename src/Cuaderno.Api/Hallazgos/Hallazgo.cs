@@ -34,3 +34,20 @@ public class Hallazgo
         DecididoEl = ahora;
     }
 }
+
+public static class TextosDeHallazgo
+{
+    public static string Texto(this Gravedad gravedad) => gravedad switch
+    {
+        Gravedad.Bloquea => "Bloquea",
+        Gravedad.Corregir => "Corregir",
+        _ => "Observación",
+    };
+
+    public static string Texto(this TipoDeHallazgo tipo) => tipo switch
+    {
+        TipoDeHallazgo.Contradiccion => "Contradicción",
+        TipoDeHallazgo.Hueco => "Hueco",
+        _ => "Duda técnica",
+    };
+}
