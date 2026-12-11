@@ -1,6 +1,6 @@
 # Laboratorios
 
-Once prácticas sobre el mismo proyecto, una línea ficticia de electrodomésticos. Cada una parte de ficheros preparados, así que puedes hacer la siguiente aunque no hayas acabado la anterior.
+Doce prácticas sobre el mismo proyecto, una línea ficticia de electrodomésticos. Cada una parte de ficheros preparados, así que puedes hacer la siguiente aunque no hayas acabado la anterior.
 
 | N.º | Laboratorio | Día | Min | Qué necesitas | Qué te llevas |
 |---|---|---|---|---|---|
@@ -15,6 +15,7 @@ Once prácticas sobre el mismo proyecto, una línea ficticia de electrodoméstic
 | 9 | Dos tareas a la vez | Martes | 50 | Claude Code | El Excel, los hallazgos y el Word, desde la aplicación |
 | 10 | Poner a prueba al revisor | Martes | 35 | Claude Code | Saber cuántos fallos encuentra tu revisor |
 | 11 | Un cambio, de principio a fin | Martes | 45 | Claude Code | El proceso de cambios y un protocolo de ensayo |
+| 12 | Hablar con la aplicación | Martes | 35 | Claude Code, .NET 10 y Node | La aplicación, conectada a Claude |
 
 Qué se hace cada día, con sus horas: [PLAN-POR-DIAS.md](PLAN-POR-DIAS.md).
 
@@ -31,6 +32,7 @@ flowchart LR
     L5 --> L6
     L6 --> L7[Lab 7<br/>servidor] --> L8[Lab 8<br/>pantallas] --> L9[Lab 9<br/>Excel y Word<br/>de la aplicación] --> L10[Lab 10<br/>el revisor, a prueba]
     L4 --> L11[Lab 11<br/>C-001-cable-de-red.md<br/>R-05-protocolo.docx]
+    L9 --> L12[Lab 12<br/>la aplicación,<br/>desde Claude]
 ```
 
 Cada hoja marca con 📘 el momento en que aparece un concepto nuevo. Los tiempos son para hacerlo con calma: en clase se hace lo principal, y el resto queda para después.
@@ -50,6 +52,7 @@ Se parte de cero: los laboratorios 1, 2 y 5 no necesitan carpeta, y el 3 empieza
 | 6 | La carpeta del 4, más `docs/analisis-app.md`, `docs/especificacion-app.md`, `docs/tareas.md`, `docs/equipo.md`, `docs/orquestacion/` y `docs/pantallas/`, de la rama `paso-4-especificacion` |
 | 7 a 10 | La carpeta del laboratorio anterior |
 | 11 | La carpeta del 4, más `docs/PROCESOS-DE-INGENIERIA.md` |
+| 12 | El proyecto descargado, en la rama `paso-9-mcp` |
 
 Los ficheros del laboratorio 3 están en la rama `main`. En GitHub, botón «Code» y «Download ZIP»: copia a tu carpeta solo `docs/`, `datos/`, `.claude/` y `TERCEROS.md`. Después inicia git, para poder volver atrás:
 
