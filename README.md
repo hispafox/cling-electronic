@@ -29,31 +29,40 @@ Cada rama trae hecho lo que se construye en ese paso. Si te quedas atrás, cambi
 
 ## Cómo se arranca
 
-Necesitas .NET 10. La primera vez, confía en el certificado de desarrollo con `dotnet dev-certs https --trust`.
+Necesitas .NET 10 y Node 22.13 o posterior. La primera vez, confía en el certificado de desarrollo con `dotnet dev-certs https --trust`.
 
-En una terminal, el servidor:
+Hacen falta dos terminales. En la primera, el servidor:
 
 ```
 cd src/Cuaderno.Api
 dotnet run
 ```
 
-Escucha en `https://localhost:5001`. La primera vez crea la base de datos, `cuaderno.db`, con el producto P-101 y los hallazgos de su primera revisión. Para empezar de cero, detén el servidor y borra ese fichero.
-
-Los requisitos entran al importar la matriz. Desde otra terminal, en la carpeta del repositorio:
+En la segunda, la pantalla. `npm install` solo hace falta la primera vez:
 
 ```
-curl.exe -k --data-binary "@datos/matriz.csv" https://localhost:5001/api/proyectos/P-101/importar
+cd src/cuaderno-web
+npm install
+npm run dev
 ```
 
-Después, abre `https://localhost:5001/api/proyectos/P-101/requisitos` en el navegador.
+Abre `http://localhost:5173`, pulsa «Importar matriz» y elige `datos/matriz.csv`.
+
+La primera vez, el servidor crea la base de datos, `cuaderno.db`, con el producto P-101 y los hallazgos de su primera revisión. Para empezar de cero, detén el servidor y borra ese fichero.
 
 ## Cómo se lanzan las pruebas
 
-En la carpeta del repositorio. No hace falta arrancar nada:
+No hace falta arrancar nada. Las del servidor, en la carpeta del repositorio:
 
 ```
 dotnet test
+```
+
+Las de la pantalla:
+
+```
+cd src/cuaderno-web
+npm test
 ```
 
 El diseño es material de formación. Antes de fabricar nada lo revisa una persona cualificada y lo ensaya un laboratorio.
