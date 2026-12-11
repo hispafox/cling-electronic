@@ -16,6 +16,8 @@ Once prácticas sobre el mismo proyecto, una línea ficticia de electrodoméstic
 | 10 | Poner a prueba al revisor | Martes | 35 | Claude Code | Saber cuántos fallos encuentra tu revisor |
 | 11 | Un cambio, de principio a fin | Martes | 45 | Claude Code | El proceso de cambios y un protocolo de ensayo |
 
+Qué se hace cada día, con sus horas: [PLAN-POR-DIAS.md](PLAN-POR-DIAS.md).
+
 ## Qué fichero sale de cada uno
 
 ```mermaid
